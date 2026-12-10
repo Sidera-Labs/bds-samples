@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matrícula y Políticas · Beehive Dance Studio</title>
+<meta name="description" content="Colegiatura mensual y políticas de Beehive Dance Studio, Mesa, AZ.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<style>
+.prices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) 1.15fr;gap:2px;background:var(--line);border:1px solid var(--line)}
+.price{background:var(--coal);padding:32px 24px 28px;text-align:center;position:relative}
+.price .n{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.2em;font-size:12.5px;color:#e6e8ec}
+.price .n b{display:block;font-weight:400;font-size:54px;line-height:1;letter-spacing:0;color:#fff;margin-bottom:6px}
+.price .amt{margin-top:22px;padding-top:20px;border-top:1px solid var(--line);font-family:'Oswald',sans-serif;font-size:42px;line-height:1;color:var(--gold)}
+.price .amt small{display:block;font-family:'Open Sans',sans-serif;font-size:12.5px;color:var(--muted);margin-top:8px}
+.price.fee{background:var(--gold);color:var(--black);text-align:left;display:flex;flex-direction:column;justify-content:center}
+.price.fee .amt{color:var(--black);border-color:rgba(7,8,10,.3);margin-top:12px;padding-top:14px}
+.price.fee .amt small{color:var(--black);opacity:.8}
+.price.fee .k{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.22em;font-size:12.5px}
+.price.fee p{margin:10px 0 0;font-size:13.5px;line-height:1.5}
+.glance{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:2px;background:var(--line);border:1px solid var(--line);border-top:0}
+.glance div{background:var(--black);padding:18px 20px;font-size:13.5px;color:#c9ccd3}
+.glance b{display:block;font-family:'Oswald',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.1em;font-size:16px;color:var(--gold)}
+.pol{display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.pol aside{position:sticky;top:110px}
+.pol aside h2{font-size:clamp(40px,4.6vw,60px);color:var(--coal);margin-top:12px}
+.pol aside p{color:#50555f;margin:16px 0 0}
+.pol aside .btn{margin-top:22px}
+.plist{list-style:none;margin:0;padding:0;counter-reset:p;display:grid;gap:16px}
+.plist li{counter-increment:p;display:grid;grid-template-columns:62px minmax(0,1fr);gap:4px 22px;background:#fff;border:1px solid #e4ddcd;padding:26px 28px 24px;box-shadow:0 10px 30px rgba(20,22,26,.05)}
+.plist li::before{content:counter(p,decimal-leading-zero);grid-row:1/3;font-family:'Oswald',sans-serif;font-size:34px;line-height:1;color:#b58d2b}
+.plist h3{font-size:20px;letter-spacing:.06em;color:var(--coal)}
+.plist p{margin:8px 0 0;color:#33363d;font-size:15.5px;line-height:1.7}
+.langbar{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:40px;padding:22px 26px;background:var(--black);color:#fff}
+.langbar b{font-family:'Oswald',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.08em;font-size:22px}
+.langbar span{display:block;font-size:13.5px;color:var(--muted)}
+@media (max-width:1100px){.prices{grid-template-columns:repeat(4,minmax(0,1fr))}.price.fee{grid-column:1/-1}}
+@media (max-width:860px){
+  .prices{grid-template-columns:1fr 1fr}
+  .glance{grid-template-columns:1fr 1fr}
+  .pol{grid-template-columns:minmax(0,1fr)}
+  .pol aside{position:static}
+}
+@media (max-width:560px){
+  .price{padding:24px 14px 22px}
+  .price .n b{font-size:44px}
+  .price .amt{font-size:34px}
+  .price.fee{padding:24px 20px}
+  .plist li{grid-template-columns:minmax(0,1fr);padding:22px 20px}
+  .plist li::before{grid-row:auto;font-size:26px}
+}
+</style>
+</head>
+<body>
+
+<!-- fixed side tabs (DC Dance of LA's "Book a trial class" tab) -->
+<nav class="side-tabs" aria-label="Quick links" lang="en">
+  <a class="t1" href="register.html#free-week">Try a free week</a>
+  <a class="t2" href="tel:+14805438759">Call (480) 543-8759</a>
+</nav>
+
+<header lang="en">
+  <input type="checkbox" id="menu" aria-label="Open menu">
+  <div class="nav">
+    <a class="brand" href="index.html">
+      <img src="photos/bds-logo.svg" alt="BDS logo" width="40" height="50">
+      <span>Beehive Dance Studio<small>Mesa, Arizona</small></span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="classes.html">Classes</a><a href="teams.html">Teams</a><a href="schedule.html">Schedule</a><a href="tuition.html">Tuition</a><div class="dd"><a href="studio.html" aria-haspopup="true">About</a><div class="dd-menu"><a href="faculty.html">Faculty</a><a href="studio.html">Our Studio</a><a href="dress-code.html">Dress Code</a><a href="faq.html">FAQ</a></div></div><a href="events.html">Events</a><a href="contact.html">Contact</a>
+    </nav>
+    <div class="actions">
+      <a class="lang on" href="matricula.html" lang="es">Español</a>
+      <a class="btn btn-gold" href="register.html">Register</a>
+      <label class="burger" for="menu" aria-label="Menu"><i></i></label>
+    </div>
+  </div>
+  <div class="drawer">
+    <a href="classes.html">Classes</a><a href="teams.html">Teams</a><a href="schedule.html">Schedule</a><a href="tuition.html">Tuition</a><span class="dsub">About</span><a class="in" href="faculty.html">Faculty</a><a class="in" href="studio.html">Our Studio</a><a class="in" href="dress-code.html">Dress Code</a><a class="in" href="faq.html">FAQ</a><a href="events.html">Events</a><a href="contact.html">Contact</a>
+    <div class="btns"><a class="btn btn-gold" href="register.html">Register</a><a class="btn btn-line" href="tel:+14805438759">Call (480) 543-8759</a></div>
+  </div>
+</header>
+
+<main>
+<section class="phero">
+  <div class="ghost" aria-hidden="true">Matrícula</div>
+  <div class="wrap phero-in">
+    <div class="phero-tx">
+      <ol class="crumbs" aria-label="Breadcrumb"><li><a href="index.html">Inicio</a></li><li><span aria-current="page">Matrícula y Políticas</span></li></ol>
+      <span class="kicker">2026-2027 Matrícula / Políticas</span>
+      <h1>Matrícula y<span>Políticas</span></h1>
+      <p class="intro">Colegiatura mensual según el número de clases por semana, más una cuota de inscripción anual. <b>Todas las políticas están abajo.</b></p>
+      <div class="btns"><a class="btn btn-gold" href="register.html" lang="en">Register</a><a class="btn btn-line" href="tuition.html" lang="en">Read in English</a></div>
+    </div>
+    <div class="phero-art"><div class="bigstat"><b>$40</b><span>1 clase por semana · por mes</span></div></div>
+  </div>
+</section>
+<section class="sec hexbg" style="padding-top:72px">
+  <div class="wrap">
+    <div class="shead">
+      <span class="kicker">Colegiatura mensual</span>
+      <h2>Colegiatura <em>mensual</em></h2>
+    </div>
+    <div class="prices"><div class="price"><div class="n"><b>1</b>clase por semana</div><div class="amt">$40.00<small>por mes</small></div></div><div class="price"><div class="n"><b>2</b>clases por semana</div><div class="amt">$75.00<small>por mes</small></div></div><div class="price"><div class="n"><b>3</b>clases por semana</div><div class="amt">$105.00<small>por mes</small></div></div><div class="price"><div class="n"><b>4</b>clases por semana</div><div class="amt">$135.00<small>por mes</small></div></div><div class="price fee"><span class="k">Cuota de inscripción anual</span><div class="amt">$40.00<small>anual</small></div></div></div>
+    <div class="glance"><div><b>El día 1</b>La matrícula mensual se vence el primero de cada mes.</div><div><b>Recargo de $15</b>Después del día 10 de cada mes.</div><div><b>Cheque devuelto</b>Cargo de $25.</div><div><b>Retiro</b>Llenar y presentar la forma de retiro.</div></div>
+    <div class="langbar" lang="en"><div><b>Prefer to read in English?</b><span>Tuition &amp; Policies, in English</span></div><a class="btn btn-gold" href="tuition.html">Read in English</a></div>
+  </div>
+</section>
+
+<section class="sec light" id="policies">
+  <div class="wrap pol">
+    <aside>
+      <span class="kicker">Por favor lea</span>
+      <h2>Políticas</h2>
+      <p>¿Preguntas? Llame al <a href="tel:+14805438759" style="color:#7a5c0e">(480) 543-8759</a> o escriba a <a href="mailto:info@beehivedancestudio.com" style="color:#7a5c0e">info@beehivedancestudio.com</a>.</p>
+      <div style="margin-top:20px"><span class="draft">Borrador: texto copiado del sitio anterior, pendiente de revisión por un hablante nativo</span></div>
+    </aside>
+    <ol class="plist"><li><h3>Inscripción</h3><p>Inscripción y primeros meses de matrícula deben ser pagados al momento de la inscripción.</p></li><li><h3>Pago mensual y recargos</h3><p>La matrícula mensual se vence el primero de cada mes. Se añadirá un recargo de $15.00 después del día 10 de cada mes. Bailarines con cuentas vencidas después del día 15 del mes, no se les permitirá asistir a clases hasta que la matrícula se paga por completo.</p></li><li><h3>Temporada</h3><p>Beehive Dance Studio es un estudio de baile de todo el año con las clases que se ejecutan julio a junio de cada temporada. En nuestro año inaugural, las clases se ejecutarán desde febrero hasta junio. La matrícula mensual se basa en esto y por lo tanto, la matrícula no se prorratea por meses con cierres del estudio. Algunos meses tendrán 5 clases y algunos meses pueden tener 3 clases debido a los cierres de estudio para periodos de vacaciones.</p></li><li><h3>Clases perdidas</h3><p>Crédito / prorrateo no se dará para las clases perdidas o cierres de estudio, sin embargo, se anima a los bailarines de maquillaje clases perdidas en otra clase de su edad / nivel apropiado.</p></li><li><h3>Cheques devueltos</h3><p>Habrá un cargo por cheque devuelto $25 para todos los cheques devueltos. Cualquier cuenta que tiene 2 cheques devueltos, ya no se le permitirá pagar con cheque solamente, orden de efectivo / dinero / débito / crédito.</p></li><li><h3>Retiro</h3><p>Si un estudiante tiene que retirarse de Beehive Dance Studio por cualquier razón, una forma retirarse de la recepción debe ser llenado y presentado.</p></li><li><h3>Salud y seguridad</h3><p>Salud y seguridad de su hijo son muy importantes para Beehive Dance Studio, sin embargo, el estudio no se hace responsable de los daños en las instalaciones o en cualquier evento patrocinado. Los padres son responsables de la conducta y la supervisión constante de los niños cuando no están en el aula.</p></li></ol>
+  </div>
+</section>
+<section class="cta">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Gratis e ilimitado</span>
+      <h2 style="margin-top:12px">Prueba una <span>semana gratis</span></h2>
+      <p>¿No sabe qué estilo le gustará más a su hijo? ¡Pruébelos todos! <b>Clases de baile GRATIS e ILIMITADAS por una semana.</b></p>
+    </div>
+    <div class="btns">
+      <a class="btn btn-gold" href="register.html#free-week">Semana gratis</a>
+      <a class="btn btn-line" href="schedule.html">Ver el horario</a>
+      <a class="btn btn-line" href="tel:+14805438759">Llamar (480) 543-8759</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER with sign-up form -->
+<footer id="contact" lang="en">
+  <div class="wrap fgrid">
+    <div class="fform">
+      <h2>Let's get moving</h2>
+      <p class="lead">Sign up for updates, or ask us anything about classes and the free trial week.</p>
+      <form class="form" action="#" onsubmit="return false">
+        <div><label for="fn">First name *</label><input id="fn" required></div>
+        <div><label for="ln">Last name *</label><input id="ln" required></div>
+        <div><label for="em">Email *</label><input id="em" type="email" required></div>
+        <div><label for="ph">Phone</label><input id="ph" type="tel"></div>
+        <div class="full"><label for="msg">Your message</label><textarea id="msg" rows="2"></textarea></div>
+        <div class="row"><small>Sample form: not connected yet.</small><button class="btn btn-dark" type="submit">Submit</button></div>
+      </form>
+    </div>
+    <div class="contact">
+      <div class="flogo"><img src="photos/bds-logo.svg" alt="BDS logo"><b>Beehive<br>Dance Studio</b></div>
+      <p>1310 E Southern Ave #102<br>Mesa, AZ 85204</p>
+      <p><a href="tel:+14805438759">(480) 543-8759</a></p>
+      <p><a href="mailto:info@beehivedancestudio.com">info@beehivedancestudio.com</a></p>
+      <p class="fhours">Classes Monday–Saturday · <a href="schedule.html">see the schedule</a></p>
+      <hr>
+      <a class="btn" href="register.html#free-week">Try a free week now</a>
+    </div>
+    <div>
+      <ul class="flinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="classes.html">Classes</a></li>
+        <li><a href="teams.html">Teams</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="tuition.html">Tuition &amp; Policies</a></li>
+        <li><a href="matricula.html" lang="es">Matrícula y Políticas</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="faculty.html">Faculty</a></li>
+        <li><a href="studio.html">Our Studio</a></li>
+        <li><a href="dress-code.html">Dress Code</a></li>
+        <li><a href="events.html">Gallery &amp; Events</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="social">
+        <a href="https://www.facebook.com/beehivedancestudio" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.6 2 10.6 3.4 10.6 5.8V8H8.5v3h2.1v11H14V11h2.6l.4-3z"/></svg></a>
+        <a href="https://www.instagram.com/beehivedancestudioofficial/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="copy">© 2026 Beehive Dance Studio · Est. 2016 · Mesa, Arizona · <a href="matricula.html" lang="es">Español</a></div>
+</footer>
+
+<div class="sample-tag" lang="en">Sample 4 · DC Dance of LA style · Matrícula <a href="samples.html">All samples →</a></div>
+</body>
+</html>

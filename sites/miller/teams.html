@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Performing Team & BDS Company · Beehive Dance Studio</title>
+<meta name="description" content="The BDS Performing Team and BDS Company, for dancers ages 5 to 18 at Beehive Dance Studio in Mesa, Arizona.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<style>
+.compare-sec{padding:70px 0 80px}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:44px}
+.cmp{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px 32px 24px;box-shadow:0 10px 30px rgba(46,42,43,.06);border-top:4px solid var(--gold)}
+.cmp.dark{border-top-color:var(--ink)}
+.cmph{display:flex;align-items:center;gap:14px;margin-bottom:8px;flex-wrap:wrap}
+.cmph h3{font-size:30px}
+.cmp .dl th{width:120px}
+.cmp .draft{margin:4px 0 0}
+.sun{margin:16px 0 0;padding:10px 14px;background:var(--ink);color:var(--gold);border-radius:10px;font-weight:700;font-size:14px}
+.team{padding:90px 0}
+.tgrid{display:grid;grid-template-columns:440px 1fr;gap:70px;align-items:center}
+.tgrid.flip{grid-template-columns:1fr 440px}
+.tgrid.flip .tphotos{order:2}
+.tphotos{position:relative;min-height:490px}
+.tphotos .frame{position:absolute;margin:0;padding:10px 10px 12px;max-width:none}
+.tphotos .frame img{width:300px}
+.tphotos .frame:first-child{top:0;left:0;z-index:1}
+.tphotos .frame.sm{bottom:0;right:0;z-index:2}
+.tphotos .frame.sm img{width:270px}
+.ttext h2{text-align:left;font-size:clamp(36px,4vw,50px);margin-bottom:14px}
+.ttext p{color:#4c463f;margin:0 0 12px}
+.ttext .draft{margin:0 0 0 4px}
+.where{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.where span{font-size:12.5px;font-weight:600;color:#7A5A12;background:#fff;border:1px solid var(--line2);border-radius:99px;padding:5px 14px}
+.sunday{margin:16px 0 4px;display:flex;flex-direction:column;background:var(--ink);color:#fff;border-radius:14px;padding:16px 20px;border-left:4px solid var(--gold)}
+.sunday b{font-family:'Josefin Slab',Georgia,serif;font-size:22px;color:var(--gold)}
+.sunday span{font-size:14px;color:#d3ccc0}
+.times{margin:18px 0 0;border:1px solid var(--line);border-radius:14px;background:#fff}
+.times summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 18px;font-size:13px}
+.times summary::-webkit-details-marker{display:none}
+.times summary span{font-weight:700}
+.times summary b{font-weight:600;color:#7A5A12;font-size:12px;display:flex;align-items:center;gap:8px}
+.times summary b::after{content:"+";font-size:18px;line-height:1;color:var(--gold)}
+.times[open] summary b::after{content:"–"}
+.times[open] summary{border-bottom:1px solid var(--line)}
+.when{list-style:none;margin:0;padding:6px 18px}
+.when li{display:grid;grid-template-columns:44px 118px 1fr;gap:8px;padding:8px 0;border-bottom:1px dashed var(--line2);font-size:13px;align-items:baseline}
+.when li:last-child{border-bottom:0}
+.when .d{font-weight:700;color:#7A5A12;text-transform:uppercase;font-size:11px;letter-spacing:.1em}
+.when .tm{color:var(--muted);white-space:nowrap}
+.when .nm small{display:block;color:var(--muted);font-size:11.5px}
+.dir{font-size:14px;margin-top:18px!important}.dir a{color:#7A5A12;font-weight:700}
+.join{padding:70px 0 90px}
+.team.blushbg+.team{background:var(--ivory)}
+.joincard{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}
+.joincard h2{text-align:left;font-size:clamp(28px,3vw,36px);margin-bottom:10px}
+.joincard p{margin:0;color:#56504a}.joincard p a{color:#7A5A12;font-weight:600}
+.jbtns{display:flex;flex-direction:column;gap:10px}
+.jbtns .btn{text-align:center}
+@media(max-width:980px){
+ .compare{grid-template-columns:1fr}
+ .tgrid,.tgrid.flip{grid-template-columns:1fr;gap:40px}
+ .tgrid.flip .tphotos{order:0}
+ .tphotos{max-width:460px;width:100%;margin:0 auto}
+ .joincard{grid-template-columns:1fr}.jbtns{flex-direction:row;flex-wrap:wrap}
+}
+@media(max-width:640px){
+ .compare-sec{padding:50px 0 60px}
+ .cmp{padding:22px 20px 20px}.cmp .dl th{width:92px}
+ .team{padding:60px 0}
+ .tphotos{min-height:0!important;display:flex;flex-direction:column;align-items:center;gap:0}
+ .tphotos .frame{position:relative;top:auto!important;left:auto!important;right:auto!important;bottom:auto!important}
+ .tphotos .frame img{width:270px}
+ .tphotos .frame.sm{margin-top:8px;align-self:flex-end}
+ .tphotos .frame:first-child{align-self:flex-start}
+ .tphotos .frame.sm img{width:230px}
+ .when{padding:4px 14px}.when li{grid-template-columns:40px 1fr}.when .nm{grid-column:2}
+}
+</style>
+</head>
+<body>
+<div class="util" lang="en"><div class="wrap">
+  <div><span class="lead hide-sm">Mesa, AZ</span><a class="tel" href="tel:+14805438759">(480) 543-8759</a><a class="hide-sm" href="schedule.html">Schedule</a><a class="hide-sm" href="tuition.html">Tuition</a><a class="hide-sm" href="dress-code.html">Dress Code</a></div>
+  <div><a class="hide-sm" href="https://www.facebook.com/beehivedancestudio">Facebook</a><a class="hide-sm" href="https://www.instagram.com/beehivedancestudioofficial/">Instagram</a><a href="register.html#portal">Parent Login</a></div>
+</div></div>
+<header class="site" lang="en">
+  <div class="wrap nav">
+    <a class="logo" href="index.html"><img src="photos/bds-logo.svg" alt="BDS logo" width="48" height="48"><span><span class="s">Beehive Dance Studio</span><span class="t">Mesa, Arizona · Est. 2016</span></span></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="Open menu"><span></span></button>
+    <nav class="menu" id="mainnav" aria-label="Main">
+      <div class="links">
+        <a href="classes.html">Classes</a><a href="teams.html" class="on" aria-current="page">Teams</a><a href="schedule.html">Schedule</a><a href="tuition.html">Tuition</a>
+        <div class="dd"><a href="studio.html">About<span class="car">▾</span></a>
+          <div class="sub"><a href="faculty.html">Faculty</a><a href="studio.html">Our Studio</a><a href="dress-code.html">Dress Code</a><a href="faq.html">FAQ</a></div>
+        </div>
+        <a href="events.html">Events</a><a href="contact.html">Contact</a>
+      </div>
+      <div class="acts"><a class="lang" href="matricula.html" lang="es">Español</a><a class="season" href="register.html">Register</a></div>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="phero">
+  <svg class="hex a" viewBox="0 0 150 172" aria-hidden="true"><g fill="none" stroke="#CEA33C" stroke-width="1.2"><path d="M45 2l40 23v46L45 94 5 71V25z" stroke-opacity=".7"/><path d="M105 72l40 23v46l-40 23-40-23V95z" stroke-opacity=".45"/><path d="M45 96l26 15v30l-26 15-26-15v-30z" fill="#CEA33C" fill-opacity=".12" stroke-opacity=".6"/></g></svg><svg class="hex b" viewBox="0 0 150 172" aria-hidden="true"><g fill="none" stroke="#CEA33C" stroke-width="1.2"><path d="M45 2l40 23v46L45 94 5 71V25z" stroke-opacity=".7"/><path d="M105 72l40 23v46l-40 23-40-23V95z" stroke-opacity=".45"/><path d="M45 96l26 15v30l-26 15-26-15v-30z" fill="#CEA33C" fill-opacity=".12" stroke-opacity=".6"/></g></svg>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">›</span><span aria-current="page">Teams</span></nav>
+    <div class="welcome">Ages 5–18 · By invitation</div>
+    <h1>Performing Team &amp; BDS Company</h1>
+    <p>For dancers ready for more: extra training, a dedicated group of teammates, and time on stage and at competitions.</p>
+    <div class="ctas"><a class="btn btn-rose" href="#performing">Performing Team</a><a class="btn btn-glass" href="#company">BDS Company</a></div>
+  </div>
+</section>
+<section class="compare-sec">
+  <div class="wrap">
+    <span class="kick">Two teams, two paths</span>
+    <h2>Which Team Is Right for Your Dancer?</h2>
+    <div class="compare">
+      <div class="cmp">
+        <div class="cmph"><span class="pill">Performing</span><h3>Performing Team</h3></div>
+        <table class="dl">
+          <tr><th>Ages</th><td>5–18</td></tr>
+          <tr><th>Levels</th><td>Tiny, Mini, Jr and Teen <span class="draft inl">Owners to confirm</span></td></tr>
+          <tr><th>Training</th><td>2–5 hours per week</td></tr>
+          <tr><th>Performs at</th><td>Community events: the AZ State Fair, parades, stage shows and high school basketball half-times</td></tr>
+          <tr><th>Best for</th><td>Dancers who want more performance experience</td></tr>
+        </table>
+      </div>
+      <div class="cmp dark">
+        <div class="cmph"><span class="pill d">Competition</span><h3>BDS Company</h3></div>
+        <table class="dl">
+          <tr><th>Ages</th><td>5–18</td></tr>
+          <tr><th>Teams</th><td>Mini, Jr &amp; Teen Company Teams</td></tr>
+          <tr><th>Training</th><td>8+ hours per week, in all styles of dance <span class="draft inl">Owners to confirm</span></td></tr>
+          <tr><th>Competes</th><td>Throughout the dance season, as an all-genre competition team</td></tr>
+          <tr><th>Best for</th><td>Our highest level of dancers</td></tr>
+        </table>
+        <p class="sun">✦ BDS Company does not compete on Sundays.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="performing" class="team blushbg">
+  <div class="wrap tgrid">
+    <div class="tphotos">
+      <figure class="frame l"><img src="photos/team-performing.jpg" width="276" height="210" alt="The BDS Performing Team in pink and yellow costumes with their coaches"><figcaption>BDS Performing Team</figcaption></figure>
+      <figure class="frame sm"><img src="photos/team-performing-2.jpg" width="299" height="202" alt="Performing Team dancers in black and gold sequin costumes"><figcaption>Performing Team in sequins</figcaption></figure>
+    </div>
+    <div class="ttext">
+      <span class="kick left">Performing Team · Ages 5–18</span>
+      <h2>Performing Team</h2>
+      <p class="lead-p">The BDS Performing Team offers dancers the opportunity to gain additional performance experience, be part of a dedicated group of dancers, train at a higher level, learn the value of hard work, and make lasting friendships with their teammates.</p>
+      <p>Performing Team consists of 4 levels, Tiny, Mini, Jr and Teen, who train between 2-5 hours per week. <span class="draft inl">Owners to confirm</span></p>
+      <p>Performing Team performs at various community events throughout the dance season including the AZ State Fair, parades, stage shows, and high school basketball half-times.</p>
+      <div class="where"><span>AZ State Fair</span><span>Parades</span><span>Stage shows</span><span>Basketball half-times</span></div>
+      <details class="times"><summary><span>2026–27 team sessions</span><b>By invitation</b></summary><ul class="when"><li><span class="d">Mon</span><span class="tm">4:00–4:45pm</span><span class="nm">Jr Performing Team<small>Back Studio · Samantha Magdaleno</small></span></li><li><span class="d">Mon</span><span class="tm">4:45–5:30pm</span><span class="nm">BDS Performing Team Rehearsal<small>Both studios · Samantha Magdaleno & Tarika Scholes</small></span></li><li><span class="d">Mon</span><span class="tm">6:15–7:00pm</span><span class="nm">Teen Performing Team<small>Back Studio · Samantha Magdaleno</small></span></li><li><span class="d">Wed</span><span class="tm">4:45–5:30pm</span><span class="nm">Mini Performing Team<small>Front Studio · Jania Magdaleno</small></span></li></ul></details>
+      <p class="dir">Directed by <a href="faculty.html#samantha">Samantha Magdaleno</a>, Company &amp; Performing Team Director.</p>
+    </div>
+  </div>
+</section>
+
+<section id="company" class="team">
+  <div class="wrap tgrid flip">
+    <div class="tphotos">
+      <figure class="frame"><img src="photos/team-company.jpg" width="293" height="198" alt="BDS Company dancers in black sweatshirts sitting on outdoor steps"><figcaption>BDS Company</figcaption></figure>
+      <figure class="frame sm l"><img src="photos/team-company-2.jpg" width="250" height="220" alt="BDS Company dancers with their coach at a competition"><figcaption>At competition</figcaption></figure>
+    </div>
+    <div class="ttext">
+      <span class="kick left">Competition team · Ages 5–18</span>
+      <h2>BDS Company</h2>
+      <p class="lead-p">The BDS Company consists of our highest level of dancers and is an all-genre competition team.</p>
+      <p>Dancers train 8+ hours per week in all styles of dance. <span class="draft inl">Owners to confirm</span></p>
+      <p>Dancers compete throughout the dance season while learning teamwork, responsibility, and commitment within an energetic and fun-filled atmosphere.</p>
+      <div class="sunday"><b>No Sunday competitions</b><span>BDS Company does not compete on Sundays.</span></div>
+      <details class="times"><summary><span>2026–27 company sessions</span><b>By invitation</b></summary><ul class="when"><li><span class="d">Tue</span><span class="tm">4:15–5:00pm</span><span class="nm">Jr. Company Rehearsal<small>Back Studio · Samantha Magdaleno</small></span></li><li><span class="d">Tue</span><span class="tm">5:00–5:45pm</span><span class="nm">Company Stretch/Strength<small>Back Studio · Samantha Magdaleno</small></span></li><li><span class="d">Tue</span><span class="tm">5:45–6:30pm</span><span class="nm">Teen Company Rehearsal<small>Back Studio · Samantha Magdaleno</small></span></li><li><span class="d">Tue</span><span class="tm">7:15–8:00pm</span><span class="nm">Company Tumbling<small>Back Studio · Samantha Magdaleno</small></span></li><li><span class="d">Wed</span><span class="tm">4:45–5:30pm</span><span class="nm">Mini Company<small>Back Studio · Samantha Magdaleno</small></span></li><li><span class="d">Thu</span><span class="tm">4:15–5:00pm</span><span class="nm">Jr. Company Rehearsal<small>Back Studio · Samantha Magdaleno</small></span></li><li><span class="d">Thu</span><span class="tm">5:00–5:45pm</span><span class="nm">Mini Company Acro<small>Front Studio · Samantha Magdaleno</small></span></li><li><span class="d">Thu</span><span class="tm">5:00–5:45pm</span><span class="nm">Company Feet/Legs<small>Back Studio · Jania Magdaleno</small></span></li><li><span class="d">Thu</span><span class="tm">6:30–7:15pm</span><span class="nm">Company Turns/Leaps<small>Back Studio · Samantha Magdaleno</small></span></li><li><span class="d">Thu</span><span class="tm">7:15–8:00pm</span><span class="nm">Int/Adv Acro<small>Back Studio · Samantha Magdaleno</small></span></li><li><span class="d">Thu</span><span class="tm">8:00–8:30pm</span><span class="nm">Teen Company Progressions<small>Back Studio · Samantha Magdaleno</small></span></li><li><span class="d">Thu</span><span class="tm">8:30–9:15pm</span><span class="nm">Teen Company Rehearsal<small>Back Studio · Samantha Magdaleno</small></span></li></ul></details>
+      <p class="dir">On July 4, 2026, our Company dancers represented BDS at <a href="events.html#stadium">Stadium of Fire</a> in Provo, UT.</p>
+    </div>
+  </div>
+</section>
+
+<section class="blushbg join">
+  <div class="wrap narrow">
+    <div class="card pad joincard">
+      <div>
+        <span class="kick left">How to join</span>
+        <h2>Team Classes Are by Invitation</h2>
+        <p>Team classes are marked “by invitation only” on the schedule. To ask about the Performing Team or BDS Company, call <a href="tel:+14805438759">(480) 543-8759</a> or email <a href="mailto:info@beehivedancestudio.com">info@beehivedancestudio.com</a>.</p>
+      </div>
+      <div class="jbtns"><a class="btn btn-rose" href="contact.html">Ask About Teams</a><a class="btn btn-line" href="schedule.html">Team Schedule</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="ctaband">
+  <div class="wrap">
+    <span class="kick">Every dancer starts somewhere</span>
+    <h2>Start With a Free Week</h2>
+    <p>New to Beehive? Try a week of FREE &amp; unlimited classes and find the style your dancer loves.</p>
+    <div class="ctas"><a class="btn btn-rose" href="register.html#free-week">Try a Free Week</a><a class="btn btn-glass" href="classes.html">Explore Classes</a></div>
+    <div class="tag">Dream it. Work it. Achieve it.</div>
+  </div>
+</section>
+</main>
+<footer lang="en">
+  <div class="wrap">
+    <div class="fg">
+      <div>
+        <a class="logo" href="index.html"><img src="photos/bds-logo.svg" alt="BDS logo" width="52" height="52"><span><span class="s">Beehive Dance Studio</span><span class="t">Mesa, Arizona · Est. 2016</span></span></a>
+        <p style="margin-top:16px">Mesa's dance studio for ages 2–18 since 2016.<br>Dream it. Work it. Achieve it.</p>
+        <div class="social"><a href="https://www.facebook.com/beehivedancestudio">Facebook</a><a href="https://www.instagram.com/beehivedancestudioofficial/">Instagram</a></div>
+      </div>
+      <div><h4>Mesa Studio</h4>1310 E Southern Ave #102<br>Mesa, AZ 85204<a href="tel:+14805438759">(480) 543-8759</a><a href="mailto:info@beehivedancestudio.com">info@beehivedancestudio.com</a><a href="contact.html" style="color:var(--gold)">Directions &amp; contact →</a></div>
+      <div><h4>Season</h4><p>Classes Monday–Saturday,<br><a href="schedule.html" style="display:inline;color:var(--gold)">see the schedule</a></p><p>Season runs June–May</p><p>2026–27 starts June 1</p></div>
+      <div><h4>Quick Links</h4><a href="register.html">Registration</a><a href="tuition.html">Tuition &amp; Policies</a><a href="matricula.html" lang="es">Matrícula y Políticas</a><a href="dress-code.html">Dress Code</a><a href="faq.html">FAQ</a><a href="register.html#portal">Parent Login</a></div>
+    </div>
+    <div class="legal"><span>© 2026 Beehive Dance Studio. All rights reserved.</span><span><a href="tuition.html">English</a> · <a href="matricula.html" lang="es">Español</a></span></div>
+  </div>
+</footer>
+<div class="sample-tag" lang="en">Sample 3 · Miller Street style · Teams <a href="samples.html">All samples →</a></div>
+<script>
+(function(){var h=document.querySelector('header.site'),b=h.querySelector('.burger');
+b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('open')){h.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus();}});})();
+</script>
+</body>
+</html>

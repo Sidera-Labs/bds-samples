@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faculty · Beehive Dance Studio</title>
+<meta name="description" content="Meet the Beehive Dance Studio faculty: Jania Magdaleno, Samantha Magdaleno, Anna Woolf, Tina Scarpaci and Ileanna Magdaleno.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<style>
+.roster{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;background:var(--line);border:1px solid var(--line)}
+.roster a{display:flex;flex-direction:column;align-items:center;gap:12px;padding:26px 12px 22px;background:var(--coal);text-decoration:none;text-align:center;transition:background .2s}
+.roster a:hover{background:var(--coal-2)}
+.roster .hs{width:120px;height:140px;overflow:hidden;border:3px solid #fff;outline:1.5px solid var(--gold);outline-offset:5px}
+.roster .hs img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.roster b{font-family:'Oswald',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.08em;font-size:19px;line-height:1.1;margin-top:8px}
+.roster small{font-size:12px;color:var(--muted);line-height:1.35}
+.fac{display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(36px,5vw,80px);padding:clamp(56px,6vw,84px) 0;border-bottom:1px solid #e0d9c9}
+.fac:last-child{border-bottom:0}
+.fac .left{position:relative}
+.fac .photo{position:relative;display:inline-block;isolation:isolate}
+.fac .photo img{height:250px;width:auto;border:4px solid #fff;box-shadow:0 18px 40px rgba(20,22,26,.18)}
+.fac .photo::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:1.5px solid var(--gold);z-index:-1}
+.fac .stat{margin-top:34px;padding-top:18px;border-top:1px solid #dcd5c5}
+.fac .stat b{display:block;font-family:'Oswald',sans-serif;font-weight:400;font-size:44px;line-height:1;color:#8a6a17}
+.fac .stat span{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.16em;font-size:12px;color:#50555f}
+.fac h2{font-size:clamp(44px,5vw,72px);line-height:.95;color:var(--coal)}
+.fac h2 span{color:#8a6a17}
+.fac .role{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.24em;font-size:13px;color:#8a6a17;margin:0 0 12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.fac .chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 24px}
+.fac .chips span{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.14em;font-size:12px;padding:5px 13px;border-radius:99px;background:var(--coal);color:var(--gold)}
+.fac .chips a{font-size:12.5px;color:#7a5c0e;align-self:center;margin-left:6px}
+.fac .bio{max-width:720px;font-size:16px;line-height:1.78;color:#33363d}
+.fac .bio p{margin:0 0 16px}
+.fac .soon{font-family:'Kaushan Script',cursive;font-size:28px;color:#8a6a17}
+@media (max-width:960px){.roster{grid-template-columns:repeat(3,minmax(0,1fr))}.roster a:nth-child(n+4){}}
+@media (max-width:860px){.fac{grid-template-columns:minmax(0,1fr);gap:30px}.fac .stat{display:none}}
+@media (max-width:560px){
+  .roster{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .roster a:last-child{grid-column:1/-1}
+  .roster .hs{width:96px;height:112px}
+  .roster b{font-size:16px}
+  .fac .photo img{height:220px}
+  .fac .bio{font-size:15.5px}
+}
+</style>
+</head>
+<body>
+
+<!-- fixed side tabs (DC Dance of LA's "Book a trial class" tab) -->
+<nav class="side-tabs" aria-label="Quick links" lang="en">
+  <a class="t1" href="register.html#free-week">Try a free week</a>
+  <a class="t2" href="tel:+14805438759">Call (480) 543-8759</a>
+</nav>
+
+<header lang="en">
+  <input type="checkbox" id="menu" aria-label="Open menu">
+  <div class="nav">
+    <a class="brand" href="index.html">
+      <img src="photos/bds-logo.svg" alt="BDS logo" width="40" height="50">
+      <span>Beehive Dance Studio<small>Mesa, Arizona</small></span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="classes.html">Classes</a><a href="teams.html">Teams</a><a href="schedule.html">Schedule</a><a href="tuition.html">Tuition</a><div class="dd"><a class="on" href="studio.html" aria-haspopup="true">About</a><div class="dd-menu"><a class="on" href="faculty.html" aria-current="page">Faculty</a><a href="studio.html">Our Studio</a><a href="dress-code.html">Dress Code</a><a href="faq.html">FAQ</a></div></div><a href="events.html">Events</a><a href="contact.html">Contact</a>
+    </nav>
+    <div class="actions">
+      <a class="lang" href="matricula.html" lang="es">Español</a>
+      <a class="btn btn-gold" href="register.html">Register</a>
+      <label class="burger" for="menu" aria-label="Menu"><i></i></label>
+    </div>
+  </div>
+  <div class="drawer">
+    <a href="classes.html">Classes</a><a href="teams.html">Teams</a><a href="schedule.html">Schedule</a><a href="tuition.html">Tuition</a><span class="dsub">About</span><a class="in on" href="faculty.html" aria-current="page">Faculty</a><a class="in" href="studio.html">Our Studio</a><a class="in" href="dress-code.html">Dress Code</a><a class="in" href="faq.html">FAQ</a><a href="events.html">Events</a><a href="contact.html">Contact</a>
+    <div class="btns"><a class="btn btn-gold" href="register.html">Register</a><a class="btn btn-line" href="tel:+14805438759">Call (480) 543-8759</a></div>
+  </div>
+</header>
+
+<main>
+<section class="phero">
+  <div class="ghost" aria-hidden="true">Faculty</div>
+  <div class="wrap phero-in solo">
+    <div class="phero-tx">
+      <ol class="crumbs" aria-label="Breadcrumb"><li><a href="index.html">Home</a></li><li><a href="studio.html">About</a></li><li><span aria-current="page">Faculty</span></li></ol>
+      <span class="kicker">Our teachers</span>
+      <h1>Meet the<span>Faculty</span></h1>
+      <p class="intro">A Juilliard-trained ballet mistress, a company-level instructor with 25 years in the Valley, and teachers who trained at Beehive themselves. <b>Traditional training with a strong focus on technique.</b></p>
+      <div class="btns"><a class="btn btn-gold" href="#jania">Read their bios</a><a class="btn btn-line" href="schedule.html">Who teaches when</a></div>
+    </div>
+    
+  </div>
+</section>
+<section class="sec black" style="padding:0 0 64px">
+  <div class="wrap" style="margin-top:-40px;position:relative">
+    <nav class="roster" aria-label="Teachers"><a href="#jania"><span class="hs"><img src="photos/faculty-jania.jpg" width="155" height="199" alt=""></span><b>Jania<br>Magdaleno</b><small>Owner</small></a><a href="#samantha"><span class="hs"><img src="photos/faculty-samantha.jpg" width="162" height="227" alt=""></span><b>Samantha<br>Magdaleno</b><small>Company &amp; Performing Team Director</small></a><a href="#anna"><span class="hs"><img src="photos/faculty-anna.jpg" width="170" height="226" alt=""></span><b>Anna<br>Woolf</b><small>Ballet Mistress</small></a><a href="#tina"><span class="hs"><img src="photos/faculty-tina.jpg" width="197" height="200" alt=""></span><b>Tina<br>Scarpaci</b><small>Tap</small></a><a href="#ileanna"><span class="hs"><img src="photos/faculty-ieanna.jpg" width="194" height="283" alt=""></span><b>Ileanna<br>Magdaleno</b><small>Tumbling, Pom, Hip Hop</small></a></nav>
+  </div>
+</section>
+
+<section class="sec light" style="padding-top:24px;padding-bottom:40px">
+  <div class="wrap">
+<article class="fac" id="jania">
+  <div class="left">
+    <div class="photo"><img src="photos/faculty-jania.jpg" width="155" height="199" alt="Jania Magdaleno, outdoors"></div>
+    <div class="stat"><b>25</b><span>years teaching company level in the Valley</span></div>
+  </div>
+  <div>
+    <p class="role">Owner</p>
+    <h2>Jania <span>Magdaleno</span></h2>
+    <div class="chips"><span>Jazz</span><span>Ballet</span><span>Tap</span><span>Tumbling</span><span>Performing</span><span>Company</span><a href="schedule.html">On the schedule as JM</a></div>
+    <div class="bio"><p>Jania has been a company level instructor in the valley for the past 25 years. She has been artistic director for Club Dance Studio, Centrestage Dance, and Adage Dance Studio. She has also taught at Dance Studio C, Dance Connection Scottsdale, and Classic Image Dance. Jania has helped train many of the country's most well-known dancers from Phoenix. These dancers have been featured in Dance Moms, America's Got Talent, Disney's Make Your Mark, and numerous commercials and professional dancing jobs.</p><p>Jania was formerly trained under the direction of Julie Renn &amp; David Garcia and was also a member of the Mesa Stars! Jania continues to increase her dance education &amp; training through convention experiences with faculty members of Jump, Nuvo, 24Seven, Radix, Velocity, Adrenaline, West Coast Dance Explosion, LADanceMagic, and the Dance Teacher Summit.</p></div>
+  </div>
+</article>
+<article class="fac" id="samantha">
+  <div class="left">
+    <div class="photo"><img src="photos/faculty-samantha.jpg" width="162" height="227" alt="Samantha Magdaleno, in front of plants"></div>
+    <div class="stat"><b>2018</b><span>teaching at BDS since</span></div>
+  </div>
+  <div>
+    <p class="role">Company &amp; Performing Team Director</p>
+    <h2>Samantha <span>Magdaleno</span></h2>
+    <div class="chips"><span>Jazz</span><span>Tumbling</span><span>Hip Hop</span><a href="schedule.html">On the schedule as SM</a></div>
+    <div class="bio"><p>Samantha Magdaleno is the Company &amp; Performing Team Director for BDS as well as the Pom Coach at Heritage Academy Mesa. Samantha graduated in May 2023 from Heritage Academy Mesa as well as from Rio Salado College with 2 associate degrees. Samantha has been a competitive level dancer as long as she can remember. She received her formal training at Dance Connection Scottsdale, Club Dance, Centrestage, and Beehive Dance Studio starting at the age of 2!</p><p>Samantha began teaching for Beehive Dance Studio in 2018 at the age of 13! She also choreographed numerous pieces for Heritage Academy Mesa beginning, intermediate, advanced and Company level classes as well as Mt View Elevate Dance Company. Samantha has grown up competing and attending dance conventions such as Jump, Nuvo, 24Seven, Radix, Velocity, and the Dance Awards. Samantha continues to increase her dance education through conventions and master classes in all styles of dance each year.</p><p>Samantha has a passion for teaching children of all ages and enjoys seeing each child's excitement and growth while they learn. Proper technique and sharing the passion of dance are important aspects of her classroom. Samantha's positive attitude, energy, creativity, and technical training make her a favorite teacher among dancers of all ages.</p></div>
+  </div>
+</article>
+<article class="fac" id="anna">
+  <div class="left">
+    <div class="photo"><img src="photos/faculty-anna.jpg" width="170" height="226" alt="Anna Woolf in a yellow knit wrap, in the desert"></div>
+    <div class="stat"><b>Juilliard</b><span>School graduate</span></div>
+  </div>
+  <div>
+    <p class="role">Ballet Mistress</p>
+    <h2>Anna <span>Woolf</span></h2>
+    <div class="chips"><span>Ballet</span><a href="schedule.html">On the schedule as AW</a></div>
+    <div class="bio"><p>Anna Woolf is a graduate of the Juilliard School in New York City. She danced professionally in NYC with Adam Barruch, Company XIV, and Carolyn Dorfman Dance and worked with dance photographer Jordan Matter. Her career allowed her to tour along the East Coast and Poland, both performing and teaching dancers (and non-dancers) from elementary age through college.</p><p>Anna is a native of Mesa, and began her dance training at Eastside Ballet Center, under the direction of Connie Stine. During her training, she also danced professionally with local companies and won the Arizona Young Artists Competition in Modern Dance in 2001. Anna has been a guest teacher all over the southwest, teaching and choreographing for high school musicals and for the Arizona Thespian Festival.</p></div>
+  </div>
+</article>
+<article class="fac" id="tina">
+  <div class="left">
+    <div class="photo"><img src="photos/faculty-tina.jpg" width="197" height="200" alt="Tina Scarpaci in a denim jacket"></div>
+    
+  </div>
+  <div>
+    <p class="role">Tap</p>
+    <h2>Tina <span>Scarpaci</span></h2>
+    <div class="chips"><span>Tap</span><a href="schedule.html">On the schedule as TS</a></div>
+    <div class="bio"><p class="soon">Bio coming soon.</p><p>Tina teaches Tap II, Tap III and Jazz II on Thursdays in the Front Studio.</p></div>
+  </div>
+</article>
+<article class="fac" id="ileanna">
+  <div class="left">
+    <div class="photo"><img src="photos/faculty-ieanna.jpg" width="194" height="283" alt="Ileanna Magdaleno in a blue dress on a city bridge"></div>
+    
+  </div>
+  <div>
+    <p class="role">Tumbling, Pom, Hip Hop, Lyrical, Jazz <span class="draft">Owners to confirm: is this bio current for 2026–27?</span></p>
+    <h2>Ileanna <span>Magdaleno</span></h2>
+    <div class="chips"><span>Tumbling</span><span>Pom</span><span>Hip Hop</span><span>Lyrical</span><span>Jazz</span></div>
+    <div class="bio"><p>Ileanna graduated from Heritage Academy Mesa and Rio Salado College with 2 associate degrees in May 2025. Ileanna has been dancing since the age of 2 and received her formal training at Club Dance Studio, Centrestage, Jukebox, Dauntless Athletics &amp; Beehive Dance Studio. Ileanna was also part of Heritage Dance Company from 8th grade through her Sr. Year.</p><p>Ileanna has been dancing competitively since the age of 4 and attended various conventions throughout the country including Jump, Nuvo, 24Seven, Radix, Velocity, and Dance Awards. Ileanna has been an assistant teacher at BDS since its inception. Ileanna was awarded a scholarship to American Dance and Musical Academy in LA, but has chosen to serve a mission for the Church of Jesus Christ of Latter-day Saints in the Spring/Summer 2026. We are excited to have Ileanna on our faculty until her mission service.</p></div>
+  </div>
+</article>
+
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Free &amp; unlimited</span>
+      <h2 style="margin-top:12px">Try a <span>free week</span></h2>
+      <p>Unsure what style your child will love most? No worries, check them all out! <b>FREE &amp; UNLIMITED dance classes for a week.</b> We're confident that your child will find the perfect class!</p>
+    </div>
+    <div class="btns">
+      <a class="btn btn-gold" href="register.html#free-week">Try a free week</a>
+      <a class="btn btn-line" href="schedule.html">See the schedule</a>
+      <a class="btn btn-line" href="tel:+14805438759">Call (480) 543-8759</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER with sign-up form -->
+<footer id="contact" lang="en">
+  <div class="wrap fgrid">
+    <div class="fform">
+      <h2>Let's get moving</h2>
+      <p class="lead">Sign up for updates, or ask us anything about classes and the free trial week.</p>
+      <form class="form" action="#" onsubmit="return false">
+        <div><label for="fn">First name *</label><input id="fn" required></div>
+        <div><label for="ln">Last name *</label><input id="ln" required></div>
+        <div><label for="em">Email *</label><input id="em" type="email" required></div>
+        <div><label for="ph">Phone</label><input id="ph" type="tel"></div>
+        <div class="full"><label for="msg">Your message</label><textarea id="msg" rows="2"></textarea></div>
+        <div class="row"><small>Sample form: not connected yet.</small><button class="btn btn-dark" type="submit">Submit</button></div>
+      </form>
+    </div>
+    <div class="contact">
+      <div class="flogo"><img src="photos/bds-logo.svg" alt="BDS logo"><b>Beehive<br>Dance Studio</b></div>
+      <p>1310 E Southern Ave #102<br>Mesa, AZ 85204</p>
+      <p><a href="tel:+14805438759">(480) 543-8759</a></p>
+      <p><a href="mailto:info@beehivedancestudio.com">info@beehivedancestudio.com</a></p>
+      <p class="fhours">Classes Monday–Saturday · <a href="schedule.html">see the schedule</a></p>
+      <hr>
+      <a class="btn" href="register.html#free-week">Try a free week now</a>
+    </div>
+    <div>
+      <ul class="flinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="classes.html">Classes</a></li>
+        <li><a href="teams.html">Teams</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="tuition.html">Tuition &amp; Policies</a></li>
+        <li><a href="matricula.html" lang="es">Matrícula y Políticas</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="faculty.html">Faculty</a></li>
+        <li><a href="studio.html">Our Studio</a></li>
+        <li><a href="dress-code.html">Dress Code</a></li>
+        <li><a href="events.html">Gallery &amp; Events</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="social">
+        <a href="https://www.facebook.com/beehivedancestudio" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.6 2 10.6 3.4 10.6 5.8V8H8.5v3h2.1v11H14V11h2.6l.4-3z"/></svg></a>
+        <a href="https://www.instagram.com/beehivedancestudioofficial/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="copy">© 2026 Beehive Dance Studio · Est. 2016 · Mesa, Arizona · <a href="matricula.html" lang="es">Español</a></div>
+</footer>
+
+<div class="sample-tag" lang="en">Sample 4 · DC Dance of LA style · Faculty <a href="samples.html">All samples →</a></div>
+</body>
+</html>

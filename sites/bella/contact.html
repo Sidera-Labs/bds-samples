@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact · Beehive Dance Studio</title>
+<meta name="description" content="Contact Beehive Dance Studio: 1310 E Southern Ave #102, Mesa, AZ 85204 · (480) 543-8759 · info@beehivedancestudio.com">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<style>
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.cinfo{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ci{background:#fff;border:1px solid #f0e8d8;border-radius:20px;padding:20px 22px;text-decoration:none;display:block}
+a.ci:hover{border-color:var(--gold)}
+.ci.wide{grid-column:1/-1;display:flex;gap:16px;align-items:center}
+.ci.wide .ic{flex:none;margin:0}
+.ci .ic{width:42px;height:42px;border-radius:12px;background:var(--ink);color:var(--gold);display:grid;place-items:center;font-size:19px;margin-bottom:12px}
+.ci b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.ci span{display:block;font-weight:700;margin-top:4px;font-size:15.5px;overflow-wrap:anywhere}
+.ci small{display:block;color:var(--gold-d);font-weight:700;margin-top:8px;font-size:13px}
+.map{position:relative;margin-top:16px;height:300px;border-radius:24px;overflow:hidden;background:#efe8d8;border:1px solid #e6dcc6}
+.map::before{content:"";position:absolute;inset:0;background:
+  linear-gradient(90deg,transparent 0 calc(18% - 5px),#fff calc(18% - 5px) calc(18% + 5px),transparent 0),
+  linear-gradient(90deg,transparent 0 calc(52% - 4px),#fbf7ef calc(52% - 4px) calc(52% + 4px),transparent 0),
+  linear-gradient(90deg,transparent 0 calc(82% - 4px),#fbf7ef calc(82% - 4px) calc(82% + 4px),transparent 0),
+  linear-gradient(180deg,transparent 0 calc(22% - 4px),#fbf7ef calc(22% - 4px) calc(22% + 4px),transparent 0),
+  linear-gradient(180deg,transparent 0 calc(86% - 4px),#fbf7ef calc(86% - 4px) calc(86% + 4px),transparent 0)}
+.map .blk{position:absolute;border-radius:8px;background:#e4dac2}
+.map .road{position:absolute;left:0;right:0;top:calc(56% - 14px);height:28px;background:#fff;border-top:2px solid #e9d39b;border-bottom:2px solid #e9d39b}
+.map .road span{position:absolute;left:16px;top:4px;font-size:12px;font-weight:800;letter-spacing:.12em;color:#8a6a12}
+.map .pin{position:absolute;left:58%;top:calc(56% - 76px);transform:translateX(-50%);display:flex;flex-direction:column;align-items:center}
+.map .pin b{background:var(--ink);color:#fff;border-radius:12px;padding:8px 12px;font-size:12.5px;white-space:nowrap;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.map .pin b em{font-style:normal;color:var(--gold)}
+.map .pin i{width:16px;height:16px;background:var(--gold);border:3px solid #fff;border-radius:50%;margin-top:6px;box-shadow:0 0 0 6px rgba(206,163,60,.3)}
+.map .lbl{position:absolute;font-size:11px;font-weight:700;color:#8b8472;letter-spacing:.06em}
+.map .ns{position:absolute;right:14px;top:12px;font-size:11px;color:#8b8472;background:rgba(255,255,255,.8);padding:3px 8px;border-radius:99px}
+.map .go{position:absolute;left:14px;bottom:14px}
+.map .go .btn{padding:10px 18px;font-size:14px}
+.formcard{background:#fff;border:1px solid #f0e8d8;border-radius:26px;padding:32px;box-shadow:0 18px 40px rgba(20,22,26,.07)}
+.formcard h2{text-align:left;font-size:30px}
+.formcard .ph{display:inline-block;font-size:11px;background:#fff4d6;color:#8a6a12;border:1px dashed #d9b45a;border-radius:6px;padding:2px 8px;margin-top:10px}
+.f{display:grid;gap:6px;margin-top:16px}
+.f label{font-weight:700;font-size:14px}
+.f label i{color:var(--pink);font-style:normal}
+.f input,.f textarea{font:inherit;font-size:15px;padding:13px 15px;border:1.5px solid #e6dcc6;border-radius:14px;background:var(--cream);width:100%}
+.f input:focus,.f textarea:focus{outline:none;border-color:var(--gold);background:#fff}
+.f textarea{min-height:140px;resize:vertical}
+.formcard .btn{margin-top:20px;border:0;cursor:pointer;font-family:inherit}
+.thanks{display:none;margin-top:16px;background:var(--cream);border:1px solid #efe3c4;border-radius:14px;padding:14px 16px;font-weight:600}
+.thanks.on{display:block}
+.social{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+.social a{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;border:1px solid #e6dcc6;background:#fff;border-radius:99px;padding:10px 16px;font-size:14px}
+.social a:hover{border-color:var(--gold);color:var(--gold-d)}
+.social .dot{width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--gold);display:grid;place-items:center;font-size:13px;font-weight:800}
+.bldg{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center}
+.bldg img{width:460px;height:auto;border-radius:14px;border:8px solid #fff;box-shadow:0 22px 46px rgba(20,22,26,.18);transform:rotate(-1.5deg)}
+.bldg h2{text-align:left}
+@media (max-width:1000px){.cgrid{grid-template-columns:1fr}.bldg{grid-template-columns:1fr}.bldg img{width:min(100%,460px);justify-self:center}}
+@media (max-width:520px){.cinfo{grid-template-columns:1fr}.formcard{padding:24px 20px}.map{height:260px}.map .pin{left:60%}}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar" lang="en">✨ <b>2026–27 season</b> is enrolling now · Try a full week of classes free <a href="register.html#free-week">Book your free week →</a></div>
+
+<header lang="en">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <img src="photos/bds-logo.svg" alt="BDS logo" width="38" height="48">
+      <span>Beehive Dance Studio</span>
+    </a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Open the menu">
+    <label for="menu-toggle" class="menu-btn" title="Menu"><span class="bars"></span></label>
+    <nav class="links" aria-label="Main menu"><a href="classes.html">Classes</a><a href="teams.html">Teams</a><a href="schedule.html">Schedule</a><a href="tuition.html">Tuition</a><div class="drop"><button type="button" class="drop-btn" aria-haspopup="true">About <span class="car">▾</span></button><div class="drop-menu"><a href="faculty.html">Faculty<small>Meet our teachers</small></a><a href="studio.html">Our Studio<small>Studios &amp; ALVAS floors</small></a><a href="dress-code.html">Dress Code<small>What to wear to class</small></a><a href="faq.html">FAQ<small>Answers for parents</small></a></div></div><a href="events.html">Events</a><a href="contact.html" aria-current="page">Contact</a><div class="m-only"><a href="matricula.html" lang="es">Español</a><a href="tel:+14805438759">Call (480) 543-8759</a></div></nav>
+    <div class="actions"><a class="lang" href="matricula.html" lang="es" title="Matrícula y Políticas en español">EN | <b>Español</b></a><a class="btn btn-gold" href="register.html">Register</a></div>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-hero" style="--after:var(--cream)">
+  <div class="wrap">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep" aria-hidden="true">◆</span><span aria-current="page">Contact</span></nav>
+      <span class="pill">📍 Mesa, Arizona</span>
+      <h1>Visit or <em>get in touch</em></h1>
+      <p class="lead">Questions about classes, the free week or registration? Call, email or stop by the studio on E Southern Ave.</p>
+      <div class="btns"><a class="btn btn-gold" href="tel:+14805438759">Call (480) 543-8759</a><a class="btn btn-ghost" href="mailto:info@beehivedancestudio.com">Email Us</a></div>
+    </div>
+    <aside class="glance" aria-label="Visit &amp; contact"><div class="n">Visit &amp; contact</div><ul><li><b>Address</b><span>1310 E Southern Ave #102, Mesa, AZ 85204</span></li><li><b>Phone</b><span><a href="tel:+14805438759" style="color:#fff">(480) 543-8759</a></span></li><li><b>Email</b><span><a href="mailto:info@beehivedancestudio.com" style="color:#fff;overflow-wrap:anywhere">info@beehivedancestudio.com</a></span></li><li><b>Classes</b><span>Monday–Saturday, <a href="schedule.html" style="color:#fff">see the schedule</a></span></li></ul></aside>
+  </div>
+</section>
+
+<section class="sec cream" style="padding-top:44px">
+  <div class="wrap cgrid">
+    <div>
+      <div class="cinfo">
+        <a class="ci" href="https://www.google.com/maps/search/?api=1&amp;query=1310+E+Southern+Ave+%23102%2C+Mesa%2C+AZ+85204"><div class="ic">⌂</div><b>Visit</b><span>1310 E Southern Ave #102<br>Mesa, AZ 85204</span><small>Get directions →</small></a>
+        <a class="ci" href="tel:+14805438759"><div class="ic">✆</div><b>Call</b><span>(480) 543-8759</span><small>Tap to call →</small></a>
+        <a class="ci wide" href="mailto:info@beehivedancestudio.com"><div class="ic">✉</div><div><b>Email</b><span>info@beehivedancestudio.com</span><small>Send an email →</small></div></a>
+        <a class="ci wide" href="schedule.html"><div class="ic">◷</div><div><b>Classes</b><span>Monday–Saturday, in the Front &amp; Back Studios</span><small>See the schedule →</small></div></a>
+      </div>
+      <div class="map" role="img" aria-label="Simple map: Beehive Dance Studio on E Southern Ave in Mesa">
+        <div class="blk" style="left:3%;top:30%;width:12%;height:18%"></div><div class="blk" style="left:21%;top:30%;width:28%;height:18%"></div>
+        <div class="blk" style="left:55%;top:30%;width:24%;height:18%"></div><div class="blk" style="left:85%;top:30%;width:13%;height:18%"></div>
+        <div class="blk" style="left:21%;top:66%;width:28%;height:14%"></div><div class="blk" style="left:55%;top:66%;width:24%;height:14%"></div>
+        <div class="road"><span>E SOUTHERN AVE</span></div>
+        <div class="pin"><b>Beehive Dance Studio <em>#102</em></b><i></i></div>
+        <div class="ns">Not to scale</div>
+        <div class="go"><a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&amp;query=1310+E+Southern+Ave+%23102%2C+Mesa%2C+AZ+85204">Open in Google Maps →</a></div>
+      </div>
+      <p class="note" style="margin-top:12px">On E Southern Ave between S Doran and S Spur, near S Stapley Dr and Mesa High School.</p>
+      <h3 style="margin-top:28px;font-size:20px">Follow us</h3>
+      <div class="social"><a href="https://www.facebook.com/beehivedancestudio"><span class="dot">f</span>Facebook</a><a href="https://www.instagram.com/beehivedancestudioofficial/"><span class="dot">◎</span>@beehivedancestudioofficial</a></div>
+    </div>
+    <div class="formcard" id="form">
+      <span class="eyebrow">Send a message</span>
+      <h2 style="margin-top:14px">Contact <span class="hl">us</span></h2>
+      <span class="ph">Sample form, not connected</span>
+      <form id="cform" action="contact.html" method="post">
+        <div class="f"><label for="n">Name: <i>*</i></label><input id="n" name="name" type="text" placeholder="Enter text here" required></div>
+        <div class="f"><label for="e">Email: <i>*</i></label><input id="e" name="email" type="email" placeholder="Enter email address" required></div>
+        <div class="f"><label for="s">Subject: <i>*</i></label><input id="s" name="subject" type="text" placeholder="Enter text here" required></div>
+        <div class="f"><label for="m">Message: <i>*</i></label><textarea id="m" name="message" placeholder="Enter your comment here" required></textarea></div>
+        <button class="btn btn-gold" type="submit">Submit</button>
+        <div class="thanks" id="thanks" role="status">Thank you for contacting us! If needed, you will hear back within 48-72 hours.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap bldg">
+    <img src="photos/studio-exterior.jpg" width="614" height="319" alt="The studio's tan stone building on E Southern Ave at sunset">
+    <div>
+      <span class="eyebrow">Find us</span>
+      <h2 style="margin-top:14px">Look for our <span class="hl">building</span></h2>
+      <p style="color:#3d424b">We're in suite #102 of the tan stone building on E Southern Ave in Mesa. Classes run in our Front Studio and Back Studio, Monday through Saturday.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px"><a class="btn btn-dark" href="studio.html">Tour our studio →</a><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=1310+E+Southern+Ave+%23102%2C+Mesa%2C+AZ+85204">Get directions</a></div>
+    </div>
+  </div>
+</section>
+<section class="cta compact">
+  <svg class="hex" viewBox="0 0 100 100" aria-hidden="true"><path fill="currentColor" d="M25 5h50l25 45-25 45H25L0 50z"/></svg>
+  <div class="wrap">
+    <div class="panel"><img src="photos/bds-logo-tagline.jpg" width="250" height="540" alt="BDS logo with the studio motto: Dream it. Work it. Achieve it."></div>
+    <div>
+      <h2>Come dance <em>with us</em></h2>
+      <p class="sub">Try a full week of classes free. Enrollment for the 2026–27 season is open.</p>
+      <div class="btns"><a class="btn btn-gold" href="register.html#free-week">Book Your Free Week →</a><a class="btn btn-ghost" href="tel:+14805438759">Call (480) 543-8759</a></div>
+      <small>1310 E Southern Ave #102, Mesa, AZ 85204 · <a href="mailto:info@beehivedancestudio.com" style="color:inherit">info@beehivedancestudio.com</a></small>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer lang="en">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="brand" href="index.html"><img src="photos/bds-logo.svg" alt="BDS logo" width="38" height="48"><span>Beehive Dance Studio</span></a>
+        <p>Dream it. Work it. Achieve it. Dance classes for ages 2–18 in Mesa, Arizona, since 2016.</p>
+      </div>
+      <div><h4>Visit</h4>1310 E Southern Ave #102<br>Mesa, AZ 85204<a href="https://www.google.com/maps/search/?api=1&amp;query=1310+E+Southern+Ave+%23102%2C+Mesa%2C+AZ+85204">Get directions →</a><span class="hrs">Classes Monday–Saturday, <a href="schedule.html">see the schedule</a></span></div>
+      <div><h4>Contact</h4><a href="tel:+14805438759">(480) 543-8759</a><a href="mailto:info@beehivedancestudio.com">info@beehivedancestudio.com</a><a href="https://www.facebook.com/beehivedancestudio">Facebook</a><a href="https://www.instagram.com/beehivedancestudioofficial/">Instagram</a></div>
+      <div><h4>Dance</h4><a href="classes.html">Classes</a><a href="teams.html">Teams</a><a href="schedule.html">Schedule</a><a href="register.html">Register</a><a href="events.html">Gallery &amp; Events</a></div>
+      <div><h4>Families</h4><a href="tuition.html">Tuition &amp; Policies</a><a href="matricula.html" lang="es">Matrícula y Políticas</a><a href="faculty.html">Faculty</a><a href="studio.html">Our Studio</a><a href="dress-code.html">Dress Code</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div>
+    </div>
+    <div class="legal"><span>© 2026 Beehive Dance Studio · Est. 2016</span><span><a href="index.html" class="on">English</a> | <a href="matricula.html" lang="es">Español</a></span></div>
+  </div>
+</footer>
+
+<div class="sample-tag" lang="en">Sample 1 · Bella Ballet style · Contact <a href="samples.html">All samples →</a></div>
+<script>
+document.getElementById('cform').addEventListener('submit',function(e){
+  e.preventDefault();
+  document.getElementById('thanks').classList.add('on');
+});
+</script>
+</body>
+</html>

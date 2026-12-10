@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026–27 Schedule · Beehive Dance Studio</title>
+<meta name="description" content="The Beehive Dance Studio 2026–27 weekly class schedule, Monday to Saturday, Front Studio and Back Studio.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<style>
+.legend{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-size:13.5px;color:#3d424b}
+.legend .flag{font-size:11.5px;padding:3px 9px}
+.st{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:99px}
+.st-f{background:#f8eed3;color:#7a5d12}.st-b{background:#dff1f3;color:#1f6f78}.st-x{background:var(--blush);color:#9c2f7f}
+.tools{display:grid;grid-template-columns:1fr;gap:18px;background:#fff;border:1px solid #f0e8d8;border-radius:22px;padding:22px 24px;box-shadow:0 14px 34px rgba(20,22,26,.05)}
+.tools>div+div{border-top:1px dashed #eadcb6;padding-top:16px}
+.tools h3{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{font:inherit;font-size:13.5px;font-weight:700;padding:8px 14px;border-radius:99px;border:1px solid #e3d6b8;background:#fff;color:#3b3f47;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--gold);border-color:var(--ink)}
+.days{margin-top:26px;display:grid;gap:26px}
+.day{background:#fff;border:1px solid #f0e8d8;border-radius:24px;overflow:hidden;box-shadow:0 16px 36px rgba(20,22,26,.06)}
+.day-h{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--ink);color:#fff;padding:16px 24px;position:relative;overflow:hidden}
+.day-h h2{font-size:26px;text-align:left;letter-spacing:-.01em}
+.day-h h2 span{color:var(--gold)}
+.day-h p{margin:0;font-size:13px;color:#b9bdc6;text-align:right}
+.sch{width:100%;border-collapse:collapse;table-layout:fixed}
+.sch th:first-child{width:170px}
+.sch th{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:left;padding:12px 24px;background:var(--cream);border-bottom:1px solid #efe3c4}
+.sch td{padding:14px 24px;border-bottom:1px solid #f1ead9;vertical-align:top}
+.sch tr:last-child td{border-bottom:0}
+.sch td.time{white-space:nowrap;font-weight:800;font-size:15px}
+.sch td.time small{display:block;font-weight:400;color:var(--muted);font-size:12.5px}
+.sch td.both{background:linear-gradient(90deg,#fff,var(--blush),#fff);text-align:center}
+.cl b{display:block;font-size:15.5px}
+.cl .meta{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+.cl .ag{font-weight:700;color:#7a5d12}
+.cl .flag{display:inline-block;margin-top:6px;margin-right:4px}
+.cl.wl b{font-style:italic;color:#6b6f78}
+.sch td.dim{opacity:.18}
+.sch .stl{display:none}
+.none{padding:18px 24px;color:var(--muted);font-size:14px;margin:0}
+.after{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;margin-top:44px}
+.price-mini{list-style:none;margin:10px 0 0;padding:0}
+.price-mini li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px dashed #e8d9b2;font-size:14.5px}
+.price-mini li b{color:var(--gold-d)}
+.keyt{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px;font-size:14px}
+.keyt b{display:inline-block;width:32px;color:var(--gold-d)}
+@media (max-width:900px){.after{grid-template-columns:1fr}.tools{grid-template-columns:1fr}}
+@media (max-width:760px){
+  .sch thead{display:none}
+  .sch,.sch tbody{display:block}
+  .sch tr{display:grid;grid-template-columns:78px 1fr;column-gap:14px;padding:14px 16px;border-bottom:1px solid #f1ead9}
+  .sch tr:last-child{border-bottom:0}
+  .sch td{display:block;padding:0;border:0}
+  .sch td.time{grid-row:1/span 3;width:auto;white-space:normal;font-size:14px;line-height:1.3;padding-top:2px}
+  .sch td.cell{grid-column:2}
+  .sch td.cell+td.cell{margin-top:12px;padding-top:12px;border-top:1px dashed #eadcb6}
+  .sch td.empty{display:none}
+  .sch td.empty+td.cell{margin-top:0;padding-top:0;border-top:0}
+  .sch td.dim{display:none}
+  .sch td.dim+td.cell{margin-top:0;padding-top:0;border-top:0}
+  .sch td.both{background:none;text-align:left}
+  .sch .stl{display:inline-flex;margin-bottom:5px}
+  .day-h{padding:14px 18px}.day-h h2{font-size:22px}
+  .none{padding:16px 18px}
+}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar" lang="en">✨ <b>2026–27 season</b> is enrolling now · Try a full week of classes free <a href="register.html#free-week">Book your free week →</a></div>
+
+<header lang="en">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <img src="photos/bds-logo.svg" alt="BDS logo" width="38" height="48">
+      <span>Beehive Dance Studio</span>
+    </a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Open the menu">
+    <label for="menu-toggle" class="menu-btn" title="Menu"><span class="bars"></span></label>
+    <nav class="links" aria-label="Main menu"><a href="classes.html">Classes</a><a href="teams.html">Teams</a><a href="schedule.html" aria-current="page">Schedule</a><a href="tuition.html">Tuition</a><div class="drop"><button type="button" class="drop-btn" aria-haspopup="true">About <span class="car">▾</span></button><div class="drop-menu"><a href="faculty.html">Faculty<small>Meet our teachers</small></a><a href="studio.html">Our Studio<small>Studios &amp; ALVAS floors</small></a><a href="dress-code.html">Dress Code<small>What to wear to class</small></a><a href="faq.html">FAQ<small>Answers for parents</small></a></div></div><a href="events.html">Events</a><a href="contact.html">Contact</a><div class="m-only"><a href="matricula.html" lang="es">Español</a><a href="tel:+14805438759">Call (480) 543-8759</a></div></nav>
+    <div class="actions"><a class="lang" href="matricula.html" lang="es" title="Matrícula y Políticas en español">EN | <b>Español</b></a><a class="btn btn-gold" href="register.html">Register</a></div>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-hero" style="--after:var(--cream)">
+  <div class="wrap">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep" aria-hidden="true">◆</span><span aria-current="page">Schedule</span></nav>
+      <span class="pill">📅 Enroll today!</span>
+      <h1>The 2026–27 <em>weekly schedule</em></h1>
+      <p class="lead">Every class, every day, in both studios. Filter by style to find the right class for your dancer, then come try it free for a week.</p>
+      <div class="btns"><a class="btn btn-gold" href="register.html">Register →</a><a class="btn btn-ghost" href="tuition.html">Tuition</a></div>
+    </div>
+    <aside class="glance" aria-label="2026–27 season"><div class="n">2026–27 season</div><ul><li><b>Season</b><span>June 1, 2026 – May 2027</span></li><li><b>Days</b><span>Monday–Saturday. No Sunday classes</span></li><li><b>Studios</b><span>Front Studio &amp; Back Studio</span></li><li><b>Levels</b><span>Classes for all levels, beginners through advanced</span></li><li><b>Enroll</b><span><a href="tel:+14805438759" style="color:#fff">(480) 543-8759</a></span></li></ul></aside>
+  </div>
+</section>
+
+<div class="jump" aria-label="Jump to a day"><div class="wrap"><span class="lbl">Jump to</span><a href="#mon">Monday</a><a href="#tue">Tuesday</a><a href="#wed">Wednesday</a><a href="#thu">Thursday</a><a href="#fri">Friday</a><a href="#sat">Saturday</a></div></div>
+
+<section class="sec cream" style="padding-top:44px">
+  <div class="wrap">
+    <div class="tools">
+      <div><h3>Show me</h3><div class="filters" role="group" aria-label="Filter classes by style"><button type="button" data-f="all" aria-pressed="true">All classes</button><button type="button" data-f="princess" aria-pressed="false">Princess Combo</button><button type="button" data-f="ballet" aria-pressed="false">Ballet</button><button type="button" data-f="tap" aria-pressed="false">Tap</button><button type="button" data-f="jazz" aria-pressed="false">Jazz &amp; Lyrical</button><button type="button" data-f="hiphop" aria-pressed="false">Hip Hop</button><button type="button" data-f="tumbling" aria-pressed="false">Tumbling</button><button type="button" data-f="teams" aria-pressed="false">Teams</button></div></div>
+      <div><h3>Key</h3><div class="legend"><span class="st st-f">Front Studio</span><span class="st st-b">Back Studio</span><i class="flag f-i">Invitation only</i><i class="flag f-p">Teacher placement</i><i class="flag f-w">Waitlist only</i></div></div>
+    </div>
+    <div class="days">
+    <article class="day" id="mon">
+      <div class="day-h"><h2>Monday</h2><p>7 classes · 4:00 pm – 7:00 pm</p></div>
+      <table class="sch"><thead><tr><th scope="col">Time</th><th scope="col">Front Studio</th><th scope="col">Back Studio</th></tr></thead><tbody><tr><td class="time">4:00 pm<small>to 4:45 pm</small></td><td class="cell" data-tags="hiphop tumbling"><span class="st st-f stl">Front Studio</span><span class="cl"><b>Hip Hop/Tumble</b><span class="meta"><span class="ag">Ages 4–7</span> · Tarika Scholes</span></span></td><td class="cell" data-tags="teams"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Jr Performing Team</b><span class="meta">Samantha Magdaleno</span><i class="flag f-i">Invitation only</i></span></td></tr><tr><td class="time">4:45 pm<small>to 5:30 pm</small></td><td class="cell both" colspan="2" data-tags="teams"><span class="st st-x stl">Both studios</span><span class="cl"><b>BDS Performing Team Rehearsal</b><span class="meta">Samantha Magdaleno &amp; Tarika Scholes</span><i class="flag f-i">Invitation only</i></span></td></tr><tr><td class="time">5:30 pm<small>to 6:15 pm</small></td><td class="cell" data-tags="jazz"><span class="st st-f stl">Front Studio</span><span class="cl"><b>Int/Adv Jazz/Lyrical</b><span class="meta"><span class="ag">Ages 10+</span> · Tarika Scholes</span></span></td><td class="cell" data-tags="hiphop"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Hip Hop</b><span class="meta"><span class="ag">Ages 8+</span> · Samantha Magdaleno</span></span></td></tr><tr><td class="time">6:15 pm<small>to 7:00 pm</small></td><td class="cell" data-tags="tumbling"><span class="st st-f stl">Front Studio</span><span class="cl"><b>Tumbling</b><span class="meta"><span class="ag">Ages 8+</span> · Tarika Scholes</span></span></td><td class="cell" data-tags="teams"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Teen Performing Team</b><span class="meta">Samantha Magdaleno</span><i class="flag f-i">Invitation only</i></span></td></tr></tbody></table>
+      <p class="none" hidden>No classes of this style on Monday.</p>
+    </article>
+    <article class="day" id="tue">
+      <div class="day-h"><h2>Tuesday</h2><p>13 classes · 10:00 am – 9:15 pm</p></div>
+      <table class="sch"><thead><tr><th scope="col">Time</th><th scope="col">Front Studio</th><th scope="col">Back Studio</th></tr></thead><tbody><tr><td class="time">10:00 am<small>to 10:45 am</small></td><td class="empty" aria-label="No class"></td><td class="cell" data-tags="princess"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Princess Combo</b><span class="meta"><span class="ag">Ages 2–4</span> · Jania Magdaleno</span></span></td></tr><tr><td class="time">4:15 pm<small>to 5:00 pm</small></td><td class="cell" data-tags="ballet"><span class="st st-f stl">Front Studio</span><span class="cl"><b>Ballet I</b><span class="meta">Anna Woolf</span><i class="flag f-p">Teacher placement</i></span></td><td class="cell" data-tags="teams"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Jr. Company Rehearsal</b><span class="meta">Samantha Magdaleno</span><i class="flag f-i">Invitation only</i></span></td></tr><tr><td class="time">5:00 pm<small>to 5:45 pm</small></td><td class="cell" data-tags="ballet"><span class="st st-f stl">Front Studio</span><span class="cl"><b>Ballet I/II</b><span class="meta">Anna Woolf</span><i class="flag f-p">Teacher placement</i></span></td><td class="cell" data-tags="teams"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Company Stretch/Strength</b><span class="meta">Samantha Magdaleno</span><i class="flag f-i">Invitation only</i></span></td></tr><tr><td class="time">5:45 pm<small>to 6:30 pm</small></td><td class="cell" data-tags="ballet"><span class="st st-f stl">Front Studio</span><span class="cl"><b>Ballet II/III</b><span class="meta">Anna Woolf</span><i class="flag f-p">Teacher placement</i></span></td><td class="cell" data-tags="teams"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Teen Company Rehearsal</b><span class="meta">Samantha Magdaleno</span><i class="flag f-i">Invitation only</i></span></td></tr><tr><td class="time">6:30 pm<small>to 7:15 pm</small></td><td class="cell" data-tags="ballet"><span class="st st-f stl">Front Studio</span><span class="cl"><b>Ballet III</b><span class="meta">Anna Woolf</span><i class="flag f-p">Teacher placement</i></span></td><td class="cell" data-tags="hiphop"><span class="st st-b stl">Back Studio</span><span class="cl wl"><b>Int. Hip Hop</b><span class="meta"><span class="ag">Ages 10+</span> · Samantha Magdaleno</span><i class="flag f-w">Waitlist only</i></span></td></tr><tr><td class="time">7:15 pm<small>to 8:00 pm</small></td><td class="cell" data-tags="tumbling"><span class="st st-f stl">Front Studio</span><span class="cl"><b>Int/Adv Tumbling</b><span class="meta"><span class="ag">Ages 10+</span> · Jania Magdaleno</span></span></td><td class="cell" data-tags="teams"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Company Tumbling</b><span class="meta">Samantha Magdaleno</span><i class="flag f-i">Invitation only</i></span></td></tr><tr><td class="time">8:00 pm<small>to 8:45 pm</small></td><td class="empty" aria-label="No class"></td><td class="cell" data-tags="hiphop"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Adv. Hip Hop</b><span class="meta"><span class="ag">Teens</span> · Samantha Magdaleno</span></span></td></tr><tr><td class="time">8:45 pm<small>to 9:15 pm</small></td><td class="empty" aria-label="No class"></td><td class="cell" data-tags="hiphop"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Teen Combos</b><span class="meta"><span class="ag">Teens</span> · Samantha Magdaleno</span></span></td></tr></tbody></table>
+      <p class="none" hidden>No classes of this style on Tuesday.</p>
+    </article>
+    <article class="day" id="wed">
+      <div class="day-h"><h2>Wednesday</h2><p>10 classes · 9:00 am – 7:00 pm</p></div>
+      <table class="sch"><thead><tr><th scope="col">Time</th><th scope="col">Front Studio</th><th scope="col">Back Studio</th></tr></thead><tbody><tr><td class="time">9:00 am<small>to 9:45 am</small></td><td class="empty" aria-label="No class"></td><td class="cell" data-tags="princess"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Princess Combo</b><span class="meta"><span class="ag">Ages 2–4</span> · Jania Magdaleno</span></span></td></tr><tr><td class="time">9:45 am<small>to 10:30 am</small></td><td class="empty" aria-label="No class"></td><td class="cell" data-tags="tap jazz tumbling"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Tap/Jazz/Tumbling</b><span class="meta"><span class="ag">Ages 4–6</span> · Jania Magdaleno</span></span></td></tr><tr><td class="time">3:15 pm<small>to 4:00 pm</small></td><td class="empty" aria-label="No class"></td><td class="cell" data-tags="princess"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Princess Combo</b><span class="meta"><span class="ag">Ages 2–4</span> · Jania Magdaleno</span></span></td></tr><tr><td class="time">4:00 pm<small>to 4:45 pm</small></td><td class="empty" aria-label="No class"></td><td class="cell" data-tags="hiphop tumbling"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Hip Hop/Tumbling</b><span class="meta"><span class="ag">Ages 4–7</span> · Samantha Magdaleno</span></span></td></tr><tr><td class="time">4:45 pm<small>to 5:30 pm</small></td><td class="cell" data-tags="teams"><span class="st st-f stl">Front Studio</span><span class="cl"><b>Mini Performing Team</b><span class="meta">Jania Magdaleno</span><i class="flag f-i">Invitation only</i></span></td><td class="cell" data-tags="teams"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Mini Company</b><span class="meta">Samantha Magdaleno</span><i class="flag f-i">Invitation only</i></span></td></tr><tr><td class="time">5:30 pm<small>to 6:15 pm</small></td><td class="cell" data-tags="tap jazz tumbling"><span class="st st-f stl">Front Studio</span><span class="cl wl"><b>Tap/Jazz/Tumbling</b><span class="meta"><span class="ag">Ages 5–8</span> · Jania Magdaleno</span><i class="flag f-w">Waitlist only</i></span></td><td class="cell" data-tags="hiphop"><span class="st st-b stl">Back Studio</span><span class="cl wl"><b>Hip Hop</b><span class="meta"><span class="ag">Ages 7–10</span> · Samantha Magdaleno</span><i class="flag f-w">Waitlist only</i></span></td></tr><tr><td class="time">6:15 pm<small>to 7:00 pm</small></td><td class="cell" data-tags="tap"><span class="st st-f stl">Front Studio</span><span class="cl"><b>Tap I</b><span class="meta">Jania Magdaleno</span></span></td><td class="cell" data-tags="tumbling"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Tumbling</b><span class="meta"><span class="ag">Ages 7–10</span> · Samantha Magdaleno</span></span></td></tr></tbody></table>
+      <p class="none" hidden>No classes of this style on Wednesday.</p>
+    </article>
+    <article class="day" id="thu">
+      <div class="day-h"><h2>Thursday</h2><p>12 classes · 4:15 pm – 9:15 pm</p></div>
+      <table class="sch"><thead><tr><th scope="col">Time</th><th scope="col">Front Studio</th><th scope="col">Back Studio</th></tr></thead><tbody><tr><td class="time">4:15 pm<small>to 5:00 pm</small></td><td class="cell" data-tags="ballet"><span class="st st-f stl">Front Studio</span><span class="cl"><b>Ballet II</b><span class="meta">Anna Woolf</span><i class="flag f-p">Teacher placement</i></span></td><td class="cell" data-tags="teams"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Jr. Company Rehearsal</b><span class="meta">Samantha Magdaleno</span><i class="flag f-i">Invitation only</i></span></td></tr><tr><td class="time">5:00 pm<small>to 5:45 pm</small></td><td class="cell" data-tags="teams"><span class="st st-f stl">Front Studio</span><span class="cl"><b>Mini Company Acro</b><span class="meta">Samantha Magdaleno</span><i class="flag f-i">Invitation only</i></span></td><td class="cell" data-tags="teams"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Company Feet/Legs</b><span class="meta">Jania Magdaleno</span><i class="flag f-i">Invitation only</i></span></td></tr><tr><td class="time">5:45 pm<small>to 6:30 pm</small></td><td class="cell" data-tags="tap"><span class="st st-f stl">Front Studio</span><span class="cl"><b>Tap III</b><span class="meta">Tina Scarpaci</span><i class="flag f-p">Teacher placement</i></span></td><td class="cell" data-tags="tumbling"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Int Tumbling</b><span class="meta"><span class="ag">Ages 10+</span> · Samantha Magdaleno</span></span></td></tr><tr><td class="time">6:30 pm<small>to 7:15 pm</small></td><td class="cell" data-tags="tap"><span class="st st-f stl">Front Studio</span><span class="cl"><b>Tap II</b><span class="meta">Tina Scarpaci</span><i class="flag f-p">Teacher placement</i></span></td><td class="cell" data-tags="teams"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Company Turns/Leaps</b><span class="meta">Samantha Magdaleno</span><i class="flag f-i">Invitation only</i></span></td></tr><tr><td class="time">7:15 pm<small>to 8:00 pm</small></td><td class="cell" data-tags="jazz"><span class="st st-f stl">Front Studio</span><span class="cl"><b>Jazz II</b><span class="meta">Tina Scarpaci</span></span></td><td class="cell" data-tags="teams"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Int/Adv Acro</b><span class="meta">Samantha Magdaleno</span><i class="flag f-i">Invitation only</i></span></td></tr><tr><td class="time">8:00 pm<small>to 8:30 pm</small></td><td class="empty" aria-label="No class"></td><td class="cell" data-tags="teams"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Teen Company Progressions</b><span class="meta">Samantha Magdaleno</span><i class="flag f-i">Invitation only</i></span></td></tr><tr><td class="time">8:30 pm<small>to 9:15 pm</small></td><td class="empty" aria-label="No class"></td><td class="cell" data-tags="teams"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Teen Company Rehearsal</b><span class="meta">Samantha Magdaleno</span><i class="flag f-i">Invitation only</i></span></td></tr></tbody></table>
+      <p class="none" hidden>No classes of this style on Thursday.</p>
+    </article>
+    <article class="day" id="fri">
+      <div class="day-h"><h2>Friday</h2><p>2 classes · 4:00 pm – 5:30 pm</p></div>
+      <table class="sch"><thead><tr><th scope="col">Time</th><th scope="col">Front Studio</th><th scope="col">Back Studio</th></tr></thead><tbody><tr><td class="time">4:00 pm<small>to 4:45 pm</small></td><td class="empty" aria-label="No class"></td><td class="cell" data-tags="jazz hiphop"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Jazz/Hip Hop</b><span class="meta"><span class="ag">Ages 5–9</span> · Jania Magdaleno</span></span></td></tr><tr><td class="time">4:45 pm<small>to 5:30 pm</small></td><td class="empty" aria-label="No class"></td><td class="cell" data-tags="tap tumbling"><span class="st st-b stl">Back Studio</span><span class="cl"><b>Tap/Tumbling</b><span class="meta"><span class="ag">Ages 5–9</span> · Jania Magdaleno</span></span></td></tr></tbody></table>
+      <p class="none" hidden>No classes of this style on Friday.</p>
+    </article>
+    <article class="day" id="sat">
+      <div class="day-h"><h2>Saturday</h2><p>1 class · 9:00 am – 9:45 am</p></div>
+      <table class="sch"><thead><tr><th scope="col">Time</th><th scope="col">Front Studio</th><th scope="col">Back Studio</th></tr></thead><tbody><tr><td class="time">9:00 am<small>to 9:45 am</small></td><td class="empty" aria-label="No class"></td><td class="cell" data-tags="princess"><span class="st st-b stl">Back Studio</span><span class="cl wl"><b>Princess Combo</b><span class="meta"><span class="ag">Ages 2–4</span> · Jania Magdaleno</span><i class="flag f-w">Waitlist only</i></span></td></tr></tbody></table>
+      <p class="none" hidden>No classes of this style on Saturday.</p>
+    </article>
+    </div>
+    <p class="note center" style="margin-top:22px">Classes marked <i class="flag f-w">Waitlist only</i> are currently closed. Call <a class="textlink" href="tel:+14805438759">(480) 543-8759</a> to join the waitlist.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow">Good to know</span></div>
+    <h2 style="margin-top:14px">Also offering &amp; <span class="hl">tuition</span></h2>
+    <div class="after">
+      <div class="card"><h3 style="font-size:19px">Also offering</h3><ul class="ticks" style="margin-top:14px"><li>Mini, Jr &amp; Teen Company Teams</li><li>Mini, Jr &amp; Teen Performing Teams</li><li>1 on 1 or Group Private lessons available</li></ul><p style="margin:16px 0 0"><a class="textlink" href="teams.html">About our teams →</a></p></div>
+      <div class="card"><h3 style="font-size:19px">Monthly tuition</h3><ul class="price-mini"><li>1 class every week<b>$40/month</b></li><li>2 classes every week<b>$75/month</b></li><li>3 classes every week<b>$105/month</b></li><li>4 classes every week<b>$135/month</b></li><li>Annual registration fee<b>$40 per family</b></li></ul><p style="margin:14px 0 0"><a class="textlink" href="tuition.html">Tuition &amp; policies →</a></p></div>
+      <div class="card"><h3 style="font-size:19px">Our teachers</h3><ul class="keyt"><li><b>AW</b>Anna Woolf</li><li><b>JM</b>Jania Magdaleno</li><li><b>SM</b>Samantha Magdaleno</li><li><b>TK</b>Tarika Scholes</li><li><b>TS</b>Tina Scarpaci</li></ul><p style="margin:14px 0 0"><a class="textlink" href="faculty.html">Meet the faculty →</a></p></div>
+    </div>
+    <div class="band" style="margin-top:34px"><div><h3>Found a class? <em>Let's get you dancing.</em></h3><p>Try it free for a week, then register for the 2026–27 season.</p></div>
+      <div class="btns"><a class="btn btn-gold" href="register.html">How to register →</a><a class="btn btn-ghost" href="tel:+14805438759">Call (480) 543-8759</a></div></div>
+  </div>
+</section>
+<section class="cta compact">
+  <svg class="hex" viewBox="0 0 100 100" aria-hidden="true"><path fill="currentColor" d="M25 5h50l25 45-25 45H25L0 50z"/></svg>
+  <div class="wrap">
+    <div class="panel"><img src="photos/bds-logo-tagline.jpg" width="250" height="540" alt="BDS logo with the studio motto: Dream it. Work it. Achieve it."></div>
+    <div>
+      <h2>Enroll today for <em>2026–27</em></h2>
+      <p class="sub">Classes for all levels, beginners through advanced, Monday through Saturday in Mesa.</p>
+      <div class="btns"><a class="btn btn-gold" href="register.html#free-week">Book Your Free Week →</a><a class="btn btn-ghost" href="tel:+14805438759">Call (480) 543-8759</a></div>
+      <small>1310 E Southern Ave #102, Mesa, AZ 85204 · <a href="mailto:info@beehivedancestudio.com" style="color:inherit">info@beehivedancestudio.com</a></small>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer lang="en">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="brand" href="index.html"><img src="photos/bds-logo.svg" alt="BDS logo" width="38" height="48"><span>Beehive Dance Studio</span></a>
+        <p>Dream it. Work it. Achieve it. Dance classes for ages 2–18 in Mesa, Arizona, since 2016.</p>
+      </div>
+      <div><h4>Visit</h4>1310 E Southern Ave #102<br>Mesa, AZ 85204<a href="https://www.google.com/maps/search/?api=1&amp;query=1310+E+Southern+Ave+%23102%2C+Mesa%2C+AZ+85204">Get directions →</a><span class="hrs">Classes Monday–Saturday, <a href="schedule.html">see the schedule</a></span></div>
+      <div><h4>Contact</h4><a href="tel:+14805438759">(480) 543-8759</a><a href="mailto:info@beehivedancestudio.com">info@beehivedancestudio.com</a><a href="https://www.facebook.com/beehivedancestudio">Facebook</a><a href="https://www.instagram.com/beehivedancestudioofficial/">Instagram</a></div>
+      <div><h4>Dance</h4><a href="classes.html">Classes</a><a href="teams.html">Teams</a><a href="schedule.html">Schedule</a><a href="register.html">Register</a><a href="events.html">Gallery &amp; Events</a></div>
+      <div><h4>Families</h4><a href="tuition.html">Tuition &amp; Policies</a><a href="matricula.html" lang="es">Matrícula y Políticas</a><a href="faculty.html">Faculty</a><a href="studio.html">Our Studio</a><a href="dress-code.html">Dress Code</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div>
+    </div>
+    <div class="legal"><span>© 2026 Beehive Dance Studio · Est. 2016</span><span><a href="index.html" class="on">English</a> | <a href="matricula.html" lang="es">Español</a></span></div>
+  </div>
+</footer>
+
+<div class="sample-tag" lang="en">Sample 1 · Bella Ballet style · Schedule <a href="samples.html">All samples →</a></div>
+<script>
+document.querySelectorAll('.filters button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var f=b.dataset.f;
+    document.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    document.querySelectorAll('.sch td.cell').forEach(function(td){
+      var ok=f==='all'||(' '+td.dataset.tags+' ').indexOf(' '+f+' ')>-1;
+      td.classList.toggle('dim',!ok);
+    });
+    document.querySelectorAll('.sch tbody tr').forEach(function(tr){tr.hidden=!tr.querySelector('td.cell:not(.dim)')});
+    document.querySelectorAll('.day').forEach(function(d){
+      var any=d.querySelector('tbody tr:not([hidden])');
+      d.querySelector('.none').hidden=!!any;
+      d.querySelector('.sch').hidden=!any;
+    });
+  });
+});
+</script>
+</body>
+</html>

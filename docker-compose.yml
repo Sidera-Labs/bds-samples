@@ -1,0 +1,75 @@
+# Beehive Dance Studio: four sample websites, one nginx container each.
+# "fetch" downloads the latest sites from the public GitHub repo into a shared
+# volume each time the project is deployed; Traefik (already on the VPS)
+# routes each hostname to its container with a Let's Encrypt certificate.
+services:
+  fetch:
+    image: alpine/git:latest
+    restart: "no"
+    entrypoint: ["/bin/sh", "-c"]
+    command: ["rm -rf /site/* && git clone --depth 1 https://github.com/Sidera-Labs/bds-samples.git /tmp/repo && cp -r /tmp/repo/sites/. /site/ && ls /site"]
+    volumes:
+      - site:/site
+  bella:
+    image: nginx:alpine
+    restart: unless-stopped
+    depends_on:
+      fetch:
+        condition: service_completed_successfully
+    volumes:
+      - site:/site:ro
+    command: ["/bin/sh", "-c", "printf 'server { listen 80; root /site/bella; index index.html; location / { try_files $$uri $$uri/ =404; } }' > /etc/nginx/conf.d/default.conf && exec nginx -g 'daemon off;'"]
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.bds-bella.rule=Host(`bds-bella.2-24-65-48.sslip.io`)
+      - traefik.http.routers.bds-bella.entrypoints=websecure
+      - traefik.http.routers.bds-bella.tls.certresolver=letsencrypt
+      - traefik.http.services.bds-bella.loadbalancer.server.port=80
+  tdc:
+    image: nginx:alpine
+    restart: unless-stopped
+    depends_on:
+      fetch:
+        condition: service_completed_successfully
+    volumes:
+      - site:/site:ro
+    command: ["/bin/sh", "-c", "printf 'server { listen 80; root /site/tdc; index index.html; location / { try_files $$uri $$uri/ =404; } }' > /etc/nginx/conf.d/default.conf && exec nginx -g 'daemon off;'"]
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.bds-tdc.rule=Host(`bds-tdc.2-24-65-48.sslip.io`)
+      - traefik.http.routers.bds-tdc.entrypoints=websecure
+      - traefik.http.routers.bds-tdc.tls.certresolver=letsencrypt
+      - traefik.http.services.bds-tdc.loadbalancer.server.port=80
+  miller:
+    image: nginx:alpine
+    restart: unless-stopped
+    depends_on:
+      fetch:
+        condition: service_completed_successfully
+    volumes:
+      - site:/site:ro
+    command: ["/bin/sh", "-c", "printf 'server { listen 80; root /site/miller; index index.html; location / { try_files $$uri $$uri/ =404; } }' > /etc/nginx/conf.d/default.conf && exec nginx -g 'daemon off;'"]
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.bds-miller.rule=Host(`bds-miller.2-24-65-48.sslip.io`)
+      - traefik.http.routers.bds-miller.entrypoints=websecure
+      - traefik.http.routers.bds-miller.tls.certresolver=letsencrypt
+      - traefik.http.services.bds-miller.loadbalancer.server.port=80
+  dcla:
+    image: nginx:alpine
+    restart: unless-stopped
+    depends_on:
+      fetch:
+        condition: service_completed_successfully
+    volumes:
+      - site:/site:ro
+    command: ["/bin/sh", "-c", "printf 'server { listen 80; root /site/dcla; index index.html; location / { try_files $$uri $$uri/ =404; } }' > /etc/nginx/conf.d/default.conf && exec nginx -g 'daemon off;'"]
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.bds-dcla.rule=Host(`bds-dcla.2-24-65-48.sslip.io`)
+      - traefik.http.routers.bds-dcla.entrypoints=websecure
+      - traefik.http.routers.bds-dcla.tls.certresolver=letsencrypt
+      - traefik.http.services.bds-dcla.loadbalancer.server.port=80
+
+volumes:
+  site:

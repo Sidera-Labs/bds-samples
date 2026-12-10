@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery & Events · Beehive Dance Studio</title>
+<meta name="description" content="Beehive Dance Studio events: Stadium of Fire, the East Valley Veterans Day Parade, Trunk or Treat, Christmas Bells and more.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<style>
+.tl{position:relative;display:grid;gap:30px;margin-top:50px}
+.tl::before{content:"";position:absolute;left:37px;top:10px;bottom:10px;width:2px;background:linear-gradient(var(--gold),rgba(206,163,60,.15))}
+.ev{position:relative;display:grid;grid-template-columns:76px 1fr;gap:26px}
+.ev .when{position:relative;z-index:1}
+.ev .when b.w{font-size:13px}
+.evc{display:grid;grid-template-columns:1fr 400px;gap:0;background:#fff;border:1px solid #f0e8d8;border-radius:24px;overflow:hidden;box-shadow:0 16px 36px rgba(20,22,26,.06)}
+.evc.nophoto{grid-template-columns:1fr}
+.evc .tx{padding:28px 30px}
+.evc .kind{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--pink);background:var(--blush);padding:4px 10px;border-radius:99px}
+.evc h3{font-size:24px;margin:12px 0 4px}
+.evc .where{font-size:14px;font-weight:700;color:var(--gold-d)}
+.evc p{color:#3d424b;margin:12px 0 0;font-size:15px}
+.evc blockquote{margin:16px 0 0;padding:12px 16px;border-left:3px solid var(--gold);background:var(--cream);border-radius:0 12px 12px 0;font-size:14.5px;color:#3d424b}
+.evc blockquote cite{display:block;font-style:normal;font-size:12px;color:var(--muted);margin-top:6px}
+.evc figure{margin:0;background:#0d0e11;display:flex;align-items:center}
+.evc figure img{width:100%;height:100%;object-fit:cover;min-height:260px}
+.evc figure.fit img{object-fit:contain;min-height:0}
+.evc figure.contain{background:var(--cream);padding:14px}
+.evc figure.contain img{object-fit:contain;min-height:0;border-radius:8px}
+.evc.bells{background:var(--ink);color:#fff;border-color:var(--ink);position:relative}
+.evc.bells .tx{position:relative}
+.evc.bells p{color:#d5d8de}
+.evc.bells .script{font-family:'Great Vibes',cursive;font-size:44px;color:var(--gold);line-height:1.1;margin-top:8px}
+.evc.bells .where{color:var(--gold)}
+.always{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.always div{background:var(--char);border:1px solid #3a3f48;border-radius:18px;padding:20px;text-align:center;font-weight:700}
+.always div span{display:block;font-size:26px;color:var(--gold);margin-bottom:6px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:16px;margin-top:44px}
+.gal figure{margin:0;position:relative;border-radius:18px;overflow:hidden;background:#0d0e11;box-shadow:0 12px 28px rgba(20,22,26,.12)}
+.gal figure.w2{grid-column:span 2}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figure.contain{background:#fff;border:1px solid #f0e8d8}
+.gal figure.contain img,.gal figure.fit img{object-fit:contain}
+.gal figcaption{position:absolute;left:10px;bottom:10px;background:rgba(20,22,26,.8);color:#fff;font-size:12px;font-weight:700;padding:5px 10px;border-radius:99px}
+.follow{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}
+.follow h2{text-align:left}
+.follow .btns{display:flex;gap:12px;flex-wrap:wrap}
+.follow .tags{margin-top:14px;color:#b9bdc6;font-size:14px}
+@media (max-width:1000px){.evc{grid-template-columns:1fr}.evc figure img{min-height:0;max-height:340px}.always{grid-template-columns:1fr 1fr}.gal{grid-template-columns:repeat(3,1fr);grid-auto-rows:200px}}
+@media (max-width:900px){.follow{grid-template-columns:1fr}}
+@media (max-width:600px){
+  .tl::before{left:29px}
+  .ev{grid-template-columns:60px 1fr;gap:14px}
+  .ev .when{width:60px;height:60px}.ev .when b{font-size:20px}.ev .when b.w{font-size:11px}
+  .evc .tx{padding:22px 20px}.evc h3{font-size:21px}
+  .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px;gap:10px}
+}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar" lang="en">✨ <b>2026–27 season</b> is enrolling now · Try a full week of classes free <a href="register.html#free-week">Book your free week →</a></div>
+
+<header lang="en">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <img src="photos/bds-logo.svg" alt="BDS logo" width="38" height="48">
+      <span>Beehive Dance Studio</span>
+    </a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Open the menu">
+    <label for="menu-toggle" class="menu-btn" title="Menu"><span class="bars"></span></label>
+    <nav class="links" aria-label="Main menu"><a href="classes.html">Classes</a><a href="teams.html">Teams</a><a href="schedule.html">Schedule</a><a href="tuition.html">Tuition</a><div class="drop"><button type="button" class="drop-btn" aria-haspopup="true">About <span class="car">▾</span></button><div class="drop-menu"><a href="faculty.html">Faculty<small>Meet our teachers</small></a><a href="studio.html">Our Studio<small>Studios &amp; ALVAS floors</small></a><a href="dress-code.html">Dress Code<small>What to wear to class</small></a><a href="faq.html">FAQ<small>Answers for parents</small></a></div></div><a href="events.html" aria-current="page">Events</a><a href="contact.html">Contact</a><div class="m-only"><a href="matricula.html" lang="es">Español</a><a href="tel:+14805438759">Call (480) 543-8759</a></div></nav>
+    <div class="actions"><a class="lang" href="matricula.html" lang="es" title="Matrícula y Políticas en español">EN | <b>Español</b></a><a class="btn btn-gold" href="register.html">Register</a></div>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-hero" style="--after:#fff">
+  <div class="wrap">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep" aria-hidden="true">◆</span><span aria-current="page">Gallery &amp; Events</span></nav>
+      <span class="pill">🌟 On stage &amp; in the community</span>
+      <h1>Where our <em>dancers shine</em></h1>
+      <p class="lead">From Stadium of Fire to the Veterans Day parade and our Christmas show, BDS dancers perform all over the Valley and beyond.</p>
+      <div class="btns"><a class="btn btn-gold" href="#gallery">See the Gallery</a><a class="btn btn-ghost" href="https://www.instagram.com/beehivedancestudioofficial/">Follow on Instagram</a></div>
+    </div>
+    <figure class="hero-frame"><img src="images/facebook/2026-06-15-veterans-day-parade.jpg" width="1024" height="653" alt="BDS dancers on a parade float with US flags at the East Valley Veterans Day Parade" style="width:470px"><div class="tag"><b>On parade</b>East Valley Veterans Day</div></figure>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:40px">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow">2026 highlights</span></div>
+    <h2 style="margin-top:14px">Our year <span class="hl">on stage</span></h2>
+    <p class="sub">The performances and community events from our 2026 season, newest at the bottom.</p>
+    <div class="tl">
+    <article class="ev"><div><div class="when"><small>JUN</small><b>1</b></div></div><div class="evc nophoto"><div class="tx"><span class="kind">New season</span><h3>Our 2026–27 season begins</h3><div class="where">Beehive Dance Studio, Mesa</div><p>The 2026–2027 season started on June 1, 2026.</p><blockquote>“Our 2026-2027 Season Officially begins today! Can't wait to dance with you again!!!”<cite>Facebook, June 1, 2026</cite></blockquote></div></div></article>
+    <article class="ev"><div><div class="when"><small>JUL</small><b>4</b></div></div><div class="evc"><div class="tx"><span class="kind">Stage</span><h3>Stadium of Fire</h3><div class="where">LaVell Edwards Stadium, Provo, UT</div><p>Our Company dancers represented BDS at Stadium of Fire for the Fourth of July, celebrating America's 250th.</p><blockquote>“An unforgettable 4th of July. Performing at Stadium of Fire alongside Nitro Circus and Brad Paisley was one for the books! So proud of our BDS dancers for lighting up Stadium of Fire!”<cite>Instagram, July 9, 2026</cite></blockquote></div><figure class="fit"><img src="photos/1-stadium-of-fire.jpg" width="711" height="370" alt="The 2026 Stadium of Fire sign: July 4, LaVell Edwards Stadium" loading="lazy"></figure></div></article>
+    <article class="ev"><div><div class="when"><small style="font-size:9.5px;letter-spacing:.06em">SUMMER</small><b class="w">2026</b></div></div><div class="evc"><div class="tx"><span class="kind">On camera</span><h3>Music Video Stars for a Day</h3><div class="where">BDS Hip Hop summer project</div><p>Our BDS Hip Hop classes took on a fun summer project and got to step onto the set of a music video.</p><blockquote>“Organizing such projects helps build students confidence, teamwork, and leadership not only in the studio but outside the studio as well. WE HAD SO MUCH FUN bringing the choreography to life.”<cite>Facebook, September 16, 2026</cite></blockquote></div><figure><img src="images/facebook/2026-09-16-music-video-stars.jpg" width="1024" height="683" alt="BDS hip hop dancers in black jerseys lined up backstage" loading="lazy"></figure></div></article>
+    <article class="ev"><div><div class="when"><small>OCT</small><b>26</b></div></div><div class="evc"><div class="tx"><span class="kind">Community</span><h3>Texas Roadhouse Trunk or Treat</h3><div class="where">Texas Roadhouse, Mesa · Monday, 5pm–8pm</div><p>Beehive Dance Studio was invited to Texas Roadhouse's Trunk or Treat in Mesa, off Stapley and the US 60. Stop by, say “Hi” and get a sweet treat!</p></div><figure class="contain"><img src="images/facebook/2026-10-26-texas-roadhouse-trunk-or-treat.jpg" width="859" height="720" alt="Texas Roadhouse Spooktacular Event flyer: Beehive Dance Studio, Monday, October 26, 5pm–8pm" loading="lazy"></figure></div></article>
+    <article class="ev"><div><div class="when"><small>NOV</small><b>11</b></div></div><div class="evc"><div class="tx"><span class="kind">Parade</span><h3>East Valley Veterans Day Parade</h3><div class="where">Downtown Mesa · BDS was #39</div><p>Every November, our dancers take part in the East Valley Veterans Day Parade in Downtown Mesa.</p><blockquote>“It is always an honor to be part of the East Valley Veterans Day Parade in November. It is a special way to honor those who have served. Wonderful memories were made!”<cite>Facebook</cite></blockquote></div><figure><img src="images/facebook/2026-06-15-veterans-day-parade.jpg" width="1024" height="653" alt="A big group of BDS dancers on a parade float with US flags" loading="lazy"></figure></div></article>
+    <article class="ev"><div><div class="when"><small>NOV</small><b>11</b></div></div><div class="evc"><div class="tx"><span class="kind">In memory</span><h3>The Glen Jacob Whetten Memorial Scholarship</h3><div class="where">Honoring SFC Glen “Jake” Whetten (3-19-78 – 3-12-10)</div><p>We're honoring and remembering our friend Jake, and the great work his family and friends are doing at his foundation in remembrance of him and his ultimate sacrifice for this country. <span class="draft">Owners to confirm: scholarship details and foundation link</span></p></div><figure class="contain"><img src="images/facebook/2026-11-11-jake-whetten-memorial-scholarship.jpg" width="1024" height="576" alt="The Glen Jacob Whetten Memorial Scholarship graphic with two portraits of SFC Glen “Jake” Whetten" loading="lazy"></figure></div></article>
+    <article class="ev"><div><div class="when"><small>DEC</small><b>4</b></div></div><div class="evc nophoto bells"><div class="tx"><span class="kind">Holiday show</span><h3>Our 2026 Christmas Show</h3><div class="where">Higley Center for the Performing Arts · Friday, 6 PM</div><div class="script">Christmas Bells are Ringing!</div><p>Beehive Dance Studio presents Christmas Bells are Ringing! Our BDS dancers took the stage on Friday, December 4, 2026.</p></div></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow">Every season</span></div>
+    <h2 style="margin-top:14px">Where our Performing Team <span style="color:var(--gold)">dances</span></h2>
+    <p class="sub">Our Performing Team performs at various community events throughout the dance season.</p>
+    <div class="always"><div><span>★</span>AZ State Fair</div><div><span>⚑</span>Parades</div><div><span>✦</span>Stage shows</div><div><span>●</span>High school basketball half-times</div></div>
+    <p class="center" style="margin-top:30px"><a class="btn btn-gold" href="teams.html">About our teams →</a></p>
+  </div>
+</section>
+
+<section class="sec" id="gallery">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow">Gallery</span></div>
+    <h2 style="margin-top:14px">Moments from <span class="hl">our BDS family</span></h2>
+    <div class="gal"><figure class="w2"><img src="images/facebook/2026-06-15-veterans-day-parade.jpg" width="1024" height="653" alt="Dancers on a parade float with US flags" loading="lazy"><figcaption>Veterans Day Parade</figcaption></figure><figure class="fit"><img src="photos/1-stadium-of-fire.jpg" width="711" height="370" alt="The 2026 Stadium of Fire sign" loading="lazy"><figcaption>Stadium of Fire</figcaption></figure><figure class=""><img src="photos/team-performing.jpg" width="276" height="210" alt="The Performing Team in pink and yellow costumes" loading="lazy"><figcaption>Performing Team</figcaption></figure><figure class="w2"><img src="images/facebook/2026-09-16-music-video-stars.jpg" width="1024" height="683" alt="Hip hop dancers in black jerseys backstage" loading="lazy"><figcaption>Music Video Stars</figcaption></figure><figure class="contain"><img src="images/facebook/2026-10-26-texas-roadhouse-trunk-or-treat.jpg" width="859" height="720" alt="Trunk or Treat flyer" loading="lazy"><figcaption>Trunk or Treat</figcaption></figure><figure class=""><img src="photos/team-company.jpg" width="293" height="198" alt="BDS Company dancers on outdoor steps" loading="lazy"><figcaption>BDS Company</figcaption></figure><figure class="w2 contain"><img src="images/facebook/2026-11-11-jake-whetten-memorial-scholarship.jpg" width="1024" height="576" alt="The Glen Jacob Whetten Memorial Scholarship graphic" loading="lazy"><figcaption>In memory of Jake</figcaption></figure><figure class="w2"><img src="photos/home-feature.jpg" width="648" height="600" alt="The BDS signature image: Dream it. Work it. Achieve it." loading="lazy"><figcaption>Dream it. Work it. Achieve it.</figcaption></figure></div>
+  </div>
+</section>
+
+<section class="sec cream tight">
+  <div class="wrap">
+    <div class="band follow">
+      <div><h3 style="font-size:30px">Follow <em>@beehivedancestudioofficial</em></h3><p>See our newest photos, videos and event news on Facebook and Instagram.</p><p class="tags">#beehivedancestudio · #DreamItWorkItAchieveIt · #bdshiphop</p></div>
+      <div class="btns"><a class="btn btn-gold" href="https://www.instagram.com/beehivedancestudioofficial/">Instagram →</a><a class="btn btn-ghost" href="https://www.facebook.com/beehivedancestudio">Facebook →</a></div>
+    </div>
+  </div>
+</section>
+<section class="cta compact">
+  <svg class="hex" viewBox="0 0 100 100" aria-hidden="true"><path fill="currentColor" d="M25 5h50l25 45-25 45H25L0 50z"/></svg>
+  <div class="wrap">
+    <div class="panel"><img src="photos/bds-logo-tagline.jpg" width="250" height="540" alt="BDS logo with the studio motto: Dream it. Work it. Achieve it."></div>
+    <div>
+      <h2>Want to be <em>on stage</em> next?</h2>
+      <p class="sub">Every performer starts in class. Try a full week of classes free.</p>
+      <div class="btns"><a class="btn btn-gold" href="register.html#free-week">Book Your Free Week →</a><a class="btn btn-ghost" href="tel:+14805438759">Call (480) 543-8759</a></div>
+      <small>1310 E Southern Ave #102, Mesa, AZ 85204 · <a href="mailto:info@beehivedancestudio.com" style="color:inherit">info@beehivedancestudio.com</a></small>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer lang="en">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="brand" href="index.html"><img src="photos/bds-logo.svg" alt="BDS logo" width="38" height="48"><span>Beehive Dance Studio</span></a>
+        <p>Dream it. Work it. Achieve it. Dance classes for ages 2–18 in Mesa, Arizona, since 2016.</p>
+      </div>
+      <div><h4>Visit</h4>1310 E Southern Ave #102<br>Mesa, AZ 85204<a href="https://www.google.com/maps/search/?api=1&amp;query=1310+E+Southern+Ave+%23102%2C+Mesa%2C+AZ+85204">Get directions →</a><span class="hrs">Classes Monday–Saturday, <a href="schedule.html">see the schedule</a></span></div>
+      <div><h4>Contact</h4><a href="tel:+14805438759">(480) 543-8759</a><a href="mailto:info@beehivedancestudio.com">info@beehivedancestudio.com</a><a href="https://www.facebook.com/beehivedancestudio">Facebook</a><a href="https://www.instagram.com/beehivedancestudioofficial/">Instagram</a></div>
+      <div><h4>Dance</h4><a href="classes.html">Classes</a><a href="teams.html">Teams</a><a href="schedule.html">Schedule</a><a href="register.html">Register</a><a href="events.html">Gallery &amp; Events</a></div>
+      <div><h4>Families</h4><a href="tuition.html">Tuition &amp; Policies</a><a href="matricula.html" lang="es">Matrícula y Políticas</a><a href="faculty.html">Faculty</a><a href="studio.html">Our Studio</a><a href="dress-code.html">Dress Code</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div>
+    </div>
+    <div class="legal"><span>© 2026 Beehive Dance Studio · Est. 2016</span><span><a href="index.html" class="on">English</a> | <a href="matricula.html" lang="es">Español</a></span></div>
+  </div>
+</footer>
+
+<div class="sample-tag" lang="en">Sample 1 · Bella Ballet style · Gallery &amp; Events <a href="samples.html">All samples →</a></div>
+</body>
+</html>

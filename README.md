@@ -1,0 +1,27 @@
+# Beehive Dance Studio: sample websites
+
+Four complete sample websites for Beehive Dance Studio's new site, each in a
+different design. Each folder in `sites/` is a standalone static site.
+
+| Site | Folder | Address |
+|------|--------|---------|
+| Bella Ballet style | `sites/bella` | https://bds-bella.2-24-65-48.sslip.io |
+| TDC Wilmington style | `sites/tdc` | https://bds-tdc.2-24-65-48.sslip.io |
+| Miller Street style | `sites/miller` | https://bds-miller.2-24-65-48.sslip.io |
+| DC Dance of LA style | `sites/dcla` | https://bds-dcla.2-24-65-48.sslip.io |
+
+These are drafts for the studio owners to review. Reviews, the owners' note,
+the registration link and a few facts are labeled placeholders.
+
+## How it runs
+
+`docker-compose.yml` runs on a Hostinger VPS that already has Traefik. A
+one-off `fetch` container clones this repo into a shared volume, and four
+`nginx:alpine` containers each serve one site. Traefik routes each hostname to
+its container and gets a Let's Encrypt certificate.
+
+To publish changes: push to `main`, then redeploy (or "Update") the Docker
+project in Hostinger so `fetch` runs again.
+
+This repo is generated from the private source repo. Edit the sites there and
+regenerate this copy rather than editing it by hand.

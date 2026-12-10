@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Studio · Beehive Dance Studio</title>
+<meta name="description" content="Beehive Dance Studio in Mesa, Arizona: two studios with ALVAS floating floors, owned by David and Jania Magdaleno.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<style>
+.split{grid-template-columns:1.05fr 1fr}
+.owners{margin-top:26px;padding:24px 26px;border-left:4px solid var(--gold)}
+.owners h3{font-size:26px;margin-bottom:6px}
+.owners p{margin:0 0 10px;font-size:14.5px}
+.owners .more-link{font-size:13.5px}
+.bldg{max-width:560px}
+.rooms-sec{padding:80px 0}
+.rooms{display:grid;grid-template-columns:1fr 340px 1fr;gap:30px;align-items:center;margin-top:44px}
+.room{padding:28px 28px 24px;border-top:4px solid var(--gold)}
+.room .rl{font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--rose)}
+.room h3{font-size:26px;margin:6px 0 10px}
+.room p{margin:0;color:#56504a;font-size:14.5px}
+.inside{margin:0 auto;padding:10px 10px 12px;max-width:none}
+.inside img{width:310px}
+.floors-sec{padding:90px 0}
+.floorgrid{display:grid;grid-template-columns:420px 1fr;gap:60px;align-items:center;margin-top:46px}
+.layers{background:var(--hc),radial-gradient(ellipse at 50% 20%,rgba(206,163,60,.16),transparent 60%),linear-gradient(160deg,#1a1c21,var(--black));background-size:56px 98px,auto,auto;border-radius:22px;padding:28px 28px 30px;color:#fff;box-shadow:0 18px 44px rgba(46,42,43,.18)}
+.layers .brand{display:flex;flex-direction:column;align-items:center;margin-bottom:6px}
+.layers .brand b{font-family:'Julius Sans One',sans-serif;font-weight:400;font-size:30px;letter-spacing:.3em;color:var(--gold);line-height:1.2}
+.layers .brand span{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:#cfc8bb}
+.dancer{display:flex;flex-direction:column;align-items:center;margin:10px 0 6px}
+.dancer .arrows{color:var(--gold);font-size:14px;letter-spacing:.4em;margin-top:2px}
+.layer{border-radius:8px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px}
+.layer b{font-family:'Josefin Slab',Georgia,serif;font-size:18px;font-weight:700}
+.l1{background:#2b2e34;border:1px solid #4a4e56;color:#f3efe6}
+.l1 span{color:#cfc8bb}
+.l2{margin-top:6px;background:repeating-linear-gradient(90deg,#CEA33C 0 18px,#b48c2e 18px 20px);color:var(--ink);position:relative}
+.l2::after{content:"";position:absolute;left:10px;right:10px;bottom:-9px;height:9px;background:radial-gradient(circle at 6px 4px,#CEA33C 3px,transparent 4px) 0 0/22px 9px repeat-x}
+.l3{margin-top:12px;background:#5e5a52;color:#e8e2d6;justify-content:center;letter-spacing:.2em;text-transform:uppercase;font-size:10px;font-weight:700}
+.ftx blockquote{margin:0;font-family:'Josefin Slab',Georgia,serif;font-size:22px;line-height:1.45;color:var(--ink);border-left:3px solid var(--gold);padding-left:24px}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px}
+.why div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:0 8px 24px rgba(46,42,43,.05)}
+.why .ico{display:inline-flex;width:30px;height:34px;align-items:center;justify-content:center;background:var(--gold);color:var(--ink);font-weight:700;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);margin-bottom:8px}
+.why h3{font-size:22px;margin-bottom:6px}.why p{margin:0;font-size:14px;color:#56504a}
+.alvas{font-family:'Great Vibes',cursive;font-size:32px;color:#A98221;margin:22px 0 0}
+.unique{background:var(--char);color:#fff;text-align:center;position:relative;overflow:hidden}
+.unique .kick{color:var(--gold)}
+.ugrid{list-style:none;padding:0;margin:40px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:980px}
+.ugrid li{border:1px solid rgba(206,163,60,.35);border-radius:16px;padding:24px 22px;display:flex;align-items:center;gap:16px;text-align:left;background:rgba(255,255,255,.03)}
+.ugrid li::before{content:"";flex:none;width:22px;height:25px;background:var(--gold);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.ugrid b{font-family:'Josefin Slab',Georgia,serif;font-size:21px;font-weight:400;line-height:1.25}
+.unique .tag{font-family:'Great Vibes',cursive;font-size:34px;color:var(--gold);margin-top:34px;line-height:1}
+.visit .split{grid-template-columns:380px 1fr;gap:70px}
+.sign{max-width:340px;margin:0 auto}
+.sign img{width:100%}
+.visit .dl{margin-top:18px}
+.visit .dl a{color:#7A5A12}
+.vbtns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media(max-width:980px){
+ .split,.visit .split{grid-template-columns:1fr}
+ .rooms{grid-template-columns:1fr;max-width:520px;margin-left:auto;margin-right:auto}
+ .inside{order:-1}
+ .floorgrid{grid-template-columns:1fr;max-width:620px;margin-left:auto;margin-right:auto}
+ .ugrid{grid-template-columns:1fr 1fr}
+ .visit .split{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+ .bldg{transform:rotate(1deg)}
+ .inside img{width:280px}
+ .floors-sec,.rooms-sec{padding:60px 0}
+ .layers{padding:22px 18px 26px}
+ .layer{flex-direction:column;align-items:flex-start;gap:0}
+ .ftx blockquote{font-size:19px;padding-left:18px}
+ .why{grid-template-columns:1fr}
+ .ugrid{grid-template-columns:1fr}
+ .sign{max-width:260px}
+}
+</style>
+</head>
+<body>
+<div class="util" lang="en"><div class="wrap">
+  <div><span class="lead hide-sm">Mesa, AZ</span><a class="tel" href="tel:+14805438759">(480) 543-8759</a><a class="hide-sm" href="schedule.html">Schedule</a><a class="hide-sm" href="tuition.html">Tuition</a><a class="hide-sm" href="dress-code.html">Dress Code</a></div>
+  <div><a class="hide-sm" href="https://www.facebook.com/beehivedancestudio">Facebook</a><a class="hide-sm" href="https://www.instagram.com/beehivedancestudioofficial/">Instagram</a><a href="register.html#portal">Parent Login</a></div>
+</div></div>
+<header class="site" lang="en">
+  <div class="wrap nav">
+    <a class="logo" href="index.html"><img src="photos/bds-logo.svg" alt="BDS logo" width="48" height="48"><span><span class="s">Beehive Dance Studio</span><span class="t">Mesa, Arizona · Est. 2016</span></span></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="Open menu"><span></span></button>
+    <nav class="menu" id="mainnav" aria-label="Main">
+      <div class="links">
+        <a href="classes.html">Classes</a><a href="teams.html">Teams</a><a href="schedule.html">Schedule</a><a href="tuition.html">Tuition</a>
+        <div class="dd"><a href="studio.html" class="on">About<span class="car">▾</span></a>
+          <div class="sub"><a href="faculty.html">Faculty</a><a href="studio.html" class="on" aria-current="page">Our Studio</a><a href="dress-code.html">Dress Code</a><a href="faq.html">FAQ</a></div>
+        </div>
+        <a href="events.html">Events</a><a href="contact.html">Contact</a>
+      </div>
+      <div class="acts"><a class="lang" href="matricula.html" lang="es">Español</a><a class="season" href="register.html">Register</a></div>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="phero">
+  <svg class="hex a" viewBox="0 0 150 172" aria-hidden="true"><g fill="none" stroke="#CEA33C" stroke-width="1.2"><path d="M45 2l40 23v46L45 94 5 71V25z" stroke-opacity=".7"/><path d="M105 72l40 23v46l-40 23-40-23V95z" stroke-opacity=".45"/><path d="M45 96l26 15v30l-26 15-26-15v-30z" fill="#CEA33C" fill-opacity=".12" stroke-opacity=".6"/></g></svg><svg class="hex b" viewBox="0 0 150 172" aria-hidden="true"><g fill="none" stroke="#CEA33C" stroke-width="1.2"><path d="M45 2l40 23v46L45 94 5 71V25z" stroke-opacity=".7"/><path d="M105 72l40 23v46l-40 23-40-23V95z" stroke-opacity=".45"/><path d="M45 96l26 15v30l-26 15-26-15v-30z" fill="#CEA33C" fill-opacity=".12" stroke-opacity=".6"/></g></svg>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">›</span><a href="studio.html">About</a><span class="sep">›</span><span aria-current="page">Our Studio</span></nav>
+    <div class="welcome">Mesa, Arizona · Est. 2016</div>
+    <h1>Our Studio</h1>
+    <p>A family-run studio on Southern Avenue in Mesa, with two studios and professional floating floors built to protect growing dancers.</p>
+    <div class="ctas"><a class="btn btn-rose" href="#floors">Our Dance Floors</a><a class="btn btn-glass" href="contact.html">Plan a Visit</a></div>
+  </div>
+</section>
+<section class="welcome-sec">
+  <div class="wrap split">
+    <div>
+      <span class="kick left">Welcome to</span>
+      <h2>Beehive Dance Studio</h2>
+      <p class="lead-p">Beehive Dance Studio is a family-run dance studio in Mesa, Arizona, owned by David &amp; Jania Magdaleno and teaching dancers ages 2–18 since 2016.</p>
+      <p>We're dedicated to EACH dancer, with small class sizes, a fun learning atmosphere and classes tailored to the individual growth of each child.</p>
+      <div class="owners card">
+        <span class="draft">Draft: owners to rewrite</span>
+        <h3>Meet the Owners</h3>
+        <p>David &amp; Jania Magdaleno were married in the summer of 2000 in the Mesa Arizona Temple and have three children. They set up Beehive Dance Studio to move from the competitive side of dance toward sharing the joy of teaching and Jania's technical training with families in their own community.</p>
+        <a class="more-link" href="faculty.html#jania">Read Jania's bio →</a>
+      </div>
+    </div>
+    <figure class="frame bldg"><img src="photos/studio-exterior.jpg" width="614" height="319" alt="The building at 1310 E Southern Ave in Mesa, home of Beehive Dance Studio"><figcaption>1310 E Southern Ave #102, Mesa</figcaption></figure>
+  </div>
+</section>
+
+<section class="blushbg rooms-sec">
+  <div class="wrap">
+    <span class="kick">Two rooms, one family</span>
+    <h2>Front Studio &amp; Back Studio</h2>
+    <p class="sub">Classes run in both studios Monday through Saturday, so there's often more than one class going at a time.</p>
+    <div class="rooms">
+      <div class="room card">
+        <span class="rl">Front Studio</span>
+        <h3>Ballet, tap &amp; more</h3>
+        <p>Home to ballet with Anna Woolf on Tuesdays and Thursdays, tap and jazz with Tina Scarpaci on Thursdays, and Monday and Wednesday classes.</p>
+      </div>
+      <figure class="frame inside"><img src="photos/class-tumbling-2.jpg" width="302" height="152" alt="A tumbling class on blue mats in the studio, with yellow walls and a wall mirror"><figcaption>Inside the studio</figcaption></figure>
+      <div class="room card">
+        <span class="rl">Back Studio</span>
+        <h3>Princess Combo, hip hop &amp; Company</h3>
+        <p>Home to Princess Combo, most hip hop classes and most BDS Company and Performing Team sessions.</p>
+      </div>
+    </div>
+    <p style="text-align:center;margin:34px 0 0"><a class="btn btn-ink" href="schedule.html">See What's in Each Studio</a></p>
+  </div>
+</section>
+
+<section id="floors" class="floors-sec">
+  <div class="wrap">
+    <span class="kick">Our dance floors</span>
+    <h2>Floors Built for Dancers</h2>
+    <p class="sub">Our floors are from ALVAS: a professional floating subfloor under a marley-type surface.</p>
+    <div class="floorgrid">
+      <div class="layers" aria-label="Diagram of the floor layers">
+        <div class="brand"><b>ALVAS</b><span>Barres · Floors · Mirrors</span></div>
+        <div class="dancer" aria-hidden="true"><svg viewBox="0 0 60 80" width="54" height="72"><g fill="none" stroke="#CEA33C" stroke-width="3" stroke-linecap="round"><circle cx="30" cy="10" r="7" fill="#CEA33C" stroke="none"/><path d="M30 18v26M30 26l-16-8M30 26l16-10M30 44l-12 20M30 44l14 18"/></g></svg><span class="arrows">↓ ↓ ↓</span></div>
+        <div class="layer l1"><b>Marley-type floor</b><span>“Controlled slip” surface</span></div>
+        <div class="layer l2"><b>Floating subfloor</b><span>Absorbs the shock of jumping</span></div>
+        <div class="layer l3"><span>Building floor</span></div>
+      </div>
+      <div class="ftx">
+        <blockquote>Dance is a very physical activity that requires a lot of jumping, which can put stress on bones and joints. The shock of dance movement can place a lot of pressure on the knees and back of a dancer and the best way to prevent potential injury is with a professional “floating” subfloor paired with a marley-type floor covering.</blockquote>
+        <div class="why">
+          <div><span class="ico">1</span><h3>Floating subfloor</h3><p>A Floating Subfloor will absorb the shock of jumping.</p></div>
+          <div><span class="ico">2</span><h3>Marley-type surface</h3><p>A Marley-Type Floor (accepted worldwide as the best surface layer for dance) allows dancers to slide, with a degree of “controlled slip”.</p></div>
+        </div>
+        <p class="alvas">Alvas provides both.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="unique">
+  <div class="wrap">
+    <span class="kick">What makes us unique?</span>
+    <h2>Why Families Choose Beehive</h2>
+    <ul class="ugrid">
+      <li><b>We're dedicated to EACH dancer</b></li>
+      <li><b>Fun learning atmosphere</b></li>
+      <li><b>Small class sizes</b></li>
+      <li><b>Classes tailored to the individual growth of each child</b></li>
+      <li><b>Traditional dance training</b></li>
+      <li><b>Strong focus on technique</b></li>
+    </ul>
+    <div class="tag">Dream it. Work it. Achieve it.</div>
+  </div>
+</section>
+
+<section class="visit">
+  <div class="wrap split">
+    <figure class="frame l sign"><img src="photos/studio-sign.jpg" width="436" height="643" alt="The Beehive Dance Studio sign being installed on the storefront"><figcaption>Our sign goes up</figcaption></figure>
+    <div>
+      <span class="kick left">Come see us</span>
+      <h2>Visit the Studio</h2>
+      <table class="dl">
+        <tr><th>Address</th><td>1310 E Southern Ave #102<br>Mesa, AZ 85204</td></tr>
+        <tr><th>Phone</th><td><a href="tel:+14805438759">(480) 543-8759</a></td></tr>
+        <tr><th>Email</th><td><a href="mailto:info@beehivedancestudio.com">info@beehivedancestudio.com</a></td></tr>
+        <tr><th>Classes</th><td>Monday–Saturday, <a href="schedule.html">see the schedule</a></td></tr>
+        <tr><th>Season</th><td>Year-round, June–May</td></tr>
+      </table>
+      <div class="vbtns"><a class="btn btn-rose" href="contact.html">Directions &amp; Contact</a><a class="btn btn-line" href="register.html#free-week">Try a Free Week</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer lang="en">
+  <div class="wrap">
+    <div class="fg">
+      <div>
+        <a class="logo" href="index.html"><img src="photos/bds-logo.svg" alt="BDS logo" width="52" height="52"><span><span class="s">Beehive Dance Studio</span><span class="t">Mesa, Arizona · Est. 2016</span></span></a>
+        <p style="margin-top:16px">Mesa's dance studio for ages 2–18 since 2016.<br>Dream it. Work it. Achieve it.</p>
+        <div class="social"><a href="https://www.facebook.com/beehivedancestudio">Facebook</a><a href="https://www.instagram.com/beehivedancestudioofficial/">Instagram</a></div>
+      </div>
+      <div><h4>Mesa Studio</h4>1310 E Southern Ave #102<br>Mesa, AZ 85204<a href="tel:+14805438759">(480) 543-8759</a><a href="mailto:info@beehivedancestudio.com">info@beehivedancestudio.com</a><a href="contact.html" style="color:var(--gold)">Directions &amp; contact →</a></div>
+      <div><h4>Season</h4><p>Classes Monday–Saturday,<br><a href="schedule.html" style="display:inline;color:var(--gold)">see the schedule</a></p><p>Season runs June–May</p><p>2026–27 starts June 1</p></div>
+      <div><h4>Quick Links</h4><a href="register.html">Registration</a><a href="tuition.html">Tuition &amp; Policies</a><a href="matricula.html" lang="es">Matrícula y Políticas</a><a href="dress-code.html">Dress Code</a><a href="faq.html">FAQ</a><a href="register.html#portal">Parent Login</a></div>
+    </div>
+    <div class="legal"><span>© 2026 Beehive Dance Studio. All rights reserved.</span><span><a href="tuition.html">English</a> · <a href="matricula.html" lang="es">Español</a></span></div>
+  </div>
+</footer>
+<div class="sample-tag" lang="en">Sample 3 · Miller Street style · Our Studio <a href="samples.html">All samples →</a></div>
+<script>
+(function(){var h=document.querySelector('header.site'),b=h.querySelector('.burger');
+b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('open')){h.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus();}});})();
+</script>
+</body>
+</html>

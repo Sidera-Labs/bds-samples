@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classes · Beehive Dance Studio</title>
+<meta name="description" content="Princess Combo, ballet, tap, jazz, hip hop, tumbling and pom & cheer classes for ages 2–18 in Mesa, AZ.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<style>
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.levels .card h3{font-size:18px;margin:0 0 8px}.levels .card p{margin:0;color:var(--muted);font-size:14.5px}
+.levels .lv{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.lv span{font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;color:#fff}
+.cls-list{margin-top:20px}
+.cls{display:grid;grid-template-columns:440px 1fr;gap:60px;align-items:center;padding:60px 0;border-top:1px dashed #e6d6ab}
+.cls:first-child{border-top:0}
+.cls:nth-child(even) .cls-ph{order:2}
+.cls-ph{position:sticky;top:150px;align-self:start;margin-top:8px;height:310px;border-radius:26px;background:linear-gradient(160deg,#fff 30%,var(--cream));border:1px solid #f0e6cf;display:flex;align-items:flex-end;justify-content:center;gap:8px;padding:40px 22px 0;overflow:hidden;box-shadow:0 18px 40px rgba(20,22,26,.07)}
+.cls-ph::before{content:"";position:absolute;inset:0;opacity:.35;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 1 54 16v31L28 62 2 47V16zM28 62v35' fill='none' stroke='%23E2CC8F' stroke-width='1'/%3E%3C/svg%3E");background-size:56px 97px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 75%);mask-image:linear-gradient(180deg,#000,transparent 75%)}
+.cls-ph::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:linear-gradient(90deg,var(--gold-d),var(--gold),var(--gold-d))}
+.cls-ph img{position:relative;height:auto;max-width:48%;mix-blend-mode:multiply}
+.cls-ph.single img{max-width:100%}
+.cls-ph img.ph-photo{mix-blend-mode:normal;max-width:58%;align-self:center;margin-bottom:30px;border-radius:12px;border:5px solid #fff;box-shadow:0 12px 26px rgba(20,22,26,.2);transform:rotate(3deg)}
+.cls-ph .age{z-index:1;top:16px;left:16px;font-size:12px;padding:5px 12px}
+.cls-num{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--pink);font-weight:700}
+.cls h2{text-align:left;margin:8px 0 4px}
+.taught{margin:0;color:var(--gold-d);font-weight:700;font-size:14px}
+.desc{color:#3d424b;margin:14px 0 0}
+.cls .note{margin:8px 0 0}
+.when-box{margin-top:20px;background:var(--cream);border:1px solid #efe3c4;border-radius:18px;padding:16px 18px}
+.wb-h{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#7a5d12}
+.times{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:1fr;gap:0}
+.times li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;padding:6px 0;border-bottom:1px dashed #e8d9b2;font-size:14px}
+.times b{width:34px;color:var(--ink)}.times .tm{width:66px;color:var(--muted);font-size:13px}
+.times li:last-child{border-bottom:0}
+.times em{font-style:normal;font-weight:600;flex:1;min-width:120px}.times em span{font-weight:400;color:var(--muted)}
+.cls-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.also{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+.also .card{display:flex;flex-direction:column}
+.also h3{font-size:19px;margin:12px 0 6px}.also p{margin:0 0 14px;font-size:14px;color:var(--muted)}
+.also .ask{margin-top:auto;font-weight:700;font-size:14px;color:var(--gold-d);text-decoration:none}
+.also .ic{width:44px;height:44px;border-radius:13px;background:var(--ink);color:var(--gold);display:grid;place-items:center;font-size:20px}
+@media (max-width:1000px){.also{grid-template-columns:1fr 1fr}}
+@media (max-width:900px){
+  .levels{grid-template-columns:1fr}
+  .cls{grid-template-columns:1fr;gap:28px;padding:48px 0}
+  .cls:nth-child(even) .cls-ph{order:0}
+  .cls-ph{position:relative;top:auto;width:min(100%,440px);height:280px}
+}
+@media (max-width:520px){
+  .cls-ph{height:250px;padding:40px 14px 0}
+  .cls-btns .btn{flex:1 1 auto;justify-content:center}
+  .also{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar" lang="en">✨ <b>2026–27 season</b> is enrolling now · Try a full week of classes free <a href="register.html#free-week">Book your free week →</a></div>
+
+<header lang="en">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <img src="photos/bds-logo.svg" alt="BDS logo" width="38" height="48">
+      <span>Beehive Dance Studio</span>
+    </a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Open the menu">
+    <label for="menu-toggle" class="menu-btn" title="Menu"><span class="bars"></span></label>
+    <nav class="links" aria-label="Main menu"><a href="classes.html" aria-current="page">Classes</a><a href="teams.html">Teams</a><a href="schedule.html">Schedule</a><a href="tuition.html">Tuition</a><div class="drop"><button type="button" class="drop-btn" aria-haspopup="true">About <span class="car">▾</span></button><div class="drop-menu"><a href="faculty.html">Faculty<small>Meet our teachers</small></a><a href="studio.html">Our Studio<small>Studios &amp; ALVAS floors</small></a><a href="dress-code.html">Dress Code<small>What to wear to class</small></a><a href="faq.html">FAQ<small>Answers for parents</small></a></div></div><a href="events.html">Events</a><a href="contact.html">Contact</a><div class="m-only"><a href="matricula.html" lang="es">Español</a><a href="tel:+14805438759">Call (480) 543-8759</a></div></nav>
+    <div class="actions"><a class="lang" href="matricula.html" lang="es" title="Matrícula y Políticas en español">EN | <b>Español</b></a><a class="btn btn-gold" href="register.html">Register</a></div>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-hero" style="--after:#fff">
+  <div class="wrap">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep" aria-hidden="true">◆</span><span aria-current="page">Classes</span></nav>
+      <span class="pill">🐝 Beginners to pre-professional</span>
+      <h1>Classes for <em>every age and stage</em></h1>
+      <p class="lead">Ballet, tap, jazz, hip hop, tumbling, pom &amp; cheer and our Princess Combo for little ones. Small classes, a strong focus on technique, and lots of fun.</p>
+      <div class="btns"><a class="btn btn-gold" href="register.html#free-week">Try a Free Week →</a><a class="btn btn-ghost" href="schedule.html">See the Schedule</a></div>
+    </div>
+    <div class="hero-cuts"><span class="tag">Ages 2–18</span>
+      <img src="photos/class-ballet-2.jpg" width="187" height="203" alt="Two young ballet dancers in black leotards and pink tights" style="max-width:38%">
+      <img src="photos/class-tap.jpg" width="132" height="240" alt="Boy in an orange Beehive Dance jersey jumping in tap shoes" style="max-width:28%">
+      <img src="photos/class-hiphop-2.jpg" width="114" height="203" alt="Hip hop dancer in a denim vest and skirt" style="max-width:24%">
+    </div>
+  </div>
+</section>
+
+<div class="jump" aria-label="Jump to a class"><div class="wrap"><span class="lbl">Jump to</span><a href="#princess">Princess Combo</a><a href="#ballet">Ballet</a><a href="#tap">Tap</a><a href="#jazz">Jazz</a><a href="#lyrical">Lyrical</a><a href="#hiphop">Hip Hop</a><a href="#tumbling">Tumbling</a><a href="#pom">Pom &amp; Cheer</a><a href="#musical-theater">Musical Theater</a><a href="#teams-link">Teams</a></div></div>
+
+<section class="sec tight">
+  <div class="wrap">
+    <div class="levels">
+      <div class="card"><h3>Every skill level</h3><p>Classes for beginners all the way to pre-professional dancers.</p>
+        <div class="lv"><span style="background:#8BC34A">Beginners</span><span style="background:#4FB3BF">Intermediate</span><span style="background:#CB57AD">Advanced</span><span style="background:#7b5bb3">Pre-Professional</span></div></div>
+      <div class="card"><h3>Ages 2 to 18</h3><p>Princess Combo starts at age 2. Pom &amp; Cheer is for ages 10–18, and our teams are for ages 5–18.</p></div>
+      <div class="card"><h3>Not sure where to start?</h3><p>Unsure what style your child will love most? No worries, check them all out: <b>free &amp; unlimited classes for a week.</b></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:20px">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow">Our classes</span></div>
+    <h2 style="margin-top:14px">Find the style <span class="hl">your dancer will love</span></h2>
+    <p class="sub">Each class below shows its ages, what students learn, and when it meets this season.</p>
+    <div class="cls-list">
+    <article class="cls" id="princess">
+      <div class="cls-ph single"><span class="age">Ages 2–4</span><img src="photos/class-princess.jpg" width="251" height="187" alt="Two little girls in pink princess tutus"></div>
+      <div class="cls-tx">
+        <div class="cls-num">01 · Combination class: jazz, tap &amp; tumbling</div>
+        <h2>Princess Combo</h2>
+        <p class="taught">Taught by Jania Magdaleno</p>
+        <p class="desc">This popular combination class is designed for students to express their individuality through the art of dance. The Princess Combo class introduces young students to jazz, tap, and basic tumbling skills through imagination activities and movement games all set to princess music. Students will have fun learning dance along with the use of props such as princess wands, tiaras, hula hoops, and scarves.</p>
+        
+        <div class="when-box"><div class="wb-h">On the 2026–27 schedule</div><ul class="times"><li><b>Tue</b><span class="tm">10:00 am</span><em>Princess Combo <span>(Ages 2–4)</span></em></li><li><b>Wed</b><span class="tm">9:00 am</span><em>Princess Combo <span>(Ages 2–4)</span></em></li><li><b>Wed</b><span class="tm">3:15 pm</span><em>Princess Combo <span>(Ages 2–4)</span></em></li><li><b>Sat</b><span class="tm">9:00 am</span><em>Princess Combo <span>(Ages 2–4)</span></em><i class="flag f-w">Waitlist only</i></li></ul></div>
+        <div class="cls-btns"><a class="btn btn-gold" href="register.html#free-week">Try it free for a week →</a><a class="btn btn-line" href="schedule.html">Full schedule</a></div>
+      </div>
+    </article>
+    <article class="cls" id="ballet">
+      <div class="cls-ph"><span class="age">Ages 2–18</span><img src="photos/class-ballet.jpg" width="137" height="230" alt="Young dancer in a black leotard and red skirt in a lunge"><img src="photos/class-ballet-2.jpg" width="187" height="203" alt="Two young dancers in black leotards and pink tights"></div>
+      <div class="cls-tx">
+        <div class="cls-num">02 · Beginners through advanced</div>
+        <h2>Ballet</h2>
+        <p class="taught">Taught by Anna Woolf, our Ballet Mistress</p>
+        <p class="desc">Ballet is the foundation of all styles of dance. Rudimentary ballet positions, as well as basic ballet vocabulary are taught at the barre, in center, and across the floor with simple steps and correct posture and placement emphasized. Ballet is the most disciplined of all styles.</p>
+        <p class="note">Ballet levels are placed by the teacher.</p>
+        <div class="when-box"><div class="wb-h">On the 2026–27 schedule</div><ul class="times"><li><b>Tue</b><span class="tm">4:15 pm</span><em>Ballet I</em><i class="flag f-p">Teacher placement</i></li><li><b>Tue</b><span class="tm">5:00 pm</span><em>Ballet I/II</em><i class="flag f-p">Teacher placement</i></li><li><b>Tue</b><span class="tm">5:45 pm</span><em>Ballet II/III</em><i class="flag f-p">Teacher placement</i></li><li><b>Tue</b><span class="tm">6:30 pm</span><em>Ballet III</em><i class="flag f-p">Teacher placement</i></li><li><b>Thu</b><span class="tm">4:15 pm</span><em>Ballet II</em><i class="flag f-p">Teacher placement</i></li></ul></div>
+        <div class="cls-btns"><a class="btn btn-gold" href="register.html#free-week">Try it free for a week →</a><a class="btn btn-line" href="schedule.html">Full schedule</a></div>
+      </div>
+    </article>
+    <article class="cls" id="tap">
+      <div class="cls-ph"><span class="age">Ages 2–18</span><img src="photos/class-tap.jpg" width="132" height="240" alt="Boy in an orange Beehive Dance jersey jumping"><img src="photos/class-tap-2.jpg" width="169" height="201" alt="Two girls in black-and-white polka-dot tap costumes"></div>
+      <div class="cls-tx">
+        <div class="cls-num">03 · Beginners through advanced</div>
+        <h2>Tap</h2>
+        <p class="taught">Taught by Tina Scarpaci and Jania Magdaleno</p>
+        <p class="desc">Tap classes are designed to develop rhythm, style and sound. Students will learn a variety of tap styles from Broadway to Rhythm tap. Exercises focus on building flexibility of the knees and ankles, coordination, and speed of movement. The class emphasis is on developing proper tap technique, producing clear tap sounds, and having fun. As students progress, curriculum will become increasingly more complex and intricate.</p>
+        <p class="note">Tap II and Tap III are placed by the teacher.</p>
+        <div class="when-box"><div class="wb-h">On the 2026–27 schedule</div><ul class="times"><li><b>Wed</b><span class="tm">9:45 am</span><em>Tap/Jazz/Tumbling <span>(Ages 4–6)</span></em></li><li><b>Wed</b><span class="tm">5:30 pm</span><em>Tap/Jazz/Tumbling <span>(Ages 5–8)</span></em><i class="flag f-w">Waitlist only</i></li><li><b>Wed</b><span class="tm">6:15 pm</span><em>Tap I</em></li><li><b>Thu</b><span class="tm">5:45 pm</span><em>Tap III</em><i class="flag f-p">Teacher placement</i></li><li><b>Thu</b><span class="tm">6:30 pm</span><em>Tap II</em><i class="flag f-p">Teacher placement</i></li><li><b>Fri</b><span class="tm">4:45 pm</span><em>Tap/Tumbling <span>(Ages 5–9)</span></em></li></ul></div>
+        <div class="cls-btns"><a class="btn btn-gold" href="register.html#free-week">Try it free for a week →</a><a class="btn btn-line" href="schedule.html">Full schedule</a></div>
+      </div>
+    </article>
+    <article class="cls" id="jazz">
+      <div class="cls-ph"><span class="age">Ages 2–18</span><img src="photos/class-jazz.jpg" width="171" height="201" alt="Dancer in an ombré dress kneeling"><img src="photos/class-jazz-2.jpg" width="132" height="223" alt="Young dancer posing in a leg hold"></div>
+      <div class="cls-tx">
+        <div class="cls-num">04 · Beginners through advanced</div>
+        <h2>Jazz</h2>
+        <p class="taught">Taught by Jania Magdaleno, Tina Scarpaci and Tarika Scholes</p>
+        <p class="desc">Jazz classes will focus on learning proper dance technique such as isolations of the body, improving performance quality and developing complex rhythms and patterns. Class curriculum is based on ballet technique layered with traditional jazz movement and includes a proper warm-up, stretches, isolations, across-the-floor progressions, and combinations. As students progress through the year, curriculum will become increasingly more complex and intricate.</p>
+        
+        <div class="when-box"><div class="wb-h">On the 2026–27 schedule</div><ul class="times"><li><b>Mon</b><span class="tm">5:30 pm</span><em>Int/Adv Jazz/Lyrical <span>(Ages 10+)</span></em></li><li><b>Wed</b><span class="tm">9:45 am</span><em>Tap/Jazz/Tumbling <span>(Ages 4–6)</span></em></li><li><b>Wed</b><span class="tm">5:30 pm</span><em>Tap/Jazz/Tumbling <span>(Ages 5–8)</span></em><i class="flag f-w">Waitlist only</i></li><li><b>Thu</b><span class="tm">7:15 pm</span><em>Jazz II</em></li><li><b>Fri</b><span class="tm">4:00 pm</span><em>Jazz/Hip Hop <span>(Ages 5–9)</span></em></li></ul></div>
+        <div class="cls-btns"><a class="btn btn-gold" href="register.html#free-week">Try it free for a week →</a><a class="btn btn-line" href="schedule.html">Full schedule</a></div>
+      </div>
+    </article>
+    <article class="cls" id="hiphop">
+      <div class="cls-ph"><span class="age">Ages 2–18</span><img src="photos/class-hiphop.jpg" width="178" height="219" alt="Boy in a red hoodie doing a freeze"><img src="photos/class-hiphop-2.jpg" width="114" height="203" alt="Girl in a denim vest and skirt"></div>
+      <div class="cls-tx">
+        <div class="cls-num">05 · Beginners through advanced</div>
+        <h2>Hip Hop</h2>
+        <p class="taught">Taught by Samantha Magdaleno, Jania Magdaleno and Tarika Scholes</p>
+        <p class="desc">Hip hop is a high-energy class that infuses the latest styles of street dancing, breaking, popping, and locking. Classes will encourage students to step outside of the box by bringing their own individual style and personality to the movements. Hip hop dance requires students to have the strength and stamina to successfully perform moves. Therefore class includes upper and lower body conditioning as well as a rigorous warm-up to help prepare students for more intense movements.</p>
+        
+        <div class="when-box"><div class="wb-h">On the 2026–27 schedule</div><ul class="times"><li><b>Mon</b><span class="tm">4:00 pm</span><em>Hip Hop/Tumble <span>(Ages 4–7)</span></em></li><li><b>Mon</b><span class="tm">5:30 pm</span><em>Hip Hop <span>(Ages 8+)</span></em></li><li><b>Tue</b><span class="tm">6:30 pm</span><em>Int. Hip Hop <span>(Ages 10+)</span></em><i class="flag f-w">Waitlist only</i></li><li><b>Tue</b><span class="tm">8:00 pm</span><em>Adv. Hip Hop <span>(Teens)</span></em></li><li><b>Tue</b><span class="tm">8:45 pm</span><em>Teen Combos <span>(Teens)</span></em></li><li><b>Wed</b><span class="tm">4:00 pm</span><em>Hip Hop/Tumbling <span>(Ages 4–7)</span></em></li><li><b>Wed</b><span class="tm">5:30 pm</span><em>Hip Hop <span>(Ages 7–10)</span></em><i class="flag f-w">Waitlist only</i></li><li><b>Fri</b><span class="tm">4:00 pm</span><em>Jazz/Hip Hop <span>(Ages 5–9)</span></em></li></ul></div>
+        <div class="cls-btns"><a class="btn btn-gold" href="register.html#free-week">Try it free for a week →</a><a class="btn btn-line" href="schedule.html">Full schedule</a></div>
+      </div>
+    </article>
+    <article class="cls" id="tumbling">
+      <div class="cls-ph"><span class="age">Ages 2–18</span><img src="photos/class-tumbling.jpg" width="170" height="206" alt="Girl in a sequin leotard doing a backbend"><img class="ph-photo" src="photos/class-tumbling-2.jpg" width="302" height="152" alt="A tumbling class on blue mats in the studio"></div>
+      <div class="cls-tx">
+        <div class="cls-num">06 · Beginners through advanced</div>
+        <h2>Tumbling</h2>
+        <p class="taught">Taught by Samantha Magdaleno, Jania Magdaleno and Tarika Scholes</p>
+        <p class="desc">Tumbling classes will focus on increased flexibility, balance, strength, muscle control, discipline and concentration. This class will focus on fundamental acrobatic technique, teaching such skills as handstands, chin stands, elbow stands, cartwheels, aerials, back bends, walkovers, balance and contortion tricks, all at each student's individual level of experience. And it's fun, too.</p>
+        
+        <div class="when-box"><div class="wb-h">On the 2026–27 schedule</div><ul class="times"><li><b>Mon</b><span class="tm">4:00 pm</span><em>Hip Hop/Tumble <span>(Ages 4–7)</span></em></li><li><b>Mon</b><span class="tm">6:15 pm</span><em>Tumbling <span>(Ages 8+)</span></em></li><li><b>Tue</b><span class="tm">7:15 pm</span><em>Int/Adv Tumbling <span>(Ages 10+)</span></em></li><li><b>Wed</b><span class="tm">9:45 am</span><em>Tap/Jazz/Tumbling <span>(Ages 4–6)</span></em></li><li><b>Wed</b><span class="tm">4:00 pm</span><em>Hip Hop/Tumbling <span>(Ages 4–7)</span></em></li><li><b>Wed</b><span class="tm">5:30 pm</span><em>Tap/Jazz/Tumbling <span>(Ages 5–8)</span></em><i class="flag f-w">Waitlist only</i></li><li><b>Wed</b><span class="tm">6:15 pm</span><em>Tumbling <span>(Ages 7–10)</span></em></li><li><b>Thu</b><span class="tm">5:45 pm</span><em>Int Tumbling <span>(Ages 10+)</span></em></li><li><b>Fri</b><span class="tm">4:45 pm</span><em>Tap/Tumbling <span>(Ages 5–9)</span></em></li></ul></div>
+        <div class="cls-btns"><a class="btn btn-gold" href="register.html#free-week">Try it free for a week →</a><a class="btn btn-line" href="schedule.html">Full schedule</a></div>
+      </div>
+    </article>
+    <article class="cls" id="pom">
+      <div class="cls-ph single"><span class="age">Ages 10–18</span><img src="photos/class-pom.jpg" width="453" height="193" alt="Two girls in green-and-white cheer uniforms holding black poms"></div>
+      <div class="cls-tx">
+        <div class="cls-num">07 · Beginners through advanced</div>
+        <h2>Pom &amp; Cheer</h2>
+        
+        <p class="desc">Pom &amp; Cheer classes focus on pom dance technique including turns, leaps and choreography as well as cheer stunts, chants, and sideline dances. Pom &amp; Cheer is a fun, energetic class that helps both in preparation for and continual training for high school pom and cheer teams.</p>
+        
+        <div class="when-box"><div class="wb-h">On the 2026–27 schedule</div><p class="note" style="margin:6px 0 0">Pom &amp; Cheer isn't on the printed 2026–27 schedule. Call us at <a class="textlink" href="tel:+14805438759">(480) 543-8759</a> to ask about class times. <span class="draft">Owners to confirm</span></p></div>
+        <div class="cls-btns"><a class="btn btn-gold" href="register.html#free-week">Try it free for a week →</a><a class="btn btn-line" href="schedule.html">Full schedule</a></div>
+      </div>
+    </article>
+    </div>
+    <div class="band" style="margin-top:30px"><div><h3>Ballet or tap? <em>Try both!</em></h3><p>New students get a full week of free, unlimited classes to try every style for their age.</p></div>
+      <div class="btns"><a class="btn btn-gold" href="register.html#free-week">Book Your Free Week →</a></div></div>
+  </div>
+</section>
+
+<section class="sec cream" id="also">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow">Also offered</span></div>
+    <h2 style="margin-top:14px">More ways <span class="hl">to dance</span></h2>
+    <p class="sub">These classes are part of what we offer. Ask us about times and placement.</p>
+    <div class="also">
+      <div class="card" id="lyrical"><div class="ic">✧</div><h3>Lyrical</h3><p>On this season's schedule as Int/Adv Jazz/Lyrical (ages 10+), Mondays 5:30 pm in the Front Studio.</p><a class="ask" href="tel:+14805438759">Ask us about this class →</a></div>
+      <div class="card" id="musical-theater"><div class="ic">♫</div><h3>Musical Theater</h3><p>One of the styles we offer. It isn't on the printed 2026–27 schedule.</p><a class="ask" href="tel:+14805438759">Ask us about this class →</a></div>
+      <div class="card" id="acro"><div class="ic">⤴</div><h3>Acro</h3><p>Mini Company Acro and Int/Adv Acro meet on Thursdays, by invitation only.</p><a class="ask" href="teams.html">About our teams →</a></div>
+      <div class="card" id="private"><div class="ic">★</div><h3>Private lessons</h3><p>1 on 1 or group private lessons are available.</p><a class="ask" href="tel:+14805438759">Ask us about lessons →</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="teams-link">
+  <div class="wrap">
+    <div class="band" style="background:#fff;color:var(--ink);border:1px solid #f0e8d8;box-shadow:0 18px 40px rgba(20,22,26,.07)">
+      <div style="display:flex;gap:22px;align-items:center;flex-wrap:wrap">
+        <img src="photos/team-performing.jpg" width="276" height="210" alt="The BDS Performing Team in pink and yellow costumes" style="width:180px;height:auto;border-radius:14px">
+        <div><h3>Ready for more? <em style="color:var(--gold-d)">Join a team.</em></h3><p style="color:var(--muted)">Performing Team and BDS Company, for dancers ages 5–18.</p></div>
+      </div>
+      <div class="btns"><a class="btn btn-dark" href="teams.html">Explore our teams →</a></div>
+    </div>
+  </div>
+</section>
+<section class="cta compact">
+  <svg class="hex" viewBox="0 0 100 100" aria-hidden="true"><path fill="currentColor" d="M25 5h50l25 45-25 45H25L0 50z"/></svg>
+  <div class="wrap">
+    <div class="panel"><img src="photos/bds-logo-tagline.jpg" width="250" height="540" alt="BDS logo with the studio motto: Dream it. Work it. Achieve it."></div>
+    <div>
+      <h2>Ready to <em>try a class?</em></h2>
+      <p class="sub">Come dance with us free for a week. Enrollment for the 2026–27 season is open.</p>
+      <div class="btns"><a class="btn btn-gold" href="register.html#free-week">Book Your Free Week →</a><a class="btn btn-ghost" href="tel:+14805438759">Call (480) 543-8759</a></div>
+      <small>1310 E Southern Ave #102, Mesa, AZ 85204 · <a href="mailto:info@beehivedancestudio.com" style="color:inherit">info@beehivedancestudio.com</a></small>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer lang="en">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="brand" href="index.html"><img src="photos/bds-logo.svg" alt="BDS logo" width="38" height="48"><span>Beehive Dance Studio</span></a>
+        <p>Dream it. Work it. Achieve it. Dance classes for ages 2–18 in Mesa, Arizona, since 2016.</p>
+      </div>
+      <div><h4>Visit</h4>1310 E Southern Ave #102<br>Mesa, AZ 85204<a href="https://www.google.com/maps/search/?api=1&amp;query=1310+E+Southern+Ave+%23102%2C+Mesa%2C+AZ+85204">Get directions →</a><span class="hrs">Classes Monday–Saturday, <a href="schedule.html">see the schedule</a></span></div>
+      <div><h4>Contact</h4><a href="tel:+14805438759">(480) 543-8759</a><a href="mailto:info@beehivedancestudio.com">info@beehivedancestudio.com</a><a href="https://www.facebook.com/beehivedancestudio">Facebook</a><a href="https://www.instagram.com/beehivedancestudioofficial/">Instagram</a></div>
+      <div><h4>Dance</h4><a href="classes.html">Classes</a><a href="teams.html">Teams</a><a href="schedule.html">Schedule</a><a href="register.html">Register</a><a href="events.html">Gallery &amp; Events</a></div>
+      <div><h4>Families</h4><a href="tuition.html">Tuition &amp; Policies</a><a href="matricula.html" lang="es">Matrícula y Políticas</a><a href="faculty.html">Faculty</a><a href="studio.html">Our Studio</a><a href="dress-code.html">Dress Code</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div>
+    </div>
+    <div class="legal"><span>© 2026 Beehive Dance Studio · Est. 2016</span><span><a href="index.html" class="on">English</a> | <a href="matricula.html" lang="es">Español</a></span></div>
+  </div>
+</footer>
+
+<div class="sample-tag" lang="en">Sample 1 · Bella Ballet style · Classes <a href="samples.html">All samples →</a></div>
+</body>
+</html>

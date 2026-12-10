@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faculty · Beehive Dance Studio</title>
+<meta name="description" content="Meet the Beehive Dance Studio faculty: Jania Magdaleno, Samantha Magdaleno, Anna Woolf, Tina Scarpaci and Ileanna Magdaleno.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<style>
+.creds{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.cred{background:var(--char);border:1px solid #3a3f48;border-radius:20px;padding:22px 24px}
+.cred b{display:block;font-size:30px;color:var(--gold);line-height:1.1;font-weight:800}
+.cred span{display:block;margin-top:6px;color:#d5d8de;font-size:14.5px}
+.teachers{display:grid;gap:28px;margin-top:10px}
+.tcard{display:grid;grid-template-columns:240px 1fr;gap:44px;background:#fff;border:1px solid #f0e8d8;border-radius:28px;padding:36px;box-shadow:0 18px 40px rgba(20,22,26,.06)}
+.tcard:nth-child(even){background:var(--cream);border-color:#efe3c4}
+.tpic{position:relative;margin:0;align-self:start;padding:0 18px 18px 0}
+.tpic::before{content:"";position:absolute;inset:18px 0 0 18px;border:2px solid var(--gold);border-radius:10px}
+.tpic .frame{position:relative;background:#fff;padding:10px 10px 0;border-radius:6px;box-shadow:0 18px 36px rgba(20,22,26,.16),0 0 0 1px #efe4c9;transform:rotate(-2deg);width:212px}
+.tcard:nth-child(even) .tpic .frame{transform:rotate(2deg)}
+.tpic img{width:190px;height:240px;object-fit:cover;object-position:center top;border-radius:3px}
+.tpic figcaption{font-family:'Great Vibes',cursive;font-size:24px;color:var(--gold-d);text-align:center;padding:4px 0 8px;line-height:1.2}
+.trole{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--pink);font-weight:700}
+.tcard h2{text-align:left;font-size:clamp(28px,3vw,36px);margin:8px 0 12px}
+.tcard .chips{margin-bottom:16px}
+.tcard p{color:#3d424b;margin:0 0 12px}
+.tcard .soon{font-family:'Great Vibes',cursive;font-size:32px;color:var(--gold-d)}
+.teaches{margin-top:16px;background:#fff;border:1px solid #efe3c4;border-radius:16px;padding:14px 18px;font-size:14px;color:#3d424b}
+.tcard:nth-child(odd) .teaches{background:var(--cream)}
+.tchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tchips span{font-size:12.5px;background:#fff;border:1px solid #eadcb6;border-radius:99px;padding:2px 10px}
+.teaches b{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#7a5d12;margin-bottom:4px}
+.tnav{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.glance .tnav li{display:block;padding:0;border:0}
+.tnav a{display:grid;grid-template-columns:46px 1fr;gap:12px;align-items:center;text-decoration:none;padding:8px 0;border-bottom:1px dashed rgba(206,163,60,.3)}
+.tnav li:last-child a{border-bottom:0}
+.tnav img{width:46px;height:46px;border-radius:50%;object-fit:cover;object-position:center top;border:2px solid var(--gold)}
+.tnav b{display:block;font-size:15px;color:#fff}.tnav span{font-size:12.5px;color:#b9bdc6}
+@media (max-width:900px){.creds{grid-template-columns:1fr}.tcard{grid-template-columns:1fr;gap:26px;padding:28px}.tpic{justify-self:center}}
+@media (max-width:520px){.tcard{padding:24px 20px}}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar" lang="en">✨ <b>2026–27 season</b> is enrolling now · Try a full week of classes free <a href="register.html#free-week">Book your free week →</a></div>
+
+<header lang="en">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <img src="photos/bds-logo.svg" alt="BDS logo" width="38" height="48">
+      <span>Beehive Dance Studio</span>
+    </a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Open the menu">
+    <label for="menu-toggle" class="menu-btn" title="Menu"><span class="bars"></span></label>
+    <nav class="links" aria-label="Main menu"><a href="classes.html">Classes</a><a href="teams.html">Teams</a><a href="schedule.html">Schedule</a><a href="tuition.html">Tuition</a><div class="drop on"><button type="button" class="drop-btn" aria-haspopup="true">About <span class="car">▾</span></button><div class="drop-menu"><a href="faculty.html" aria-current="page">Faculty<small>Meet our teachers</small></a><a href="studio.html">Our Studio<small>Studios &amp; ALVAS floors</small></a><a href="dress-code.html">Dress Code<small>What to wear to class</small></a><a href="faq.html">FAQ<small>Answers for parents</small></a></div></div><a href="events.html">Events</a><a href="contact.html">Contact</a><div class="m-only"><a href="matricula.html" lang="es">Español</a><a href="tel:+14805438759">Call (480) 543-8759</a></div></nav>
+    <div class="actions"><a class="lang" href="matricula.html" lang="es" title="Matrícula y Políticas en español">EN | <b>Español</b></a><a class="btn btn-gold" href="register.html">Register</a></div>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-hero" style="--after:var(--ink)">
+  <div class="wrap">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep" aria-hidden="true">◆</span><span aria-current="page">Faculty</span></nav>
+      <span class="pill">🎓 Our teachers</span>
+      <h1>Meet our <em>faculty</em></h1>
+      <p class="lead">From a Juilliard-trained Ballet Mistress to an owner who has taught company-level dancers in the Valley for 25 years, our teachers bring real training and real care to every class.</p>
+      
+    </div>
+    <aside class="glance" aria-label="Our teachers"><div class="n">Meet the faculty</div><ul class="tnav"><li><a href="#jania"><img src="photos/faculty-jania.jpg" width="155" height="199" alt=""><span><b>Jania Magdaleno</b>Owner</span></a></li><li><a href="#samantha"><img src="photos/faculty-samantha.jpg" width="162" height="227" alt=""><span><b>Samantha Magdaleno</b>Company &amp; Performing Team Director</span></a></li><li><a href="#anna"><img src="photos/faculty-anna.jpg" width="170" height="226" alt=""><span><b>Anna Woolf</b>Ballet Mistress</span></a></li><li><a href="#tina"><img src="photos/faculty-tina.jpg" width="197" height="200" alt=""><span><b>Tina Scarpaci</b>Tap</span></a></li><li><a href="#ileanna"><img src="photos/faculty-ieanna.jpg" width="194" height="283" alt=""><span><b>Ileanna Magdaleno</b>Tumbling, Pom, Hip Hop, Lyrical, Jazz</span></a></li></ul></aside>
+  </div>
+</section>
+
+<section class="sec dark tight" style="padding-top:20px">
+  <div class="wrap">
+    <div class="creds">
+      <div class="cred"><b>25 years</b><span>Jania has been a company level instructor in the Valley for the past 25 years</span></div>
+      <div class="cred"><b>Juilliard</b><span>Ballet Mistress Anna Woolf is a graduate of the Juilliard School in New York City</span></div>
+      <div class="cred"><b>Since 2018</b><span>Samantha has taught at BDS since 2018, and now directs Company &amp; Performing Team</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="teachers">
+    <article class="tcard" id="jania">
+      <figure class="tpic"><div class="frame"><img src="photos/faculty-jania.jpg" width="155" height="199" alt="Headshot of Jania Magdaleno, smiling outdoors"><figcaption>Owner</figcaption></div></figure>
+      <div><div class="trole">Owner</div><h2>Jania Magdaleno</h2><div class="chips"><span class="chip">Jazz</span><span class="chip">Ballet</span><span class="chip">Tap</span><span class="chip">Tumbling</span><span class="chip">Performing</span><span class="chip">Company</span></div><p>Jania has been a company level instructor in the valley for the past 25 years. She has been artistic director for Club Dance Studio, Centrestage Dance, and Adage Dance Studio. She has also taught at Dance Studio C, Dance Connection Scottsdale, and Classic Image Dance. Jania has helped train many of the country's most well-known dancers from Phoenix. These dancers have been featured in Dance Moms, America's Got Talent, Disney's Make Your Mark, and numerous commercials and professional dancing jobs.</p><p>Jania was formerly trained under the direction of Julie Renn &amp; David Garcia and was also a member of the Mesa Stars! Jania continues to increase her dance education &amp; training through convention experiences with faculty members of Jump, Nuvo, 24Seven, Radix, Velocity, Adrenaline, West Coast Dance Explosion, LADanceMagic, and the Dance Teacher Summit.</p><div class="teaches"><b>Teaching in 2026–27</b><div class="tchips"><span>Princess Combo</span><span>Int/Adv Tumbling</span><span>Tap/Jazz/Tumbling</span><span>Mini Performing Team</span><span>Tap I</span><span>Company Feet/Legs</span><span>Jazz/Hip Hop</span><span>Tap/Tumbling</span></div></div></div>
+    </article>
+    <article class="tcard" id="samantha">
+      <figure class="tpic"><div class="frame"><img src="photos/faculty-samantha.jpg" width="162" height="227" alt="Portrait of Samantha Magdaleno in front of green plants"><figcaption>Samantha</figcaption></div></figure>
+      <div><div class="trole">Company &amp; Performing Team Director</div><h2>Samantha Magdaleno</h2><div class="chips"><span class="chip">Jazz</span><span class="chip">Tumbling</span><span class="chip">Hip Hop</span></div><p>Samantha Magdaleno is the Company &amp; Performing Team Director for BDS as well as the Pom Coach at Heritage Academy Mesa. Samantha graduated in May 2023 from Heritage Academy Mesa as well as from Rio Salado College with 2 associate degrees. Samantha has been a competitive level dancer as long as she can remember. She received her formal training at Dance Connection Scottsdale, Club Dance, Centrestage, and Beehive Dance Studio starting at the age of 2!</p><p>Samantha began teaching for Beehive Dance Studio in 2018 at the age of 13! She also choreographed numerous pieces for Heritage Academy Mesa beginning, intermediate, advanced and Company level classes as well as Mt View Elevate Dance Company. Samantha has grown up competing and attending dance conventions such as Jump, Nuvo, 24Seven, Radix, Velocity, and the Dance Awards. Samantha continues to increase her dance education through conventions and master classes in all styles of dance each year.</p><p>Samantha has a passion for teaching children of all ages and enjoys seeing each child's excitement and growth while they learn. Proper technique and sharing the passion of dance are important aspects of her classroom. Samantha's positive attitude, energy, creativity, and technical training make her a favorite teacher among dancers of all ages.</p><div class="teaches"><b>Teaching in 2026–27</b><div class="tchips"><span>Jr Performing Team</span><span>BDS Performing Team Rehearsal</span><span>Hip Hop</span><span>Teen Performing Team</span><span>Jr. Company Rehearsal</span><span>Company Stretch/Strength</span><span>Teen Company Rehearsal</span><span>Int. Hip Hop</span><span>Company Tumbling</span><span>Adv. Hip Hop</span><span>Teen Combos</span><span>Hip Hop/Tumbling</span><span>Mini Company</span><span>Tumbling</span><span>Mini Company Acro</span><span>Int Tumbling</span><span>Company Turns/Leaps</span><span>Int/Adv Acro</span><span>Teen Company Progressions</span></div></div></div>
+    </article>
+    <article class="tcard" id="anna">
+      <figure class="tpic"><div class="frame"><img src="photos/faculty-anna.jpg" width="170" height="226" alt="Portrait of Anna Woolf in a yellow knit wrap in the desert"><figcaption>Anna</figcaption></div></figure>
+      <div><div class="trole">Ballet Mistress</div><h2>Anna Woolf</h2><div class="chips"><span class="chip">Ballet</span></div><p>Anna Woolf is a graduate of the Juilliard School in New York City. She danced professionally in NYC with Adam Barruch, Company XIV, and Carolyn Dorfman Dance and worked with dance photographer Jordan Matter. Her career allowed her to tour along the East Coast and Poland, both performing and teaching dancers (and non-dancers) from elementary age through college.</p><p>Anna is a native of Mesa, and began her dance training at Eastside Ballet Center, under the direction of Connie Stine. During her training, she also danced professionally with local companies and won the Arizona Young Artists Competition in Modern Dance in 2001. Anna has been a guest teacher all over the southwest, teaching and choreographing for high school musicals and for the Arizona Thespian Festival.</p><div class="teaches"><b>Teaching in 2026–27</b><div class="tchips"><span>Ballet I</span><span>Ballet I/II</span><span>Ballet II/III</span><span>Ballet III</span><span>Ballet II</span></div></div></div>
+    </article>
+    <article class="tcard" id="tina">
+      <figure class="tpic"><div class="frame"><img src="photos/faculty-tina.jpg" width="197" height="200" alt="Headshot of Tina Scarpaci in a denim jacket"><figcaption>Tina</figcaption></div></figure>
+      <div><div class="trole">Tap</div><h2>Tina Scarpaci</h2><div class="chips"><span class="chip">Tap</span></div><p class="soon">Bio coming soon…</p><p>Tina teaches tap at BDS. Her full bio is on its way.</p><div class="teaches"><b>Teaching in 2026–27</b><div class="tchips"><span>Tap III</span><span>Tap II</span><span>Jazz II</span></div></div></div>
+    </article>
+    <article class="tcard" id="ileanna">
+      <figure class="tpic"><div class="frame"><img src="photos/faculty-ieanna.jpg" width="194" height="283" alt="Ileanna Magdaleno in a blue dress on a city bridge"><figcaption>Ileanna</figcaption></div></figure>
+      <div><div class="trole">Tumbling, Pom, Hip Hop, Lyrical, Jazz</div><h2>Ileanna Magdaleno <span class="draft">Owners to confirm: is this bio current?</span></h2><div class="chips"><span class="chip">Tumbling</span><span class="chip">Pom</span><span class="chip">Hip Hop</span><span class="chip">Lyrical</span><span class="chip">Jazz</span></div><p>Ileanna graduated from Heritage Academy Mesa and Rio Salado College with 2 associate degrees in May 2025. Ileanna has been dancing since the age of 2 and received her formal training at Club Dance Studio, Centrestage, Jukebox, Dauntless Athletics &amp; Beehive Dance Studio. Ileanna was also part of Heritage Dance Company from 8th grade through her Sr. Year. Ileanna has been dancing competitively since the age of 4 and attended various conventions throughout the country including Jump, Nuvo, 24Seven, Radix, Velocity, and Dance Awards.</p><p>Ileanna has been an assistant teacher at BDS since its inception. Ileanna was awarded a scholarship to American Dance and Musical Academy in LA, but has chosen to serve a mission for the Church of Jesus Christ of Latter-day Saints in the Spring/Summer 2026. We are excited to have Ileanna on our faculty until her mission service.</p></div>
+    </article>
+    </div>
+  </div>
+</section>
+<section class="cta compact">
+  <svg class="hex" viewBox="0 0 100 100" aria-hidden="true"><path fill="currentColor" d="M25 5h50l25 45-25 45H25L0 50z"/></svg>
+  <div class="wrap">
+    <div class="panel"><img src="photos/bds-logo-tagline.jpg" width="250" height="540" alt="BDS logo with the studio motto: Dream it. Work it. Achieve it."></div>
+    <div>
+      <h2>Dance with <em>our teachers</em></h2>
+      <p class="sub">The best way to meet our faculty is in class. Try a full week of classes free.</p>
+      <div class="btns"><a class="btn btn-gold" href="register.html#free-week">Book Your Free Week →</a><a class="btn btn-ghost" href="tel:+14805438759">Call (480) 543-8759</a></div>
+      <small>1310 E Southern Ave #102, Mesa, AZ 85204 · <a href="mailto:info@beehivedancestudio.com" style="color:inherit">info@beehivedancestudio.com</a></small>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer lang="en">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="brand" href="index.html"><img src="photos/bds-logo.svg" alt="BDS logo" width="38" height="48"><span>Beehive Dance Studio</span></a>
+        <p>Dream it. Work it. Achieve it. Dance classes for ages 2–18 in Mesa, Arizona, since 2016.</p>
+      </div>
+      <div><h4>Visit</h4>1310 E Southern Ave #102<br>Mesa, AZ 85204<a href="https://www.google.com/maps/search/?api=1&amp;query=1310+E+Southern+Ave+%23102%2C+Mesa%2C+AZ+85204">Get directions →</a><span class="hrs">Classes Monday–Saturday, <a href="schedule.html">see the schedule</a></span></div>
+      <div><h4>Contact</h4><a href="tel:+14805438759">(480) 543-8759</a><a href="mailto:info@beehivedancestudio.com">info@beehivedancestudio.com</a><a href="https://www.facebook.com/beehivedancestudio">Facebook</a><a href="https://www.instagram.com/beehivedancestudioofficial/">Instagram</a></div>
+      <div><h4>Dance</h4><a href="classes.html">Classes</a><a href="teams.html">Teams</a><a href="schedule.html">Schedule</a><a href="register.html">Register</a><a href="events.html">Gallery &amp; Events</a></div>
+      <div><h4>Families</h4><a href="tuition.html">Tuition &amp; Policies</a><a href="matricula.html" lang="es">Matrícula y Políticas</a><a href="faculty.html">Faculty</a><a href="studio.html">Our Studio</a><a href="dress-code.html">Dress Code</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div>
+    </div>
+    <div class="legal"><span>© 2026 Beehive Dance Studio · Est. 2016</span><span><a href="index.html" class="on">English</a> | <a href="matricula.html" lang="es">Español</a></span></div>
+  </div>
+</footer>
+
+<div class="sample-tag" lang="en">Sample 1 · Bella Ballet style · Faculty <a href="samples.html">All samples →</a></div>
+</body>
+</html>
