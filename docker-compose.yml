@@ -7,7 +7,7 @@ services:
     image: alpine/git:latest
     restart: "no"
     entrypoint: ["/bin/sh", "-c"]
-    command: ["rm -rf /site/* && git clone --depth 1 https://github.com/Sidera-Labs/bds-samples.git /tmp/repo && cp -r /tmp/repo/sites/. /site/ && ls /site"]
+    command: ["rm -rf /tmp/repo && git clone --depth 1 https://github.com/Sidera-Labs/bds-samples.git /tmp/repo && rm -rf /site/* && cp -r /tmp/repo/sites/. /site/ && rm -rf /tmp/repo && ls /site"]
     volumes:
       - site:/site
   bella:
