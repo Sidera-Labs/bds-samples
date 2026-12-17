@@ -406,3 +406,7 @@
 .bb .b-cta{background:var(--coal)}
 .bb .b-sig{font-family:'Kaushan Script',cursive}
 @media (max-width:560px){.hero .motto{letter-spacing:.14em;font-size:12px}}
+/* sharper (upscaled) class photos, so the cards can show them a little larger */
+.bb .b-prog .b-ph{height:230px}
+@media (max-width:520px){.bb .b-prog .b-ph{height:190px}}
+.bb .b-prog .b-age{z-index:2}
