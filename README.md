@@ -5,10 +5,10 @@ different design. Each folder in `sites/` is a standalone static site.
 
 | Site | Folder | Address |
 |------|--------|---------|
-| Bella Ballet style | `sites/bella` | https://bds-bella.2-24-65-48.sslip.io |
-| TDC Wilmington style | `sites/tdc` | https://bds-tdc.2-24-65-48.sslip.io |
-| Miller Street style | `sites/miller` | https://bds-miller.2-24-65-48.sslip.io |
-| DC Dance of LA style | `sites/dcla` | https://bds-dcla.2-24-65-48.sslip.io |
+| Bella Ballet style | `sites/bella` | https://bds-bella.148-230-82-109.sslip.io |
+| TDC Wilmington style | `sites/tdc` | https://bds-tdc.148-230-82-109.sslip.io |
+| Miller Street style | `sites/miller` | https://bds-miller.148-230-82-109.sslip.io |
+| DC Dance of LA style | `sites/dcla` | https://bds-dcla.148-230-82-109.sslip.io |
 
 These are drafts for the studio owners to review. Reviews, the owners' note,
 the registration link and a few facts are labeled placeholders.
