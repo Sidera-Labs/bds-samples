@@ -454,3 +454,4 @@ html[lang=es] .btn-ph::before{content:"Provisional"}
   .burger{width:38px!important;height:38px!important}
 }
 .sample-tag a{text-decoration:underline;text-underline-offset:3px}
+h3 a[href*="instagram.com"]{overflow-wrap:anywhere}
