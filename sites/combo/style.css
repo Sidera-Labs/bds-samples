@@ -1,4 +1,4 @@
-/* Beehive Dance Studio · Sample 4 (DC Dance of LA style) · shared stylesheet */
+/* Beehive Dance Studio · shared stylesheet */
 :root{--hex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 0l28 16v32L28 64 0 48V16zM28 64v33' fill='none' stroke='%23CEA33C' stroke-opacity='.08' stroke-width='1.2'/%3E%3C/svg%3E");--hex-dark:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 0l28 16v32L28 64 0 48V16zM28 64v33' fill='none' stroke='%2307080A' stroke-opacity='.12' stroke-width='1.2'/%3E%3C/svg%3E");--black:#07080A;--coal:#14161A;--coal-2:#1C1F25;--gold:#CEA33C;--gold-d:#A98221;--honey:#E9B949;--pink:#CB57AD;--teal:#4FB3BF;--lime:#8BC34A;--muted:#A9AEB8;--line:rgba(255,255,255,.12)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:'Open Sans',system-ui,sans-serif;color:#fff;background:var(--black);line-height:1.7;font-size:15px}
@@ -439,7 +439,18 @@ footer .lead{margin:8px 0 28px;font-size:14px}
 /* Ileanna stands small in front of buildings: keep crops on her */
 img[src*="faculty-ieanna"]{object-position:45% 92% !important}
 
-/* Sample 5: the page headings use Sample 1's longer wording, so set them a little smaller */
+/* page headings use longer wording, so set them a little smaller */
 .phero h1{font-size:clamp(46px,5.8vw,86px)}
 @media (max-width:560px){.phero h1{font-size:clamp(38px,11vw,52px)}}
 html[lang=es] .btn-ph::before{content:"Provisional"}
+/* QA: links in light sections, footer link visible without colour, very small phones */
+.tl{color:#7f611a;font-weight:600}
+.copy a{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:360px){
+  header .wrap,.nav .wrap{gap:8px}
+  .brand{gap:8px}.brand img{width:30px;height:38px}
+  .brand span{font-size:11.5px;letter-spacing:.06em}.brand span small{font-size:8.5px;letter-spacing:.18em}
+  .actions{gap:6px}.lang{padding:5px 8px;font-size:11.5px}
+  .burger{width:38px!important;height:38px!important}
+}
+.sample-tag a{text-decoration:underline;text-underline-offset:3px}

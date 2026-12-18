@@ -45,6 +45,7 @@ services:
       - "traefik.http.middlewares.bds-headers.headers.referrerPolicy=strict-origin-when-cross-origin"
       - "traefik.http.middlewares.bds-headers.headers.permissionsPolicy=camera=(), microphone=(), geolocation=()"
       - "traefik.http.middlewares.bds-headers.headers.customResponseHeaders.Server="
+      - "traefik.http.middlewares.bds-headers.headers.customResponseHeaders.X-Robots-Tag=noindex, nofollow"
   tdc:
     <<: *site
     command: ["printf '%s' 'worker_processes 1; pid /tmp/nginx.pid; events { worker_connections 256; } http { include /etc/nginx/mime.types; default_type application/octet-stream; access_log off; server_tokens off; client_body_temp_path /tmp/cb; proxy_temp_path /tmp/px; fastcgi_temp_path /tmp/fc; uwsgi_temp_path /tmp/uw; scgi_temp_path /tmp/sc; server { listen 8080; root /site/tdc; index index.html; if ($$request_method !~ ^(GET|HEAD)$$) { return 405; } location ~ /\\. { return 404; } location / { try_files $$uri $$uri/ =404; } } }' > /tmp/nginx.conf && exec nginx -e stderr -c /tmp/nginx.conf -g 'daemon off;'"]
@@ -83,7 +84,18 @@ services:
       - "traefik.http.routers.bds-combo.rule=Host(`bds-combo.148-230-82-109.sslip.io`)"
       - "traefik.http.routers.bds-combo.entrypoints=websecure"
       - "traefik.http.routers.bds-combo.tls.certresolver=letsencrypt"
-      - "traefik.http.routers.bds-combo.middlewares=bds-headers@docker"
+      - "traefik.http.routers.bds-combo.middlewares=bds-headers-strict@docker"
+      # Sample 5 has no inline scripts, so its policy forbids them (blocks injected scripts)
+      - "traefik.http.middlewares.bds-headers-strict.headers.contentSecurityPolicy=default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+      - "traefik.http.middlewares.bds-headers-strict.headers.stsSeconds=31536000"
+      - "traefik.http.middlewares.bds-headers-strict.headers.contentTypeNosniff=true"
+      - "traefik.http.middlewares.bds-headers-strict.headers.customFrameOptionsValue=DENY"
+      - "traefik.http.middlewares.bds-headers-strict.headers.referrerPolicy=strict-origin-when-cross-origin"
+      - "traefik.http.middlewares.bds-headers-strict.headers.permissionsPolicy=camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+      - "traefik.http.middlewares.bds-headers-strict.headers.customResponseHeaders.Server="
+      - "traefik.http.middlewares.bds-headers-strict.headers.customResponseHeaders.X-Robots-Tag=noindex, nofollow"
+      - "traefik.http.middlewares.bds-headers-strict.headers.customResponseHeaders.Cross-Origin-Opener-Policy=same-origin"
+      - "traefik.http.middlewares.bds-headers-strict.headers.customResponseHeaders.Cross-Origin-Resource-Policy=same-origin"
       - "traefik.http.services.bds-combo.loadbalancer.server.port=8080"
 volumes:
   site:

@@ -1,6 +1,6 @@
-/* Sample 5 homepage only: hero changes, plus Sample 1 homepage styles scoped under .bb */
+/* Homepage styles (hero with logo, home sections scoped under .bb) */
 
-/* ---- homepage hero: new logo + Sample 1 hero text ---- */
+/* ---- homepage hero ---- */
 .hero{height:auto;min-height:clamp(640px,calc(100vh - 77px),820px)}
 .hero-c{padding:56px 32px 60px}
 .hero h1.newlogo{margin:0;line-height:0}
@@ -392,7 +392,7 @@
 .bb .b-sample-tag{font-size:11px;max-width:calc(100% - 24px)}}
 .bb img[src*="faculty-ieanna"]{object-position:45% 92% !important}
 
-/* ---- Sample 4 look for the Sample 1 content ---- */
+/* ---- site theme for the home sections ---- */
 .bb{--muted:#5F6470;font-size:15px;line-height:1.7}
 .bb h2,.bb h3{font-family:'Oswald','Arial Narrow',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:1.08}
 .bb h2{font-size:clamp(34px,4.2vw,54px);letter-spacing:.01em}
@@ -410,3 +410,8 @@
 .bb .b-prog .b-ph{height:230px}
 @media (max-width:520px){.bb .b-prog .b-ph{height:190px}}
 .bb .b-prog .b-age{z-index:2}
+/* QA: WCAG AA contrast for small gold/pink text on light backgrounds */
+.bb .b-eyebrow,.bb .b-textlink{color:#7f611a}
+.bb .b-dark .b-eyebrow,.bb .b-dark .b-textlink{color:var(--gold)}
+.bb .b-evlist .b-kind{color:#a83a8b}
+.bb .b-stars{color:#7a5c12}
