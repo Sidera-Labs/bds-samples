@@ -69,10 +69,10 @@
 
 <section class="sec light">
   <div class="wrap" style="max-width:900px">
-    <p class="demo-note"><b>Muestra</b><span>Esta es una vista previa funcional de la inscripción en línea. En el sitio real, este paso se conecta con el programa de inscripción del estudio (como Jackrabbit o DanceStudio-Pro), que procesa los pagos de forma segura. Aquí no se guarda nada ni se piden datos de tarjeta: el último paso abre su aplicación de correo con su inscripción ya escrita.</span></p>
+    <p class="demo-note"><b>Prototipo</b><span>Este es un prototipo funcional de inscripción en <b style="background:none;color:inherit;padding:0;font:inherit;text-transform:none;letter-spacing:0">modo de prueba</b>: de verdad guarda su inscripción, revisa los lugares disponibles y las listas de espera, y muestra un pago de prueba. Los pagos son simulados y nunca se piden datos de tarjeta. <strong>Por favor use información inventada.</strong> Los datos de prueba se borran después de 7 días. El personal ve las inscripciones en la <a href="/app/admin" lang="en">Studio Office</a>.</span></p>
     <div class="pform" id="reg-top" style="margin-top:22px">
       <ol class="rg-progress" aria-label="Pasos de la inscripción"><li>Familia</li><li>Bailarín</li><li>Clases</li><li>Colegiatura</li><li>Firma</li></ol>
-      <form id="reg" action="#" novalidate>
+      <form id="reg" action="/app/es/register" method="post" novalidate data-live>
 
         <div class="rg-step stack">
           <h2>Su familia</h2>

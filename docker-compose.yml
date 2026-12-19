@@ -1,4 +1,4 @@
-# Beehive Dance Studio: five sample websites (moved off the cyber range server, Dec 2026).
+# Beehive Dance Studio: six sample websites + the Sample 6 registration prototype (moved off the cyber range server, Dec 2026).
 # "fetch" downloads the latest sites from GitHub into a shared read-only volume on each deploy.
 # Each site runs nginx as an unprivileged user on a read-only file system with no Linux capabilities;
 # Traefik (already on this VPS) adds HTTPS and the security headers below, for these routers only.
@@ -25,9 +25,10 @@ services:
     restart: "no"
     security_opt: ["no-new-privileges:true"]
     entrypoint: ["/bin/sh", "-c"]
-    command: ["rm -rf /tmp/repo && git clone --depth 1 https://github.com/Sidera-Labs/bds-samples.git /tmp/repo && rm -rf /site/* && cp -r /tmp/repo/sites/. /site/ && rm -rf /tmp/repo && chmod -R a+rX,go-w /site && ls /site"]
+    command: ["rm -rf /tmp/repo && git clone --depth 1 https://github.com/Sidera-Labs/bds-samples.git /tmp/repo && rm -rf /site/* && cp -r /tmp/repo/sites/. /site/ && mkdir -p /site/_app && cp -r /tmp/repo/app/. /site/_app/ && rm -rf /tmp/repo && chown 65534:65534 /data && chmod 700 /data && chmod -R a+rX,go-w /site && ls /site"]
     volumes:
       - site:/site
+      - regdata:/data
   bella:
     <<: *site
     command: ["printf '%s' 'worker_processes 1; pid /tmp/nginx.pid; events { worker_connections 256; } http { include /etc/nginx/mime.types; default_type application/octet-stream; access_log off; server_tokens off; client_body_temp_path /tmp/cb; proxy_temp_path /tmp/px; fastcgi_temp_path /tmp/fc; uwsgi_temp_path /tmp/uw; scgi_temp_path /tmp/sc; server { listen 8080; root /site/bella; index index.html; if ($$request_method !~ ^(GET|HEAD)$$) { return 405; } location ~ /\\. { return 404; } location / { try_files $$uri $$uri/ =404; } } }' > /tmp/nginx.conf && exec nginx -e stderr -c /tmp/nginx.conf -g 'daemon off;'"]
@@ -105,7 +106,53 @@ services:
       - "traefik.http.routers.bds-full.rule=Host(`bds-full.148-230-82-109.sslip.io`)"
       - "traefik.http.routers.bds-full.entrypoints=websecure"
       - "traefik.http.routers.bds-full.tls.certresolver=letsencrypt"
-      - "traefik.http.routers.bds-full.middlewares=bds-headers-strict@docker"
+      - "traefik.http.routers.bds-full.middlewares=bds-headers-full@docker"
+      # Sample 6 = Sample 5's strict policy, plus connect-src 'self' so pages can read live class availability from /app
+      - "traefik.http.middlewares.bds-headers-full.headers.contentSecurityPolicy=default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+      - "traefik.http.middlewares.bds-headers-full.headers.stsSeconds=31536000"
+      - "traefik.http.middlewares.bds-headers-full.headers.contentTypeNosniff=true"
+      - "traefik.http.middlewares.bds-headers-full.headers.customFrameOptionsValue=DENY"
+      - "traefik.http.middlewares.bds-headers-full.headers.referrerPolicy=strict-origin-when-cross-origin"
+      - "traefik.http.middlewares.bds-headers-full.headers.permissionsPolicy=camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+      - "traefik.http.middlewares.bds-headers-full.headers.customResponseHeaders.Server="
+      - "traefik.http.middlewares.bds-headers-full.headers.customResponseHeaders.X-Robots-Tag=noindex, nofollow"
+      - "traefik.http.middlewares.bds-headers-full.headers.customResponseHeaders.Cross-Origin-Opener-Policy=same-origin"
+      - "traefik.http.middlewares.bds-headers-full.headers.customResponseHeaders.Cross-Origin-Resource-Policy=same-origin"
       - "traefik.http.services.bds-full.loadbalancer.server.port=8080"
+  # Sample 6 registration prototype (test mode: made-up data, simulated payments). Python standard library only.
+  # The staff password hash comes from the project environment (BDS_ADMIN_HASH) set at deploy time; it is never committed.
+  regapp:
+    image: python:3.12-alpine
+    restart: unless-stopped
+    depends_on:
+      fetch:
+        condition: service_completed_successfully
+    user: "65534:65534"
+    read_only: true
+    tmpfs: ["/tmp:size=8m"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 128m
+    pids_limit: 64
+    volumes:
+      - site:/site:ro
+      - regdata:/data
+    environment:
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONUNBUFFERED: "1"
+      BDS_SITE_DIR: /site/full
+      BDS_DATA_DIR: /data
+      BDS_ORIGINS: https://bds-full.148-230-82-109.sslip.io
+      BDS_ADMIN_USER: owner
+      BDS_ADMIN_HASH: ${BDS_ADMIN_HASH:-}
+    command: ["python3", "/site/_app/registration/server.py"]
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.bds-regapp.rule=Host(`bds-full.148-230-82-109.sslip.io`) && PathPrefix(`/app`)"
+      - "traefik.http.routers.bds-regapp.entrypoints=websecure"
+      - "traefik.http.routers.bds-regapp.tls.certresolver=letsencrypt"
+      - "traefik.http.routers.bds-regapp.middlewares=bds-headers-full@docker"
+      - "traefik.http.services.bds-regapp.loadbalancer.server.port=8081"
 volumes:
   site:
+  regdata:

@@ -69,10 +69,10 @@
 
 <section class="sec light">
   <div class="wrap" style="max-width:900px">
-    <p class="demo-note"><b>Sample</b><span>This is a working preview of online registration. On the live site this step connects to the studio's registration software (such as Jackrabbit or DanceStudio-Pro), which handles secure payment. Here, nothing is stored and no card details are asked for: the last step opens your email app with your registration filled in.</span></p>
+    <p class="demo-note"><b>Prototype</b><span>This is a working registration prototype in <b style="background:none;color:inherit;padding:0;font:inherit;text-transform:none;letter-spacing:0">test mode</b>: it really saves your registration, checks open spots and waitlists, and shows a test checkout. Payments are simulated and no card details are ever asked for. <strong>Please use made-up information.</strong> Test entries are deleted after 7 days. Staff see registrations in the <a href="/app/admin">Studio Office</a>.</span></p>
     <div class="pform" id="reg-top" style="margin-top:22px">
       <ol class="rg-progress" aria-label="Registration steps"><li>Family</li><li>Dancer</li><li>Classes</li><li>Tuition</li><li>Sign</li></ol>
-      <form id="reg" action="#" novalidate>
+      <form id="reg" action="/app/en/register" method="post" novalidate data-live>
 
         <div class="rg-step stack">
           <h2>Your family</h2>
