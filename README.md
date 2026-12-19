@@ -1,6 +1,6 @@
 # Beehive Dance Studio: sample websites
 
-Five complete sample websites for Beehive Dance Studio's new site, each in a
+Six complete sample websites for Beehive Dance Studio's new site, each in a
 different design. Each folder in `sites/` is a standalone static site.
 
 | Site | Folder | Address |
@@ -10,6 +10,7 @@ different design. Each folder in `sites/` is a standalone static site.
 | Miller Street style | `sites/miller` | https://bds-miller.148-230-82-109.sslip.io |
 | DC Dance of LA style | `sites/dcla` | https://bds-dcla.148-230-82-109.sslip.io |
 | Combined (owners' picks) | `sites/combo` | https://bds-combo.148-230-82-109.sslip.io |
+| Full features | `sites/full` | https://bds-full.148-230-82-109.sslip.io |
 
 These are drafts for the studio owners to review. Reviews, the owners' note,
 the registration link and a few facts are labeled placeholders.

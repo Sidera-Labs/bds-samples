@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendario de la temporada 2026–27 · Beehive Dance Studio</title>
+<meta name="description" content="La temporada 2026–2027 de Beehive Dance Studio, mes por mes: fechas, eventos y recitales, con archivos para agregarlos a su calendario.">
+<!-- seo -->
+<link rel="canonical" href="https://www.beehivedancestudio.com/es/calendar.html">
+<link rel="alternate" hreflang="en" href="https://www.beehivedancestudio.com/calendar.html">
+<link rel="alternate" hreflang="es" href="https://www.beehivedancestudio.com/es/calendar.html">
+<link rel="alternate" hreflang="x-default" href="https://www.beehivedancestudio.com/calendar.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Beehive Dance Studio">
+<meta property="og:title" content="Calendario de la temporada 2026–27 · Beehive Dance Studio">
+<meta property="og:description" content="La temporada 2026–2027 de Beehive Dance Studio, mes por mes: fechas, eventos y recitales, con archivos para agregarlos a su calendario.">
+<meta property="og:url" content="https://www.beehivedancestudio.com/es/calendar.html">
+<meta property="og:image" content="https://www.beehivedancestudio.com/photos/5-hd-bds-logo-tagline.jpg">
+<meta property="og:locale" content="es_MX">
+<!-- /seo -->
+<link rel="stylesheet" href="../fonts.css">
+<link rel="stylesheet" href="../style.css">
+<style>
+/* shared by first-day / calendar / recital (copied from register, dress-code and events) */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--line);border:1px solid var(--line)}
+.step{background:var(--coal);padding:38px 32px 34px;display:flex;flex-direction:column}
+.step .no{font-family:'Oswald',sans-serif;font-size:72px;line-height:.9;color:transparent;-webkit-text-stroke:1.2px var(--gold)}
+.step h3{font-size:28px;margin:18px 0 12px;letter-spacing:.03em}
+.step p{color:#c9ccd3;margin:0 0 12px}
+.step p a{color:var(--gold)}
+.step .btns{margin-top:auto;padding-top:14px}
+.bring{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.bring .card h3{display:flex;align-items:center;gap:12px}
+.bring .card h3::before{content:"";flex:none;width:12px;height:13px;background:var(--gold);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.bring ul{margin:0;padding:0 0 0 18px;color:#33363d}
+.bring li{margin:0 0 6px}
+.notyet{display:flex;gap:18px;align-items:flex-start;background:var(--coal);color:#fff;padding:24px 28px}
+.notyet b{font-family:'Oswald',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.06em;font-size:21px;display:block}
+.notyet p{margin:6px 0 0;color:#c9ccd3;font-size:14.5px}
+.notyet a{color:var(--gold)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.light .two p,.white .two p{color:#33363d}
+.two h3{font-size:clamp(26px,2.6vw,34px);margin:0 0 14px}
+.light .two h3,.white .two h3{color:var(--coal)}
+.src{display:block;margin-top:6px;font-size:12.5px;color:#5b606a}
+.coal .src,.black .src{color:var(--muted)}
+/* tick-off checklist (plain checkboxes, nothing is saved) */
+.checklist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.checklist li{background:#fff;border:1px solid #e4ddcd;box-shadow:0 6px 18px rgba(20,22,26,.05)}
+.checklist label{display:flex;gap:14px;align-items:flex-start;padding:16px 20px;cursor:pointer;color:#2b2e35;font-size:15.5px;line-height:1.55;height:100%}
+.checklist input{flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:#7f611a;cursor:pointer}
+.checklist input:checked+span{text-decoration:line-through;color:#5b606a}
+.checklist input:focus-visible{outline:3px solid #7f611a;outline-offset:2px}
+.checklist small{display:block;color:#5b606a;font-size:13px;margin-top:2px}
+.cnote{margin:18px 0 0;font-size:13.5px;color:#50555f}
+@media (max-width:860px){.steps,.two,.bring,.checklist{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.step{padding:30px 22px}.notyet{padding:22px 20px;flex-direction:column}.checklist label{padding:14px 16px}}
+.sh2{font-size:clamp(34px,4vw,52px);color:var(--coal);margin:12px 0 18px}
+.sh2 em{font-style:normal;color:var(--gold-d)}
+.mt{margin-top:24px}
+/* footer: long Spanish link labels pushed the 2-column link list past 320px wide; let them wrap */
+@media (max-width:560px){.fgrid{grid-template-columns:minmax(0,1fr)}.flinks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.every{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:var(--line);border:1px solid var(--line)}
+.every div{background:var(--black);padding:20px 22px;font-size:14px;color:#c9ccd3}
+.every b{display:block;font-family:'Oswald',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.1em;font-size:17px;color:var(--gold);margin-bottom:4px}
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin:0 0 30px;font-size:13.5px;color:#33363d}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.st{display:inline-block;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.16em;font-size:11px;line-height:1.5;padding:2px 9px;border-radius:4px;vertical-align:middle}
+.st.past{background:#e4dfd3;color:#4a4e57}
+.st.up{background:var(--gold);color:var(--black)}
+.months{display:grid;gap:18px}
+.month{display:grid;grid-template-columns:170px minmax(0,1fr);background:#fff;border:1px solid #e4ddcd;box-shadow:0 10px 30px rgba(20,22,26,.05);scroll-margin-top:150px}
+.month h3{display:flex;flex-direction:column;justify-content:flex-start;padding:24px 22px;background:var(--coal);color:#fff;font-size:30px;letter-spacing:.04em;line-height:1}
+.month h3 span{font-size:13px;letter-spacing:.3em;color:var(--gold);margin-top:8px}
+.month.done h3{background:#3a3d44}
+.month.done h3 span{color:#e9d9ae}
+.month.tba h3{background:var(--gold);color:var(--black)}
+.month.tba h3 span{color:var(--black)}
+.items{list-style:none;margin:0;padding:0}
+.it{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:6px 20px;align-items:start;padding:20px 24px;border-bottom:1px solid #eee7d8}
+.it:last-child{border-bottom:0}
+.it .dt{text-align:center;font-family:'Oswald',sans-serif;text-transform:uppercase;line-height:1;color:var(--coal)}
+.it .dt small{display:block;font-size:12px;letter-spacing:.18em;color:#7f611a}
+.it .dt b{display:block;font-weight:400;font-size:38px;margin-top:4px}
+.it .t{display:block;font-family:'Oswald',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.04em;font-size:22px;line-height:1.15;color:var(--coal);margin:6px 0 4px}
+.it p{margin:0;color:#3b3f47;font-size:14.5px;line-height:1.6}
+.it p+p{margin-top:4px}
+.it.past .dt,.it.past .t{color:#5b606a}
+.it.past .dt small{color:#5b606a}
+.it.past p{color:#5b606a}
+.it.ph .dt b{font-size:22px;margin-top:8px;color:#7f611a}
+.ics{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:12.5px;color:#6d5212;text-decoration:none;border:1.5px solid #b58d2b;border-radius:99px;padding:8px 14px;margin-top:4px}
+.ics:hover{background:#7f611a;color:#fff;border-color:#7f611a}
+.ics svg{width:15px;height:15px;flex:none}
+.it.past .ics{color:#4a4e57;border-color:#a9a497}
+.it.past .ics:hover{background:#4a4e57;color:#fff;border-color:#4a4e57}
+.none{margin:0;padding:22px 24px;color:#50555f;font-size:14.5px}
+.sync{margin-top:40px}
+@media (max-width:1040px){.every{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){
+  .month{grid-template-columns:minmax(0,1fr)}
+  .month h3{flex-direction:row;align-items:baseline;gap:12px;padding:16px 20px;font-size:26px}
+  .month h3 span{margin-top:0}
+  .it{grid-template-columns:52px minmax(0,1fr);padding:18px 20px}
+  .it .ics{grid-column:2}
+}
+@media (max-width:560px){.every{grid-template-columns:minmax(0,1fr)}.it{gap:6px 14px}.it .dt b{font-size:32px}.it .t{font-size:20px}}
+
+</style>
+</head>
+<body>
+
+<nav class="side-tabs" aria-label="Enlaces rápidos" lang="es">
+  <a class="t1" href="free-week.html">Semana gratis</a>
+  <a class="t3" href="sms:+14805438759?&amp;body=Hola%2C%20tengo%20una%20pregunta%20sobre%20las%20clases%20de%20baile.">Envíenos un texto</a>
+  <a class="t2" href="tel:+14805438759">Llame al (480) 543-8759</a>
+</nav>
+
+<header lang="es">
+  <input type="checkbox" id="menu" aria-label="Abrir el menú">
+  <div class="nav">
+    <a class="brand" href="index.html">
+      <img src="../photos/bds-logo.svg" alt="Logotipo de BDS" width="40" height="50">
+      <span>Beehive Dance Studio<small>Mesa, Arizona</small></span>
+    </a>
+    <nav class="links" aria-label="Menú principal">
+      <a href="classes.html">Clases</a><a href="teams.html">Equipos</a><a href="schedule.html">Horario</a><a href="tuition.html">Matrícula</a><div class="dd"><a href="studio.html" aria-haspopup="true">Nosotros</a><div class="dd-menu"><a href="faculty.html">Maestros</a><a href="studio.html">Nuestro estudio</a><a href="dress-code.html">Vestuario</a><a href="faq.html">Preguntas</a></div></div><div class="dd"><a class="on" href="free-week.html" aria-haspopup="true">Familias</a><div class="dd-menu"><a href="free-week.html">Buscador de semana gratis</a><a href="register-online.html">Inscripción en línea</a><a href="first-day.html">Su primer día</a><a href="calendar.html" class="on" aria-current="page">Calendario de la temporada</a><a href="recital.html">Recital</a></div></div><a href="events.html">Eventos</a><a href="contact.html">Contacto</a>
+    </nav>
+    <div class="actions">
+      <a class="lang" href="../calendar.html" lang="en">English</a>
+      <a class="btn btn-gold" href="register-online.html">Inscribirse</a>
+      <label class="burger" for="menu" aria-label="Menú"><i></i></label>
+    </div>
+  </div>
+  <div class="drawer">
+    <a href="classes.html">Clases</a><a href="teams.html">Equipos</a><a href="schedule.html">Horario</a><a href="tuition.html">Matrícula</a><span class="dsub">Nosotros</span><a class="in" href="faculty.html">Maestros</a><a class="in" href="studio.html">Nuestro estudio</a><a class="in" href="dress-code.html">Vestuario</a><a class="in" href="faq.html">Preguntas</a><span class="dsub">Familias</span><a class="in" href="free-week.html">Buscador de semana gratis</a><a class="in" href="register-online.html">Inscripción en línea</a><a class="in" href="first-day.html">Su primer día</a><a class="in on" href="calendar.html" aria-current="page">Calendario de la temporada</a><a class="in" href="recital.html">Recital</a><a href="events.html">Eventos</a><a href="contact.html">Contacto</a>
+    <div class="btns"><a class="btn btn-gold" href="register-online.html">Inscribirse</a><a class="btn btn-line" href="tel:+14805438759">Llame al (480) 543-8759</a></div>
+  </div>
+</header>
+
+<main>
+<section class="phero">
+  <div class="ghost" aria-hidden="true">2026–27</div>
+  <div class="wrap phero-in">
+    <div class="phero-tx">
+      <ol class="crumbs" aria-label="Ruta de navegación"><li><a href="index.html">Inicio</a></li><li><a href="free-week.html">Familias</a></li><li><span aria-current="page">Calendario de la temporada</span></li></ol>
+      <span class="kicker">Temporada 2026–2027</span>
+      <h1>Calendario de<span>la temporada</span></h1>
+      <p class="intro">Del 1 de junio de 2026 a mayo de 2027, mes por mes. <b>Agregue las fechas al calendario de su teléfono</b> y vea lo que todavía está por anunciarse.</p>
+      <div class="btns"><a class="btn btn-gold" href="../ics/bds-2026-27.ics" download>Agregar la temporada a su calendario</a><a class="btn btn-line" href="#tba">Fechas por anunciar</a></div>
+    </div>
+    <div class="phero-art"><div class="bigstat"><b>12</b><span>Meses de baile</span></div></div>
+  </div>
+</section>
+<nav class="jump" aria-label="Ir a un mes"><div class="wrap"><span class="lbl">2026–27</span><a href="#m-2026-06">Jun 26</a><a href="#m-2026-07">Jul 26</a><a href="#m-2026-08">Ago 26</a><a href="#m-2026-09">Sep 26</a><a href="#m-2026-10">Oct 26</a><a href="#m-2026-11">Nov 26</a><a href="#m-2026-12">Dic 26</a><a href="#m-2027-01">Ene 27</a><a href="#m-2027-02">Feb 27</a><a href="#m-2027-03">Mar 27</a><a href="#m-2027-04">Abr 27</a><a href="#m-2027-05">May 27</a><a href="#tba">Por anunciar</a></div></nav>
+
+<section class="sec hexbg" style="padding-bottom:64px">
+  <div class="wrap">
+    <div class="shead">
+      <span class="kicker">Todos los meses</span>
+      <h2>Bueno <em>saberlo</em></h2>
+    </div>
+    <div class="every">
+      <div><b>Lunes a sábado</b>Hay clases de lunes a sábado. Los domingos no hay clases.</div>
+      <div><b>Se paga el día 1</b>La colegiatura mensual se paga el día 1 de cada mes.</div>
+      <div><b>Recargo de $15</b>Se añade después del día 10 de cada mes.</div>
+      <div><b>Vacaciones</b>La colegiatura no se prorratea en los meses con cierres del estudio. <a href="tuition.html#policies" style="color:var(--gold)">Políticas</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec light" id="months">
+  <div class="wrap">
+    <div class="shead">
+      <span class="kicker">Junio de 2026 – mayo de 2027</span>
+      <h2>Mes <em>por mes</em></h2>
+      <p>Las fechas marcadas como “Pasado” fueron antes del 19 de diciembre de 2026, cuando se actualizó este calendario por última vez. Las fechas que el estudio todavía no anuncia están marcadas para que los dueños las agreguen.</p>
+    </div>
+    <p class="legend"><span><span class="st past">Pasado</span> Ya ocurrió</span><span><span class="draft">Pendiente: los dueños lo agregarán</span> Todavía no se anuncia</span></p>
+    <div class="months">
+<div class="month done" id="m-2026-06"><h3>Junio<span>2026</span></h3>
+<ul class="items">
+<li class="it past"><div class="dt"><small>Lun</small><b>1</b></div><div><span class="st past">Pasado</span><span class="t">Comienza la temporada 2026–2027</span><p>Beehive Dance Studio, Mesa · Clases de lunes a sábado; los domingos no hay clases</p><p>La cuota de inscripción anual de $40 (por familia) se paga cada año el 1 de junio.</p></div><a class="ics" href="../ics/season-begins-2026.ics" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>Agregar al calendario<span class="vh">: Comienza la temporada 2026–2027</span></a></li>
+</ul></div>
+<div class="month done" id="m-2026-07"><h3>Julio<span>2026</span></h3>
+<ul class="items">
+<li class="it past"><div class="dt"><small>Sáb</small><b>4</b></div><div><span class="st past">Pasado</span><span class="t">Stadium of Fire</span><p>BDS Company · LaVell Edwards Stadium, Provo, Utah</p></div><a class="ics" href="../ics/stadium-of-fire-2026.ics" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>Agregar al calendario<span class="vh">: Stadium of Fire</span></a></li>
+</ul></div>
+<div class="month done" id="m-2026-08"><h3>Agosto<span>2026</span></h3>
+<p class="none">No hay fechas publicadas para este mes.</p></div>
+<div class="month done" id="m-2026-09"><h3>Septiembre<span>2026</span></h3>
+<ul class="items">
+<li class="it past"><div class="dt"><small>Mié</small><b>16</b></div><div><span class="st past">Pasado</span><span class="t">Estrellas de video musical por un día</span><p>Proyecto de verano de las clases de Hip Hop de BDS, compartido en Facebook · <a class="tl" href="events.html#music-video">Vea las fotos</a></p></div></li>
+</ul></div>
+<div class="month done" id="m-2026-10"><h3>Octubre<span>2026</span></h3>
+<ul class="items">
+<li class="it past"><div class="dt"><small>Lun</small><b>26</b></div><div><span class="st past">Pasado</span><span class="t">Texas Roadhouse Trunk or Treat</span><p>Texas Roadhouse, Mesa (por Stapley y la US 60) · 5pm–8pm</p></div><a class="ics" href="../ics/trunk-or-treat-2026.ics" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>Agregar al calendario<span class="vh">: Texas Roadhouse Trunk or Treat</span></a></li>
+</ul></div>
+<div class="month done" id="m-2026-11"><h3>Noviembre<span>2026</span></h3>
+<ul class="items">
+<li class="it past"><div class="dt"><small>Mié</small><b>11</b></div><div><span class="st past">Pasado</span><span class="t">Desfile del Día de los Veteranos del East Valley</span><p>Centro de Mesa · BDS fue el número 39 en el desfile de 2026</p></div><a class="ics" href="../ics/veterans-day-parade-2026.ics" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>Agregar al calendario<span class="vh">: Desfile del Día de los Veteranos</span></a></li>
+</ul></div>
+<div class="month" id="m-2026-12"><h3>Diciembre<span>2026</span></h3>
+<ul class="items">
+<li class="it past"><div class="dt"><small>Vie</small><b>4</b></div><div><span class="st past">Pasado</span><span class="t">Christmas Bells Are Ringing</span><p>Recital navideño 2026 · Higley Center for the Performing Arts · 6PM</p><p><a class="tl" href="recital.html">Sobre nuestros recitales</a></p></div><a class="ics" href="../ics/christmas-bells-2026.ics" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>Agregar al calendario<span class="vh">: Christmas Bells Are Ringing</span></a></li>
+</ul></div>
+<div class="month" id="m-2027-01"><h3>Enero<span>2027</span></h3>
+<p class="none">Todavía no hay fechas publicadas. Los dueños agregarán los cierres o eventos.</p></div>
+<div class="month" id="m-2027-02"><h3>Febrero<span>2027</span></h3>
+<p class="none">Todavía no hay fechas publicadas. Los dueños agregarán los cierres o eventos.</p></div>
+<div class="month" id="m-2027-03"><h3>Marzo<span>2027</span></h3>
+<p class="none">Todavía no hay fechas publicadas. Los dueños agregarán los cierres o eventos.</p></div>
+<div class="month" id="m-2027-04"><h3>Abril<span>2027</span></h3>
+<p class="none">Todavía no hay fechas publicadas. Los dueños agregarán los cierres o eventos.</p></div>
+<div class="month" id="m-2027-05"><h3>Mayo<span>2027</span></h3>
+<ul class="items">
+<li class="it ph"><div class="dt"><small>May</small><b>?</b></div><div><span class="t">Termina la temporada · último día de clases</span><p>La temporada 2026–2027 va del 1 de junio de 2026 a mayo de 2027. <span class="draft">Último día de clases: pendiente, los dueños lo agregarán</span></p></div></li>
+</ul></div>
+<div class="month tba" id="tba"><h3>Por<span>anunciar</span></h3><ul class="items">
+<li class="it ph"><div class="dt"><small>Fecha</small><b>?</b></div><div><span class="t">Cierres por vacaciones</span><p>El estudio cierra en las vacaciones, y la colegiatura no se prorratea en los meses con cierres del estudio. <span class="draft">Fechas de cierre: pendiente, los dueños lo agregarán</span></p></div></li>
+<li class="it ph"><div class="dt"><small>Fecha</small><b>?</b></div><div><span class="t">Día de fotos</span><p><span class="draft">Fecha, hora y detalles: pendiente, los dueños lo agregarán</span></p></div></li>
+<li class="it ph"><div class="dt"><small>Fecha</small><b>?</b></div><div><span class="t">Competencias</span><p>BDS Company compite durante toda la temporada de baile, y no compite los domingos. <span class="draft">Fechas y lugares de las competencias: pendiente, los dueños lo agregarán</span></p></div></li>
+<li class="it ph"><div class="dt"><small>Fecha</small><b>?</b></div><div><span class="t">Recital de primavera / verano</span><p><span class="draft">Si habrá uno, fecha y lugar: pendiente, los dueños lo agregarán</span> · <a class="tl" href="recital.html#upcoming">Página del recital</a></p></div></li>
+</ul></div>
+    </div>
+    <div class="notyet sync"><div><b>Un solo calendario para todo</b><p>Más adelante, este calendario completo también se sincronizará con el programa de inscripciones del estudio, para tener en un solo lugar las fechas de clases, los cierres y los eventos. Mientras tanto, <a href="../ics/bds-2026-27.ics" download>descargue el archivo de la temporada</a> o llame al <a href="tel:+14805438759">(480) 543-8759</a> si tiene preguntas. <span class="draft">Por confirmar con los dueños</span></p></div></div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <div>
+      <span class="kicker">¿Es nuevo en Beehive?</span>
+      <h2 style="margin-top:12px">Pruebe una <span>semana gratis</span></h2>
+      <p>¿No sabe qué estilo le encantará más a su hijo? ¡No se preocupe, pruébelos todos! <b>Clases de baile GRATIS e ILIMITADAS durante una semana.</b> Después, lea la guía de <a href="first-day.html" style="color:var(--gold)">su primer día</a>.</p>
+    </div>
+    <div class="btns">
+      <a class="btn btn-gold" href="free-week.html">Pruebe una semana gratis</a>
+      <a class="btn btn-line" href="schedule.html">Ver el horario</a>
+      <a class="btn btn-line" href="tel:+14805438759">Llame al (480) 543-8759</a>
+    </div>
+  </div>
+</section>
+</main>
+
+
+<footer id="contact" lang="es">
+  <div class="wrap fgrid">
+    <div class="fform">
+      <h2>¡A bailar!</h2>
+      <p class="lead">Suscríbase para recibir noticias, o pregúntenos lo que quiera sobre las clases y la semana gratis.</p>
+      <form class="form" action="#">
+        <div><label for="fn">Nombre *</label><input id="fn" required></div>
+        <div><label for="ln">Apellido *</label><input id="ln" required></div>
+        <div><label for="em">Correo electrónico *</label><input id="em" type="email" required></div>
+        <div><label for="ph">Teléfono</label><input id="ph" type="tel"></div>
+        <div class="full"><label for="msg">Su mensaje</label><textarea id="msg" rows="2"></textarea></div>
+        <div class="row"><small>Abre su aplicación de correo con su mensaje listo para enviar.</small><button class="btn btn-dark" type="submit">Enviar</button></div>
+      </form>
+    </div>
+    <div class="contact">
+      <div class="flogo"><img loading="lazy" decoding="async" src="../photos/bds-logo.svg" alt="Logotipo de BDS"><b>Beehive<br>Dance Studio</b></div>
+      <p>1310 E Southern Ave #102<br>Mesa, AZ 85204</p>
+      <p><a href="tel:+14805438759">(480) 543-8759</a></p>
+      <p><a href="mailto:info@beehivedancestudio.com">info@beehivedancestudio.com</a></p>
+      <p class="fhours">Clases de lunes a sábado · <a href="schedule.html">vea el horario</a></p>
+      <hr>
+      <a class="btn" href="free-week.html">Pruebe una semana gratis</a>
+    </div>
+    <div>
+      <ul class="flinks">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="classes.html">Clases</a></li>
+        <li><a href="teams.html">Equipos</a></li>
+        <li><a href="schedule.html">Horario</a></li>
+                <li><a href="tuition.html">Matrícula y Políticas</a></li>
+        <li><a href="register.html">Inscripción</a></li>
+        <li><a href="faculty.html">Maestros</a></li>
+        <li><a href="studio.html">Nuestro estudio</a></li>
+        <li><a href="dress-code.html">Vestuario</a></li>
+        <li><a href="events.html">Galería y eventos</a></li>
+        <li><a href="faq.html">Preguntas frecuentes</a></li>
+        <li><a href="free-week.html">Buscador de semana gratis</a></li><li><a href="register-online.html">Inscripción en línea</a></li><li><a href="first-day.html">Su primer día</a></li><li><a href="calendar.html">Calendario de la temporada</a></li><li><a href="recital.html">Recital</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+      <div class="social">
+        <a href="https://www.facebook.com/beehivedancestudio" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.6 2 10.6 3.4 10.6 5.8V8H8.5v3h2.1v11H14V11h2.6l.4-3z"/></svg></a>
+        <a href="https://www.instagram.com/beehivedancestudioofficial/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="copy">© 2026 Beehive Dance Studio · Desde 2016 · Mesa, Arizona · <a href="../calendar.html" lang="en">English</a></div>
+</footer>
+
+<aside class="sample-tag" lang="es" aria-label="Sample label">Muestra 6 · Todas las funciones · Calendario de la temporada <a href="../samples.html">Todas las muestras →</a></aside>
+<script src="../site.js" defer></script>
+</body>
+</html>

@@ -97,5 +97,15 @@ services:
       - "traefik.http.middlewares.bds-headers-strict.headers.customResponseHeaders.Cross-Origin-Opener-Policy=same-origin"
       - "traefik.http.middlewares.bds-headers-strict.headers.customResponseHeaders.Cross-Origin-Resource-Policy=same-origin"
       - "traefik.http.services.bds-combo.loadbalancer.server.port=8080"
+  full:
+    <<: *site
+    command: ["printf '%s' 'worker_processes 1; pid /tmp/nginx.pid; events { worker_connections 256; } http { include /etc/nginx/mime.types; default_type application/octet-stream; access_log off; server_tokens off; client_body_temp_path /tmp/cb; proxy_temp_path /tmp/px; fastcgi_temp_path /tmp/fc; uwsgi_temp_path /tmp/uw; scgi_temp_path /tmp/sc; server { listen 8080; root /site/full; index index.html; if ($$request_method !~ ^(GET|HEAD)$$) { return 405; } location ~ /\\. { return 404; } location / { try_files $$uri $$uri/ =404; } location ~* \\.ics$$ { default_type text/calendar; try_files $$uri =404; } } }' > /tmp/nginx.conf && exec nginx -e stderr -c /tmp/nginx.conf -g 'daemon off;'"]
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.bds-full.rule=Host(`bds-full.148-230-82-109.sslip.io`)"
+      - "traefik.http.routers.bds-full.entrypoints=websecure"
+      - "traefik.http.routers.bds-full.tls.certresolver=letsencrypt"
+      - "traefik.http.routers.bds-full.middlewares=bds-headers-strict@docker"
+      - "traefik.http.services.bds-full.loadbalancer.server.port=8080"
 volumes:
   site:

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Beehive Dance Studio//Season Calendar 2026-27//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Phoenix
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20260601-season-begins@beehivedancestudio.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+TRANSP:TRANSPARENT
+SUMMARY:BDS 2026–2027 season begins
+LOCATION:Beehive Dance Studio\, 1310 E Southern Ave #102\, Mesa\, AZ 85204
+DESCRIPTION:Our 2026-2027 Season officially begins today! Classes Monday–
+ Saturday in the Front Studio and Back Studio. The $40 annual registration 
+ fee (per family) is due June 1st each year.
+URL:https://www.beehivedancestudio.com
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

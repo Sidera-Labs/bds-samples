@@ -1,0 +1,28 @@
+/* Beehive Dance Studio fonts, served from the copies saved with the cloned
+   site (../assets/gfonts). Latin character set only. Only the regular
+   weight was saved, so browsers draw bold text by thickening it. The real
+   site should load proper bold font files. */
+@font-face{font-family:'Josefin Slab';font-weight:400;font-display:swap;
+  src:url(gfonts/s/josefinslab/v29/lW-swjwOK3Ps5GSJlNNkMalNpiZe_ldbOR4W71msR349Kg.woff2) format('woff2')}
+@font-face{font-family:'Julius Sans One';font-weight:400;font-display:swap;
+  src:url(gfonts/s/juliussansone/v20/1Pt2g8TAX_SGgBGUi0tGOYEga5WOwnsX.woff2) format('woff2')}
+@font-face{font-family:'Great Vibes';font-weight:400;font-display:swap;
+  src:url(gfonts/s/greatvibes/v21/RWmMoKWR9v4ksMfaWd_JN9XFiaQ.woff2) format('woff2')}
+@font-face{font-family:'Kaushan Script';font-weight:400;font-display:swap;
+  src:url(gfonts/s/kaushanscript/v19/vm8vdRfvXFLG3OLnsO15WYS5DG74wNI.woff2) format('woff2')}
+@font-face{font-family:'Merriweather';font-weight:400;font-display:swap;
+  src:url(gfonts/s/merriweather/v33/u-4D0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiScCmDxhtNOKl8yDr3icaFF31.woff2) format('woff2')}
+@font-face{font-family:'Open Sans';font-weight:400;font-display:swap;
+  src:url(gfonts/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4gaVI.woff2) format('woff2')}
+@font-face{font-family:'Oswald';font-weight:400;font-display:swap;
+  src:url(gfonts/s/oswald/v57/TK3_WkUHHAIjg75cFRf3bXL8LICs1_FvsUZiZQ.woff2) format('woff2')}
+@font-face{font-family:'Pacifico';font-weight:400;font-display:swap;
+  src:url(gfonts/s/pacifico/v23/FwZY7-Qmy14u9lezJ-6H6Mk.woff2) format('woff2')}
+@font-face{font-family:'Averia Sans Libre';font-weight:400;font-display:swap;
+  src:url(gfonts/s/averiasanslibre/v20/ga6XaxZG_G5OvCf_rt7FH3B6BHLMEdVOEoI.woff2) format('woff2')}
+
+/* Label shown on every sample so nobody mistakes it for the live site */
+.sample-tag{position:fixed;left:12px;bottom:12px;z-index:999;background:rgba(17,17,17,.88);color:#fff;
+  font:500 12px/1.3 'Open Sans',system-ui,sans-serif;padding:8px 12px;border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.sample-tag a{color:#CEA33C;text-decoration:none;margin-left:8px}
+.sample-tag a:hover{text-decoration:underline}

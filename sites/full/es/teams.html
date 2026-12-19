@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Equipos · Beehive Dance Studio</title>
+<meta name="description" content="Performing Team y BDS Company de Beehive Dance Studio, para bailarines de 5 a 18 años en Mesa, AZ.">
+<!-- seo -->
+<link rel="canonical" href="https://www.beehivedancestudio.com/es/teams.html">
+<link rel="alternate" hreflang="en" href="https://www.beehivedancestudio.com/teams.html">
+<link rel="alternate" hreflang="es" href="https://www.beehivedancestudio.com/es/teams.html">
+<link rel="alternate" hreflang="x-default" href="https://www.beehivedancestudio.com/teams.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Beehive Dance Studio">
+<meta property="og:title" content="Equipos · Beehive Dance Studio">
+<meta property="og:description" content="Performing Team y BDS Company de Beehive Dance Studio, para bailarines de 5 a 18 años en Mesa, AZ.">
+<meta property="og:url" content="https://www.beehivedancestudio.com/es/teams.html">
+<meta property="og:image" content="https://www.beehivedancestudio.com/photos/5-hd-bds-logo-tagline.jpg">
+<meta property="og:locale" content="es_MX">
+<!-- /seo -->
+<link rel="stylesheet" href="../fonts.css">
+<link rel="stylesheet" href="../style.css">
+<style>
+.tstats{border-bottom:1px solid var(--line);background:var(--coal)}
+.tgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.tstats .tgrid>div{padding:34px 28px;border-left:1px solid var(--line)}
+.tstats .tgrid>div:first-child{border-left:0}
+.tstats b{display:block;font-family:'Oswald',sans-serif;font-weight:400;font-size:clamp(40px,4.4vw,60px);line-height:1;color:var(--gold)}
+.tstats span{display:block;margin-top:8px;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.18em;font-size:12.5px;color:#e6e8ec}
+.team{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,88px);align-items:start}
+.team.flip .pics{order:2}
+.team h2{font-size:clamp(48px,6.6vw,96px);line-height:.92}
+.team h2 span{display:block;color:transparent;-webkit-text-stroke:1.5px var(--gold)}
+.team .lead2{color:#d3d6dc;font-size:16px;margin:22px 0 0;max-width:600px}
+.pics{position:relative;display:grid;gap:44px;justify-items:center;padding-top:10px}
+.pics .tph{width:auto}
+.pics .tph img{width:auto;max-width:100%;height:auto}
+.pics .ph2{width:auto}
+.pics figcaption{margin-top:24px;font-size:12.5px;color:var(--muted);text-align:center}
+.lvl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin:28px 0 8px}
+.lvl div{background:var(--coal-2);padding:18px 14px;text-align:center;border-top:3px solid}
+.lvl b{display:block;font-family:'Oswald',sans-serif;font-weight:400;text-transform:uppercase;font-size:22px;letter-spacing:.06em}
+.lvl small{font-size:12px;color:var(--muted)}
+.lvl.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.where{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-top:10px}
+.where div{background:var(--black);border:1px solid var(--line);padding:22px 20px}
+.where b{display:block;font-family:'Oswald',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.06em;font-size:21px;line-height:1.15}
+.where small{color:var(--muted);font-size:13px}
+.sub{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.3em;font-size:13px;color:var(--gold);margin:34px 0 0;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.nosun{display:flex;align-items:center;gap:22px;margin-top:30px;padding:24px 26px;background:var(--gold);color:var(--black)}
+.nosun b{font-family:'Oswald',sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(24px,2.4vw,32px);line-height:1.05;letter-spacing:.03em}
+.nosun .ic{flex:none;width:64px;height:64px;border:2px solid var(--black);border-radius:50%;display:grid;place-items:center;font-family:'Oswald',sans-serif;font-size:15px;letter-spacing:.08em;position:relative}
+.nosun .ic::after{content:"";position:absolute;left:8px;right:8px;top:50%;border-top:2px solid var(--black);transform:rotate(-35deg)}
+.nosun small{display:block;font-size:13.5px;margin-top:4px}
+.prac{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 22px;max-width:620px}
+.prac li{padding:8px 0 8px 12px;border-left:2px solid rgba(206,163,60,.5);font-size:13.5px;line-height:1.35;color:#fff}
+.prac li span{display:block;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--gold)}
+.join{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.join .card .num{font-size:40px;line-height:1;margin-bottom:16px}
+@media (max-width:960px){
+  .team{grid-template-columns:minmax(0,1fr)}
+  .team.flip .pics{order:0}
+  .pics{grid-template-columns:1fr 1fr;align-items:start;gap:28px;padding-right:16px}
+}
+@media (max-width:860px){.tgrid{grid-template-columns:1fr 1fr}.tstats .tgrid>div:nth-child(3){border-left:0}.tstats .tgrid>div:nth-child(n+3){border-top:1px solid var(--line)}.join{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){
+  .tstats .tgrid>div{padding:24px 16px}
+  .tstats .wrap{padding:0}
+  .pics{grid-template-columns:minmax(0,1fr);padding-right:16px}
+  .lvl{grid-template-columns:1fr 1fr}
+  .lvl.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .lvl b{font-size:19px}
+  .where{grid-template-columns:minmax(0,1fr)}
+  .prac{grid-template-columns:minmax(0,1fr)}
+  .nosun{flex-direction:column;align-items:flex-start;gap:14px}
+}
+</style>
+</head>
+<body>
+
+<nav class="side-tabs" aria-label="Enlaces rápidos" lang="es">
+  <a class="t1" href="free-week.html">Semana gratis</a>
+  <a class="t3" href="sms:+14805438759?&amp;body=Hola%2C%20tengo%20una%20pregunta%20sobre%20las%20clases%20de%20baile.">Envíenos un texto</a>
+  <a class="t2" href="tel:+14805438759">Llame al (480) 543-8759</a>
+</nav>
+
+<header lang="es">
+  <input type="checkbox" id="menu" aria-label="Abrir el menú">
+  <div class="nav">
+    <a class="brand" href="index.html">
+      <img src="../photos/bds-logo.svg" alt="Logotipo de BDS" width="40" height="50">
+      <span>Beehive Dance Studio<small>Mesa, Arizona</small></span>
+    </a>
+    <nav class="links" aria-label="Menú principal">
+      <a href="classes.html">Clases</a><a class="on" href="teams.html" aria-current="page">Equipos</a><a href="schedule.html">Horario</a><a href="tuition.html">Matrícula</a><div class="dd"><a href="studio.html" aria-haspopup="true">Nosotros</a><div class="dd-menu"><a href="faculty.html">Maestros</a><a href="studio.html">Nuestro estudio</a><a href="dress-code.html">Vestuario</a><a href="faq.html">Preguntas</a></div></div><div class="dd"><a href="free-week.html" aria-haspopup="true">Familias</a><div class="dd-menu"><a href="free-week.html">Buscador de semana gratis</a><a href="register-online.html">Inscripción en línea</a><a href="first-day.html">Su primer día</a><a href="calendar.html">Calendario de la temporada</a><a href="recital.html">Recital</a></div></div><a href="events.html">Eventos</a><a href="contact.html">Contacto</a>
+    </nav>
+    <div class="actions">
+      <a class="lang" href="../teams.html" lang="en">English</a>
+      <a class="btn btn-gold" href="register-online.html">Inscribirse</a>
+      <label class="burger" for="menu" aria-label="Menú"><i></i></label>
+    </div>
+  </div>
+  <div class="drawer">
+    <a href="classes.html">Clases</a><a class="on" href="teams.html" aria-current="page">Equipos</a><a href="schedule.html">Horario</a><a href="tuition.html">Matrícula</a><span class="dsub">Nosotros</span><a class="in" href="faculty.html">Maestros</a><a class="in" href="studio.html">Nuestro estudio</a><a class="in" href="dress-code.html">Vestuario</a><a class="in" href="faq.html">Preguntas</a><span class="dsub">Familias</span><a class="in" href="free-week.html">Buscador de semana gratis</a><a class="in" href="register-online.html">Inscripción en línea</a><a class="in" href="first-day.html">Su primer día</a><a class="in" href="calendar.html">Calendario de la temporada</a><a class="in" href="recital.html">Recital</a><a href="events.html">Eventos</a><a href="contact.html">Contacto</a>
+    <div class="btns"><a class="btn btn-gold" href="register-online.html">Inscribirse</a><a class="btn btn-line" href="tel:+14805438759">Llame al (480) 543-8759</a></div>
+  </div>
+</header>
+
+<main>
+<section class="phero">
+  <div class="ghost" aria-hidden="true">Equipos</div>
+  <div class="wrap phero-in">
+    <div class="phero-tx">
+      <ol class="crumbs" aria-label="Ruta de navegación"><li><a href="index.html">Inicio</a></li><li><span aria-current="page">Equipos</span></li></ol>
+      <span class="kicker">Performing Team · BDS Company</span>
+      <h1>Al escenario<span>con su equipo</span></h1>
+      <p class="intro">Dos equipos para bailarines de 5 a 18 años que quieren más: más tiempo en el escenario, más entrenamiento y un equipo propio. <b>Performing Team</b> (nuestro equipo de presentaciones) lleva a Beehive a la comunidad. <b>BDS Company</b> es nuestro equipo de competencia en todos los géneros.</p>
+      <div class="btns"><a class="btn btn-gold" href="#performing">Performing Team</a><a class="btn btn-line" href="#company">BDS Company</a></div>
+    </div>
+    <div class="phero-art"><figure class="frame"><img src="../photos/5-hd-bds-logo-tagline.jpg" width="250" height="540" alt="El logotipo de BDS con el lema Dream it. Work it. Achieve it." style="width:190px"></figure></div>
+  </div>
+</section>
+<div class="tstats"><div class="wrap tgrid">
+  <div><b>5–18</b><span>Edades, en ambos equipos</span></div>
+  <div><b>2–5</b><span>Horas a la semana · Performing</span></div>
+  <div><b>8+</b><span>Horas a la semana · Company</span></div>
+  <div><b>0</b><span>Competencias en domingo</span></div>
+</div></div>
+
+<section class="sec black" id="performing">
+  <div class="wrap team">
+    <div>
+      <span class="kicker">5–18 años · Presentaciones en la comunidad</span>
+      <h2 style="margin-top:12px">Performing<span>Team</span></h2>
+      <p class="lead2">El BDS Performing Team les da a los bailarines la oportunidad de ganar más experiencia en el escenario, formar parte de un grupo de bailarines comprometidos, entrenar a un nivel más alto, aprender el valor del trabajo duro y hacer amistades duraderas con sus compañeros de equipo.</p>
+      <p class="sub">Cuatro niveles · 2–5 horas a la semana <span class="draft">Por confirmar con los dueños</span></p>
+      <div class="lvl">
+        <div style="border-color:var(--pink)"><b>Tinys</b><small>Performing</small></div>
+        <div style="border-color:var(--teal)"><b>Minis</b><small>Performing</small></div>
+        <div style="border-color:var(--lime)"><b>Jrs</b><small>Performing</small></div>
+        <div style="border-color:var(--gold)"><b>Teens</b><small>Performing</small></div>
+      </div>
+      <p class="sub">Dónde se presentan</p>
+      <div class="where">
+        <div><b>Feria Estatal de AZ</b><small>Durante toda la temporada de baile</small></div>
+        <div><b>Desfiles</b><small>Como el desfile del Día de los Veteranos del East Valley</small></div>
+        <div><b>Espectáculos</b><small>Eventos de la comunidad</small></div>
+        <div><b>Presentaciones de medio tiempo</b><small>Básquetbol de preparatoria</small></div>
+      </div>
+      <p class="sub">Ensayos del equipo en el horario 2026–27</p>
+      <ul class="prac"><li><span>Lun 4:00pm</span>Jr Performing Team</li><li><span>Lun 4:45pm</span>Ensayo del BDS Performing Team</li><li><span>Lun 6:15pm</span>Teen Performing Team</li><li><span>Mié 4:45pm</span>Mini Performing Team</li></ul>
+    </div>
+    <div class="pics">
+      <figure class="tph" style="margin:0"><img loading="lazy" decoding="async" src="../photos/5-hd-team-performing.jpg" width="276" height="210" alt="El Performing Team de Beehive con trajes rosas y amarillos, junto a sus entrenadoras" style="width:340px"></figure>
+      <figure class="ph2" style="margin:0"><img loading="lazy" decoding="async" src="../photos/team-performing-2.jpg" width="299" height="202" alt="Bailarinas del Performing Team con trajes de lentejuelas negro con dorado" style="width:370px"><figcaption>El Performing Team de negro y dorado</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec coal" id="company">
+  <div class="wrap team flip">
+    <div>
+      <span class="kicker">5–18 años · Equipo de competencia de todos los géneros</span>
+      <h2 style="margin-top:12px">BDS<span>Company</span></h2>
+      <p class="lead2">BDS Company reúne a nuestros bailarines de más alto nivel y es un equipo de competencia en todos los géneros. Los bailarines entrenan 8 horas o más a la semana en todos los estilos de danza. Compiten durante toda la temporada de baile mientras aprenden trabajo en equipo, responsabilidad y compromiso, en un ambiente lleno de energía y diversión.</p>
+      <p class="sub">Equipos Mini, Jr y Teen Company · 8+ horas a la semana <span class="draft">Por confirmar con los dueños</span></p>
+      <div class="lvl three">
+        <div style="border-color:var(--teal)"><b>Mini</b><small>Company</small></div>
+        <div style="border-color:var(--lime)"><b>Jr</b><small>Company</small></div>
+        <div style="border-color:var(--gold)"><b>Teen</b><small>Company</small></div>
+      </div>
+      <div class="nosun"><span class="ic">DOM</span><div><b>BDS Company no compite en domingo</b><small>Los bailarines compiten durante toda la temporada de baile.</small></div></div>
+      <p class="sub">Entrenamiento de Company en el horario 2026–27</p>
+      <ul class="prac"><li><span>Mar 4:15pm</span>Ensayo de Jr. Company</li><li><span>Mar 5:00pm</span>Company: Estiramiento/Fuerza</li><li><span>Mar 5:45pm</span>Ensayo de Teen Company</li><li><span>Mar 7:15pm</span>Company: Acrobacia</li><li><span>Mié 4:45pm</span>Mini Company</li><li><span>Jue 4:15pm</span>Ensayo de Jr. Company</li><li><span>Jue 5:00pm</span>Mini Company Acro</li><li><span>Jue 5:00pm</span>Company: Pies/Piernas</li><li><span>Jue 6:30pm</span>Company: Giros/Saltos</li><li><span>Jue 7:15pm</span>Acro Int./Av.</li><li><span>Jue 8:00pm</span>Teen Company: Progresiones</li><li><span>Jue 8:30pm</span>Ensayo de Teen Company</li></ul>
+      <p class="sub" style="margin-top:28px">Esta temporada</p>
+      <p style="color:#d3d6dc;margin:10px 0 0;max-width:600px">Bailarines de Company representaron a BDS en <b style="color:#fff">Stadium of Fire</b> en Provo, Utah, el 4 de julio de 2026, junto a Nitro Circus y Brad Paisley. <a href="events.html" style="color:var(--gold)">Vea nuestros eventos</a></p>
+    </div>
+    <div class="pics">
+      <figure class="tph" style="margin:0"><img loading="lazy" decoding="async" src="../photos/5-hd-team-company.jpg" width="293" height="198" alt="Bailarinas de BDS Company vestidas de negro, sentadas en unas escaleras al aire libre" style="width:360px"></figure>
+      <figure class="ph2" style="margin:0"><img loading="lazy" decoding="async" src="../photos/team-company-2.jpg" width="250" height="220" alt="Bailarinas de BDS Company con una entrenadora y un trofeo en una competencia" style="width:310px"><figcaption>BDS Company en una competencia</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec light">
+  <div class="wrap">
+    <div class="shead">
+      <span class="kicker">Cómo unirse</span>
+      <h2>Cómo unirse a <em>un equipo</em></h2>
+      <p>En el horario, las clases de equipo aparecen como "solo por invitación". Así puede empezar.</p>
+    </div>
+    <div class="join">
+      <div class="card"><span class="num">01</span><h3>Empiece en clase</h3><p>Todos los bailarines de los equipos también toman clases regulares. Pruébelas todas gratis durante una semana y descubra sus estilos favoritos.</p><a class="btn btn-gold" href="classes.html" style="margin-top:6px">Vea las clases</a></div>
+      <div class="card"><span class="num">02</span><h3>Pregunte por los equipos</h3><p>Díganos que a su bailarín le interesa el Performing Team o Company. Llame al <a href="tel:+14805438759" style="color:#7a5c0e">(480) 543-8759</a>.</p><a class="btn btn-gold" href="contact.html" style="margin-top:6px">Contáctenos</a></div>
+      <div class="card"><span class="num">03</span><h3>Reciba su invitación</h3><p>Las clases de equipo son solo por invitación. Pregúntenos cómo funcionan las invitaciones para la temporada 2026–27.</p><a class="btn btn-gold" href="schedule.html?style=team" style="margin-top:6px">Horario de equipos</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Gratis e ilimitadas</span>
+      <h2 style="margin-top:12px">Pruebe una <span>semana gratis</span></h2>
+      <p>¿No sabe qué estilo le va a encantar más a su hijo? ¡No se preocupe, pruébelos todos! <b>Clases GRATIS e ILIMITADAS durante una semana.</b> ¡Estamos seguros de que su hijo encontrará la clase perfecta!</p>
+    </div>
+    <div class="btns">
+      <a class="btn btn-gold" href="free-week.html">Pruebe una semana gratis</a>
+      <a class="btn btn-line" href="schedule.html">Vea el horario</a>
+      <a class="btn btn-line" href="tel:+14805438759">Llame al (480) 543-8759</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER with sign-up form -->
+<footer id="contact" lang="es">
+  <div class="wrap fgrid">
+    <div class="fform">
+      <h2>¡A bailar!</h2>
+      <p class="lead">Suscríbase para recibir noticias, o pregúntenos lo que quiera sobre las clases y la semana gratis.</p>
+      <form class="form" action="#">
+        <div><label for="fn">Nombre *</label><input id="fn" required></div>
+        <div><label for="ln">Apellido *</label><input id="ln" required></div>
+        <div><label for="em">Correo electrónico *</label><input id="em" type="email" required></div>
+        <div><label for="ph">Teléfono</label><input id="ph" type="tel"></div>
+        <div class="full"><label for="msg">Su mensaje</label><textarea id="msg" rows="2"></textarea></div>
+        <div class="row"><small>Abre su aplicación de correo con su mensaje listo para enviar.</small><button class="btn btn-dark" type="submit">Enviar</button></div>
+      </form>
+    </div>
+    <div class="contact">
+      <div class="flogo"><img loading="lazy" decoding="async" src="../photos/bds-logo.svg" alt="Logotipo de BDS"><b>Beehive<br>Dance Studio</b></div>
+      <p>1310 E Southern Ave #102<br>Mesa, AZ 85204</p>
+      <p><a href="tel:+14805438759">(480) 543-8759</a></p>
+      <p><a href="mailto:info@beehivedancestudio.com">info@beehivedancestudio.com</a></p>
+      <p class="fhours">Clases de lunes a sábado · <a href="schedule.html">vea el horario</a></p>
+      <hr>
+      <a class="btn" href="free-week.html">Pruebe una semana gratis</a>
+    </div>
+    <div>
+      <ul class="flinks">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="classes.html">Clases</a></li>
+        <li><a href="teams.html">Equipos</a></li>
+        <li><a href="schedule.html">Horario</a></li>
+                <li><a href="tuition.html">Matrícula y Políticas</a></li>
+        <li><a href="register.html">Inscripción</a></li>
+        <li><a href="faculty.html">Maestros</a></li>
+        <li><a href="studio.html">Nuestro estudio</a></li>
+        <li><a href="dress-code.html">Vestuario</a></li>
+        <li><a href="events.html">Galería y eventos</a></li>
+        <li><a href="faq.html">Preguntas frecuentes</a></li>
+        <li><a href="free-week.html">Buscador de semana gratis</a></li><li><a href="register-online.html">Inscripción en línea</a></li><li><a href="first-day.html">Su primer día</a></li><li><a href="calendar.html">Calendario de la temporada</a></li><li><a href="recital.html">Recital</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+      <div class="social">
+        <a href="https://www.facebook.com/beehivedancestudio" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.6 2 10.6 3.4 10.6 5.8V8H8.5v3h2.1v11H14V11h2.6l.4-3z"/></svg></a>
+        <a href="https://www.instagram.com/beehivedancestudioofficial/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="copy">© 2026 Beehive Dance Studio · Desde 2016 · Mesa, Arizona · <a href="../teams.html" lang="en">English</a></div>
+</footer>
+
+<aside class="sample-tag" lang="es" aria-label="Sample label">Muestra 6 · Todas las funciones · Equipos <a href="../samples.html">Todas las muestras →</a></aside>
+<script src="../site.js" defer></script>
+</body>
+</html>

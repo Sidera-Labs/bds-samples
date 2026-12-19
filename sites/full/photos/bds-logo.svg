@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" role="img" aria-label="BDS, Beehive Dance Studio">
+  <rect width="240" height="300" fill="#000"/>
+  <rect x="12" y="12" width="216" height="276" fill="none" stroke="#E8B53A" stroke-width="10"/>
+  <text x="120" y="148" text-anchor="middle" font-family="'Times New Roman',Times,Georgia,serif" font-size="128" fill="#fff">B</text>
+  <text x="120" y="262" text-anchor="middle" font-family="'Times New Roman',Times,Georgia,serif" font-size="128" letter-spacing="-6" fill="#fff">DS</text>
+</svg>

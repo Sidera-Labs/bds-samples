@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Beehive Dance Studio//Season Calendar 2026-27//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Phoenix
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261204-christmas-bells@beehivedancestudio.com
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=America/Phoenix:20261204T180000
+SUMMARY:Christmas Bells Are Ringing – BDS 2026 Christmas Recital
+LOCATION:Higley Center for the Performing Arts
+DESCRIPTION:2026 Christmas Recital. Join us @ 6PM at the Higley Center for 
+ the Performing Arts. End time not announced.
+URL:https://www.beehivedancestudio.com
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

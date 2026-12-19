@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your First Day · Beehive Dance Studio</title>
+<meta name="description" content="What to wear and bring, where to go and what happens next: a first-day guide for new families at Beehive Dance Studio in Mesa, AZ.">
+<!-- seo -->
+<link rel="canonical" href="https://www.beehivedancestudio.com/first-day.html">
+<link rel="alternate" hreflang="en" href="https://www.beehivedancestudio.com/first-day.html">
+<link rel="alternate" hreflang="es" href="https://www.beehivedancestudio.com/es/first-day.html">
+<link rel="alternate" hreflang="x-default" href="https://www.beehivedancestudio.com/first-day.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Beehive Dance Studio">
+<meta property="og:title" content="Your First Day · Beehive Dance Studio">
+<meta property="og:description" content="What to wear and bring, where to go and what happens next: a first-day guide for new families at Beehive Dance Studio in Mesa, AZ.">
+<meta property="og:url" content="https://www.beehivedancestudio.com/first-day.html">
+<meta property="og:image" content="https://www.beehivedancestudio.com/photos/5-hd-bds-logo-tagline.jpg">
+<meta property="og:locale" content="en_US">
+<!-- /seo -->
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<style>
+/* shared by first-day / calendar / recital (copied from register, dress-code and events) */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--line);border:1px solid var(--line)}
+.step{background:var(--coal);padding:38px 32px 34px;display:flex;flex-direction:column}
+.step .no{font-family:'Oswald',sans-serif;font-size:72px;line-height:.9;color:transparent;-webkit-text-stroke:1.2px var(--gold)}
+.step h3{font-size:28px;margin:18px 0 12px;letter-spacing:.03em}
+.step p{color:#c9ccd3;margin:0 0 12px}
+.step p a{color:var(--gold)}
+.step .btns{margin-top:auto;padding-top:14px}
+.bring{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.bring .card h3{display:flex;align-items:center;gap:12px}
+.bring .card h3::before{content:"";flex:none;width:12px;height:13px;background:var(--gold);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.bring ul{margin:0;padding:0 0 0 18px;color:#33363d}
+.bring li{margin:0 0 6px}
+.notyet{display:flex;gap:18px;align-items:flex-start;background:var(--coal);color:#fff;padding:24px 28px}
+.notyet b{font-family:'Oswald',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.06em;font-size:21px;display:block}
+.notyet p{margin:6px 0 0;color:#c9ccd3;font-size:14.5px}
+.notyet a{color:var(--gold)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.light .two p,.white .two p{color:#33363d}
+.two h3{font-size:clamp(26px,2.6vw,34px);margin:0 0 14px}
+.light .two h3,.white .two h3{color:var(--coal)}
+.src{display:block;margin-top:6px;font-size:12.5px;color:#5b606a}
+.coal .src,.black .src{color:var(--muted)}
+/* tick-off checklist (plain checkboxes, nothing is saved) */
+.checklist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.checklist li{background:#fff;border:1px solid #e4ddcd;box-shadow:0 6px 18px rgba(20,22,26,.05)}
+.checklist label{display:flex;gap:14px;align-items:flex-start;padding:16px 20px;cursor:pointer;color:#2b2e35;font-size:15.5px;line-height:1.55;height:100%}
+.checklist input{flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:#7f611a;cursor:pointer}
+.checklist input:checked+span{text-decoration:line-through;color:#5b606a}
+.checklist input:focus-visible{outline:3px solid #7f611a;outline-offset:2px}
+.checklist small{display:block;color:#5b606a;font-size:13px;margin-top:2px}
+.cnote{margin:18px 0 0;font-size:13.5px;color:#50555f}
+@media (max-width:860px){.steps,.two,.bring,.checklist{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.step{padding:30px 22px}.notyet{padding:22px 20px;flex-direction:column}.checklist label{padding:14px 16px}}
+.sh2{font-size:clamp(34px,4vw,52px);color:var(--coal);margin:12px 0 18px}
+.sh2 em{font-style:normal;color:var(--gold-d)}
+.mt{margin-top:24px}
+/* footer: long Spanish link labels pushed the 2-column link list past 320px wide; let them wrap */
+@media (max-width:560px){.fgrid{grid-template-columns:minmax(0,1fr)}.flinks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.phero-art .frame img{width:460px}
+.arrive{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.addr{border:1.5px solid var(--gold);padding:30px 28px;background:rgba(206,163,60,.06)}
+.addr .big{display:block;font-family:'Oswald',sans-serif;text-transform:uppercase;font-size:clamp(28px,3vw,38px);line-height:1.05;margin:10px 0 12px}
+.addr p{margin:0 0 10px;color:#c9ccd3}
+.addr p a{color:var(--gold)}
+.addr .btns{margin-top:18px}
+.phs{display:grid;gap:14px}
+.phs .notyet{border:1px solid var(--line);background:var(--black)}
+.tipline{margin:22px 0 0;color:#c9ccd3;font-size:14.5px}
+.tipline b{color:#fff}
+.first{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:8px}
+.first .card .num{font-size:13px}
+.next{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:var(--line);border:1px solid var(--line)}
+.next a{display:flex;flex-direction:column;gap:6px;background:var(--coal);padding:28px 24px;text-decoration:none;color:#fff;transition:background .2s}
+.next a:hover{background:var(--coal-2)}
+.next b{font-family:'Oswald',sans-serif;font-weight:400;text-transform:uppercase;font-size:24px;letter-spacing:.04em;color:var(--gold)}
+.next span{color:#c9ccd3;font-size:14.5px}
+.next i{margin-top:auto;padding-top:10px;font-style:normal;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.16em;font-size:12px;color:#fff}
+@media (max-width:1040px){.next{grid-template-columns:1fr 1fr}}
+@media (max-width:860px){.arrive,.first{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.next{grid-template-columns:minmax(0,1fr)}.addr{padding:24px 20px}}
+
+</style>
+</head>
+<body>
+
+<nav class="side-tabs" aria-label="Quick links" lang="en">
+  <a class="t1" href="free-week.html">Try a free week</a>
+  <a class="t3" href="sms:+14805438759?&amp;body=Hi!%20I%20have%20a%20question%20about%20dance%20classes.">Text us</a>
+  <a class="t2" href="tel:+14805438759">Call (480) 543-8759</a>
+</nav>
+
+<header lang="en">
+  <input type="checkbox" id="menu" aria-label="Open menu">
+  <div class="nav">
+    <a class="brand" href="index.html">
+      <img src="photos/bds-logo.svg" alt="BDS logo" width="40" height="50">
+      <span>Beehive Dance Studio<small>Mesa, Arizona</small></span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="classes.html">Classes</a><a href="teams.html">Teams</a><a href="schedule.html">Schedule</a><a href="tuition.html">Tuition</a><div class="dd"><a href="studio.html" aria-haspopup="true">About</a><div class="dd-menu"><a href="faculty.html">Faculty</a><a href="studio.html">Our Studio</a><a href="dress-code.html">Dress Code</a><a href="faq.html">FAQ</a></div></div><div class="dd"><a class="on" href="free-week.html" aria-haspopup="true">Parents</a><div class="dd-menu"><a href="free-week.html">Free week finder</a><a href="register-online.html">Register online</a><a href="first-day.html" class="on" aria-current="page">Your first day</a><a href="calendar.html">Season calendar</a><a href="recital.html">Recital</a></div></div><a href="events.html">Events</a><a href="contact.html">Contact</a>
+    </nav>
+    <div class="actions">
+      <a class="lang" href="es/first-day.html" lang="es">Español</a>
+      <a class="btn btn-gold" href="register-online.html">Register</a>
+      <label class="burger" for="menu" aria-label="Menu"><i></i></label>
+    </div>
+  </div>
+  <div class="drawer">
+    <a href="classes.html">Classes</a><a href="teams.html">Teams</a><a href="schedule.html">Schedule</a><a href="tuition.html">Tuition</a><span class="dsub">About</span><a class="in" href="faculty.html">Faculty</a><a class="in" href="studio.html">Our Studio</a><a class="in" href="dress-code.html">Dress Code</a><a class="in" href="faq.html">FAQ</a><span class="dsub">Parents</span><a class="in" href="free-week.html">Free week finder</a><a class="in" href="register-online.html">Register online</a><a class="in on" href="first-day.html" aria-current="page">Your first day</a><a class="in" href="calendar.html">Season calendar</a><a class="in" href="recital.html">Recital</a><a href="events.html">Events</a><a href="contact.html">Contact</a>
+    <div class="btns"><a class="btn btn-gold" href="register-online.html">Register</a><a class="btn btn-line" href="tel:+14805438759">Call (480) 543-8759</a></div>
+  </div>
+</header>
+
+<main>
+<section class="phero">
+  <div class="ghost" aria-hidden="true">Day one</div>
+  <div class="wrap phero-in">
+    <div class="phero-tx">
+      <ol class="crumbs" aria-label="Breadcrumb"><li><a href="index.html">Home</a></li><li><a href="free-week.html">Parents</a></li><li><span aria-current="page">Your first day</span></li></ol>
+      <span class="kicker">New families start here</span>
+      <h1>Your first<span>day at BDS</span></h1>
+      <p class="intro">What to wear and bring, where to go, and what happens after the first class. <b>Questions before you come? Call (480) 543-8759.</b></p>
+      <div class="btns"><a class="btn btn-gold" href="#checklist">First-day checklist</a><a class="btn btn-line" href="tel:+14805438759">Call (480) 543-8759</a></div>
+    </div>
+    <div class="phero-art"><figure class="frame"><img src="photos/studio-exterior.jpg" width="614" height="319" alt="The studio's tan stone building on Southern Ave at sunset"><figcaption>1310 E Southern Ave #102, Mesa</figcaption></figure></div>
+  </div>
+</section>
+<nav class="jump" aria-label="Jump to a section"><div class="wrap"><span class="lbl">Day one</span><a href="#before">Before you come</a><a href="#wear">What to wear</a><a href="#arrive">Arriving &amp; parking</a><a href="#watch">Can parents watch?</a><a href="#class">The first class</a><a href="#next">What's next</a><a href="#checklist">Checklist</a></div></nav>
+
+<section class="sec black" id="before">
+  <div class="wrap">
+    <div class="shead">
+      <span class="kicker">Before you come</span>
+      <h2>Three steps <em>before class</em></h2>
+      <p>Most families start with the free week. Try every style your child is curious about, then register for the classes they love.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="no">01</span><h3>Try a free week</h3><p>FREE &amp; UNLIMITED dance classes for a week. Not sure which style your child will love most? Check them all out.</p><div class="btns"><a class="btn btn-gold" href="free-week.html">Find free-week classes</a></div></div>
+      <div class="step"><span class="no">02</span><h3>Register</h3><p>Your first month's tuition and the $40 annual registration fee (per family) are due when you register. You can also register by phone at <a href="tel:+14805438759">(480) 543-8759</a>.</p><div class="btns"><a class="btn btn-line" href="register-online.html">Register online</a></div></div>
+      <div class="step"><span class="no">03</span><h3>Pick your times</h3><p>Classes run Monday to Saturday in our Front Studio and Back Studio. Check your dancer's class day, time and studio on the schedule.</p><div class="btns"><a class="btn btn-line" href="schedule.html">See the schedule</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec light" id="wear">
+  <div class="wrap">
+    <div class="shead">
+      <span class="kicker">What to wear &amp; bring</span>
+      <h2>Dressed for <em>day one</em></h2>
+      <p>The short version of our <a class="tl" href="dress-code.html">dress code</a>, by style.</p>
+    </div>
+    <div class="bring">
+      <div class="card"><div class="topbar" style="background:var(--pink)"></div><h3>Ballet</h3><ul><li>Black leotard and pink tights</li><li>Pink ballet shoes (canvas or leather, full or split sole)</li><li>Hair in a bun</li></ul></div>
+      <div class="card"><div class="topbar" style="background:var(--teal)"></div><h3>Tap &amp; Hip Hop</h3><ul><li>Form-fitting dance clothes: leggings, dance shorts, fitted tank tops, leotards</li><li>Tap shoes, any brand and style, with a proper fit</li><li>Any tennis shoes for hip hop</li><li>Hair securely pulled up out of the face</li></ul></div>
+      <div class="card"><div class="topbar" style="background:var(--lime)"></div><h3>Jazz &amp; Tumbling</h3><ul><li>Form-fitting dance clothes</li><li>Jazz shoes or bare feet for jazz</li><li>Hair securely pulled up out of the face</li></ul></div>
+      <div class="card"><div class="topbar" style="background:var(--gold)"></div><h3>Good to bring</h3><ul><li>A water bottle with your dancer's name on it</li><li>Spare hair ties and bobby pins</li><li>A bag for shoes, so they're easy to find</li></ul><p class="src">Our suggestions, not studio rules.</p></div>
+    </div>
+    <div class="notyet mt"><div><b>Princess Combo, Pom &amp; Cheer and teams</b><p>The dress code doesn't cover these classes yet. Call <a href="tel:+14805438759">(480) 543-8759</a> and we'll tell you what to wear. <span class="draft">Owners to add</span></p></div></div>
+  </div>
+</section>
+
+<section class="sec coal" id="arrive">
+  <div class="wrap">
+    <div class="shead">
+      <span class="kicker">Arriving, drop-off &amp; parking</span>
+      <h2>Finding <em>the studio</em></h2>
+    </div>
+    <div class="arrive">
+      <div class="addr">
+        <span class="kicker">Beehive Dance Studio</span>
+        <span class="big">1310 E Southern Ave #102<br>Mesa, AZ 85204</span>
+        <p>Call <a href="tel:+14805438759">(480) 543-8759</a> or email <a href="mailto:info@beehivedancestudio.com">info@beehivedancestudio.com</a>.</p>
+        <div class="btns"><a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&amp;query=Beehive%20Dance%20Studio%2C%201310%20E%20Southern%20Ave%2C%20Mesa%2C%20AZ">Open in Google Maps</a></div>
+        <p class="tipline"><b>Our tip:</b> on the first day, plan to arrive a few minutes early, so there's time to find the right studio and settle in.</p>
+      </div>
+      <div class="phs">
+        <div class="notyet"><div><b>Drop-off &amp; pick-up</b><p>Where to drop off, whether parents walk dancers in, and how pick-up works. <span class="draft">Owners to add</span></p></div></div>
+        <div class="notyet"><div><b>Parking</b><p>Where families should park when they visit the studio. <span class="draft">Owners to add</span></p></div></div>
+        <div class="notyet"><div><b>From our policies</b><p>Parents are responsible for behavior and constant supervision of children when they are not in the classroom. <a href="tuition.html#policies">Read every policy</a></p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec light" id="watch">
+  <div class="wrap two">
+    <div>
+      <span class="kicker">Can parents watch?</span>
+      <h2 class="sh2">Watching <em>class</em></h2>
+      <p>Whether parents can watch class, and where they can wait during class, is up to the studio. We'll post the answer here.</p>
+      <p><span class="draft">Owners to add: can parents watch, and where do families wait?</span></p>
+      <p>Until then, ask us when you book your free week: <a class="tl" href="tel:+14805438759">(480) 543-8759</a>.</p>
+    </div>
+    <div id="class">
+      <span class="kicker">What happens in a first class</span>
+      <h2 class="sh2">The first <em>class</em></h2>
+      <p>Every teacher runs class in their own way. In most dance classes, dancers warm up, learn and practice steps, and dance them together, and it's normal for new or young dancers to feel a little shy at first.</p>
+      <p>We offer classes for every skill level: Beginners, Intermediate, Advanced and Pre-Professional. Some classes, such as Ballet I–III and Tap II–III, are placed by the teacher.</p>
+      <p>Our studios have ALVAS floating subfloors with a marley-type surface, which absorb the shock of jumping. <a class="tl" href="studio.html">About our studio</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec hexbg" id="next">
+  <div class="wrap">
+    <div class="shead">
+      <span class="kicker">After class</span>
+      <h2>What's <em>next</em></h2>
+      <p>Loved it? Here's where to go after the first class or the free week.</p>
+    </div>
+    <div class="next">
+      <a href="register-online.html"><b>Register</b><span>First month's tuition and the $40 annual registration fee (per family) are due when you register.</span><i>Register online</i></a>
+      <a href="tuition.html"><b>Tuition</b><span>From $40 a month for 1 class per week. Tuition is due on the 1st of each month.</span><i>Tuition &amp; policies</i></a>
+      <a href="schedule.html"><b>Schedule</b><span>Monday to Saturday, in the Front Studio and Back Studio.</span><i>See the schedule</i></a>
+      <a href="calendar.html"><b>Calendar</b><span>The 2026–27 season runs June 1, 2026 to May 2027.</span><i>Season calendar</i></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec light" id="checklist">
+  <div class="wrap">
+    <div class="shead">
+      <span class="kicker">Tick it off</span>
+      <h2>First-day <em>checklist</em></h2>
+      <p>Tap each item as you go. Nothing is saved, so take a screenshot if you want to keep it.</p>
+    </div>
+    <ul class="checklist">
+      <li><label><input type="checkbox"><span>Booked the free week, or registered<small>Free week or register: call (480) 543-8759</small></span></label></li>
+      <li><label><input type="checkbox"><span>Checked the class day, time and studio on the schedule</span></label></li>
+      <li><label><input type="checkbox"><span>Dance clothes for the style<small>Ballet: black leotard and pink tights</small></span></label></li>
+      <li><label><input type="checkbox"><span>The right shoes<small>Ballet shoes, tap shoes, tennis shoes for hip hop, or jazz shoes</small></span></label></li>
+      <li><label><input type="checkbox"><span>Hair pulled up out of the face<small>A bun for ballet</small></span></label></li>
+      <li><label><input type="checkbox"><span>Water bottle with your dancer's name on it<small>Our suggestion</small></span></label></li>
+      <li><label><input type="checkbox"><span>Saved the address and phone number<small>1310 E Southern Ave #102, Mesa · (480) 543-8759</small></span></label></li>
+      <li><label><input type="checkbox"><span>Know where to drop off and park <span class="draft">Owners to add</span></span></label></li>
+    </ul>
+    <p class="cnote">Want the details? Read the <a class="tl" href="dress-code.html">dress code</a>, <a class="tl" href="tuition.html">tuition &amp; policies</a> and the <a class="tl" href="faq.html">FAQ</a>.</p>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Free &amp; unlimited</span>
+      <h2 style="margin-top:12px">Try a <span>free week</span></h2>
+      <p>Unsure what style your child will love most? No worries, check them all out! <b>FREE &amp; UNLIMITED dance classes for a week.</b> We're confident that your child will find the perfect class!</p>
+    </div>
+    <div class="btns">
+      <a class="btn btn-gold" href="free-week.html">Try a free week</a>
+      <a class="btn btn-line" href="schedule.html">See the schedule</a>
+      <a class="btn btn-line" href="tel:+14805438759">Call (480) 543-8759</a>
+    </div>
+  </div>
+</section>
+</main>
+
+
+<footer id="contact" lang="en">
+  <div class="wrap fgrid">
+    <div class="fform">
+      <h2>Let's get moving</h2>
+      <p class="lead">Sign up for updates, or ask us anything about classes and the free trial week.</p>
+      <form class="form" action="#">
+        <div><label for="fn">First name *</label><input id="fn" required></div>
+        <div><label for="ln">Last name *</label><input id="ln" required></div>
+        <div><label for="em">Email *</label><input id="em" type="email" required></div>
+        <div><label for="ph">Phone</label><input id="ph" type="tel"></div>
+        <div class="full"><label for="msg">Your message</label><textarea id="msg" rows="2"></textarea></div>
+        <div class="row"><small>Opens your email app with your message ready to send.</small><button class="btn btn-dark" type="submit">Submit</button></div>
+      </form>
+    </div>
+    <div class="contact">
+      <div class="flogo"><img loading="lazy" decoding="async" src="photos/bds-logo.svg" alt="BDS logo"><b>Beehive<br>Dance Studio</b></div>
+      <p>1310 E Southern Ave #102<br>Mesa, AZ 85204</p>
+      <p><a href="tel:+14805438759">(480) 543-8759</a></p>
+      <p><a href="mailto:info@beehivedancestudio.com">info@beehivedancestudio.com</a></p>
+      <p class="fhours">Classes Monday–Saturday · <a href="schedule.html">see the schedule</a></p>
+      <hr>
+      <a class="btn" href="free-week.html">Try a free week now</a>
+    </div>
+    <div>
+      <ul class="flinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="classes.html">Classes</a></li>
+        <li><a href="teams.html">Teams</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="tuition.html">Tuition &amp; Policies</a></li>
+        <li><a href="es/tuition.html" lang="es">Matrícula y Políticas</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="faculty.html">Faculty</a></li>
+        <li><a href="studio.html">Our Studio</a></li>
+        <li><a href="dress-code.html">Dress Code</a></li>
+        <li><a href="events.html">Gallery &amp; Events</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="free-week.html">Free week finder</a></li><li><a href="register-online.html">Register online</a></li><li><a href="first-day.html">Your first day</a></li><li><a href="calendar.html">Season calendar</a></li><li><a href="recital.html">Recital</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="social">
+        <a href="https://www.facebook.com/beehivedancestudio" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.6 2 10.6 3.4 10.6 5.8V8H8.5v3h2.1v11H14V11h2.6l.4-3z"/></svg></a>
+        <a href="https://www.instagram.com/beehivedancestudioofficial/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="copy">© 2026 Beehive Dance Studio · Est. 2016 · Mesa, Arizona · <a href="es/first-day.html" lang="es">Español</a></div>
+</footer>
+
+<aside class="sample-tag" lang="en" aria-label="Sample label">Sample 6 · Full features · Your first day <a href="samples.html">All samples →</a></aside>
+<script src="site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Beehive Dance Studio//Season Calendar 2026-27//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Phoenix
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261026-trunk-or-treat@beehivedancestudio.com
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=America/Phoenix:20261026T170000
+DTEND;TZID=America/Phoenix:20261026T200000
+SUMMARY:Texas Roadhouse Trunk or Treat with Beehive Dance Studio
+LOCATION:Texas Roadhouse\, Mesa\, AZ (off Stapley and the US 60)
+DESCRIPTION:Beehive Dance Studio has been invited to Texas Roadhouse’s Tr
+ unk or Treat! Stop by\, say “Hi” and get a sweet treat! 5pm–8pm.
+URL:https://www.beehivedancestudio.com
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

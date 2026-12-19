@@ -1,0 +1,6 @@
+# Launch version for www.beehivedancestudio.com.
+# (The sample preview host also sends X-Robots-Tag: noindex.)
+User-agent: *
+Allow: /
+
+Sitemap: https://www.beehivedancestudio.com/sitemap.xml

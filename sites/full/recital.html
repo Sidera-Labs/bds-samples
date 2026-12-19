@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recital · Beehive Dance Studio</title>
+<meta name="description" content="Recital info for Beehive Dance Studio families: our last recital, the next one, a parent checklist, flowers for your dancer and answers to common questions.">
+<!-- seo -->
+<link rel="canonical" href="https://www.beehivedancestudio.com/recital.html">
+<link rel="alternate" hreflang="en" href="https://www.beehivedancestudio.com/recital.html">
+<link rel="alternate" hreflang="es" href="https://www.beehivedancestudio.com/es/recital.html">
+<link rel="alternate" hreflang="x-default" href="https://www.beehivedancestudio.com/recital.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Beehive Dance Studio">
+<meta property="og:title" content="Recital · Beehive Dance Studio">
+<meta property="og:description" content="Recital info for Beehive Dance Studio families: our last recital, the next one, a parent checklist, flowers for your dancer and answers to common questions.">
+<meta property="og:url" content="https://www.beehivedancestudio.com/recital.html">
+<meta property="og:image" content="https://www.beehivedancestudio.com/photos/5-hd-bds-logo-tagline.jpg">
+<meta property="og:locale" content="en_US">
+<!-- /seo -->
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<style>
+/* shared by first-day / calendar / recital (copied from register, dress-code and events) */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--line);border:1px solid var(--line)}
+.step{background:var(--coal);padding:38px 32px 34px;display:flex;flex-direction:column}
+.step .no{font-family:'Oswald',sans-serif;font-size:72px;line-height:.9;color:transparent;-webkit-text-stroke:1.2px var(--gold)}
+.step h3{font-size:28px;margin:18px 0 12px;letter-spacing:.03em}
+.step p{color:#c9ccd3;margin:0 0 12px}
+.step p a{color:var(--gold)}
+.step .btns{margin-top:auto;padding-top:14px}
+.bring{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.bring .card h3{display:flex;align-items:center;gap:12px}
+.bring .card h3::before{content:"";flex:none;width:12px;height:13px;background:var(--gold);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.bring ul{margin:0;padding:0 0 0 18px;color:#33363d}
+.bring li{margin:0 0 6px}
+.notyet{display:flex;gap:18px;align-items:flex-start;background:var(--coal);color:#fff;padding:24px 28px}
+.notyet b{font-family:'Oswald',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.06em;font-size:21px;display:block}
+.notyet p{margin:6px 0 0;color:#c9ccd3;font-size:14.5px}
+.notyet a{color:var(--gold)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.light .two p,.white .two p{color:#33363d}
+.two h3{font-size:clamp(26px,2.6vw,34px);margin:0 0 14px}
+.light .two h3,.white .two h3{color:var(--coal)}
+.src{display:block;margin-top:6px;font-size:12.5px;color:#5b606a}
+.coal .src,.black .src{color:var(--muted)}
+/* tick-off checklist (plain checkboxes, nothing is saved) */
+.checklist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.checklist li{background:#fff;border:1px solid #e4ddcd;box-shadow:0 6px 18px rgba(20,22,26,.05)}
+.checklist label{display:flex;gap:14px;align-items:flex-start;padding:16px 20px;cursor:pointer;color:#2b2e35;font-size:15.5px;line-height:1.55;height:100%}
+.checklist input{flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:#7f611a;cursor:pointer}
+.checklist input:checked+span{text-decoration:line-through;color:#5b606a}
+.checklist input:focus-visible{outline:3px solid #7f611a;outline-offset:2px}
+.checklist small{display:block;color:#5b606a;font-size:13px;margin-top:2px}
+.cnote{margin:18px 0 0;font-size:13.5px;color:#50555f}
+@media (max-width:860px){.steps,.two,.bring,.checklist{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.step{padding:30px 22px}.notyet{padding:22px 20px;flex-direction:column}.checklist label{padding:14px 16px}}
+.sh2{font-size:clamp(34px,4vw,52px);color:var(--coal);margin:12px 0 18px}
+.sh2 em{font-style:normal;color:var(--gold-d)}
+.mt{margin-top:24px}
+/* footer: long Spanish link labels pushed the 2-column link list past 320px wide; let them wrap */
+@media (max-width:560px){.fgrid{grid-template-columns:minmax(0,1fr)}.flinks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.phero-art .frame img{width:300px}
+/* past recital card (from events.html) */
+.ev{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,1.05fr);background:var(--coal);border:1px solid var(--line)}
+.ev .date{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:30px 12px;border-right:1px solid var(--line);font-family:'Oswald',sans-serif;text-transform:uppercase;text-align:center;background:var(--black)}
+.ev .date .m{letter-spacing:.3em;font-size:14px;color:var(--gold)}
+.ev .date .d{font-size:64px;line-height:1;margin:4px 0}
+.ev .date .y{letter-spacing:.2em;font-size:12px;color:var(--muted)}
+.ev .body{padding:32px 34px}
+.ev .tg{display:inline-block;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.2em;font-size:11.5px;color:var(--black);background:var(--gold);padding:3px 10px}
+.ev .tg.past{background:#c9ccd3}
+.ev h3{font-size:clamp(28px,2.8vw,40px);margin:14px 0 6px;line-height:1.02}
+.ev .where{font-size:13.5px;color:#c9ccd3;margin:0}
+.ev blockquote{margin:20px 0 0;padding:0 0 0 18px;border-left:3px solid var(--gold);color:#e6e8ec;font-size:15.5px;line-height:1.7}
+.ev blockquote cite{display:block;margin-top:8px;font-style:normal;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.ev .note{margin:16px 0 0;color:#c9ccd3;font-size:14.5px}
+.ev .note a{color:var(--gold)}
+.ev .pic{position:relative;margin:0;background:#000;overflow:hidden;min-height:300px}
+.ev .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* upcoming recital details (from dress-code .dcard) */
+.dcard{background:#fff;border:1px solid #e4ddcd;box-shadow:0 10px 30px rgba(20,22,26,.06);overflow:hidden}
+.dcard .hd{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:24px 28px 20px;background:var(--coal);color:#fff;border-bottom:4px solid var(--gold)}
+.dcard .hd h3{font-size:clamp(28px,3vw,40px);letter-spacing:.04em}
+.dcard .hd span{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.2em;font-size:12px;color:#c9ccd3}
+.dcard dl{margin:0;display:grid;grid-template-columns:190px minmax(0,1fr)}
+.dcard dt,.dcard dd{padding:15px 0;border-bottom:1px solid #eee7d8;margin:0}
+.dcard dt{padding-left:28px;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.16em;font-size:13px;color:#7f611a}
+.dcard dd{padding-right:28px;color:#2b2e35;font-size:15.5px}
+.dcard dl>*:nth-last-child(-n+2){border-bottom:0}
+.dcard .ft{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:20px 28px 24px;background:#faf7f0;border-top:1px solid #eee7d8}
+/* flowers (gold block, from register .free) */
+.free{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);background:var(--gold);color:var(--black)}
+.free .tx{padding:clamp(44px,6vw,80px) clamp(28px,5vw,72px)}
+.free .kicker{color:var(--black)}
+.free h2{font-size:clamp(44px,5.6vw,80px);line-height:.92;margin-top:14px}
+.free h2 span{display:block;color:transparent;-webkit-text-stroke:1.5px var(--black)}
+.free p{margin:20px 0 0;font-size:16.5px;max-width:540px}
+.free .q{font-family:'Kaushan Script',cursive;font-size:clamp(22px,2.2vw,28px);margin-top:18px}
+.free .draft{font-size:12px}
+.free .art{background:radial-gradient(ellipse at 50% 45%,#fff,transparent 70%),var(--hex-dark),#f3ecda;display:flex;align-items:center;justify-content:center;padding:48px 28px}
+.free .art svg{width:min(240px,70%);height:auto}
+/* recital-day timeline template */
+.tline{list-style:none;margin:0;padding:0;display:grid;gap:2px;background:var(--line);border:1px solid var(--line)}
+.tline li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 26px;align-items:start;background:var(--coal);padding:20px 26px}
+.tline .tm{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:15px;color:var(--gold)}
+.tline .tm .draft{margin-top:2px}
+.tline b{display:block;font-family:'Oswald',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.05em;font-size:21px}
+.tline p{margin:4px 0 0;color:#c9ccd3;font-size:14.5px}
+.tnote{margin:18px 0 0;color:#c9ccd3;font-size:14px}
+#faq .qa{max-width:860px}
+@media (max-width:1040px){
+  .ev{grid-template-columns:120px minmax(0,1fr)}
+  .ev .pic{order:3;grid-column:1/-1;min-height:0;aspect-ratio:16/9}
+}
+@media (max-width:860px){.free{grid-template-columns:minmax(0,1fr)}.free .art{padding:36px 28px}}
+@media (max-width:560px){
+  .ev{grid-template-columns:minmax(0,1fr)}
+  .ev .date{flex-direction:row;gap:12px;justify-content:flex-start;align-items:baseline;padding:16px 20px;border-right:0;border-bottom:1px solid var(--line)}
+  .ev .date .d{font-size:34px;margin:0}
+  .ev .body{padding:24px 20px 26px}
+  .ev .pic{grid-column:auto}
+  .dcard dl{grid-template-columns:minmax(0,1fr)}
+  .dcard dt{padding:14px 20px 0;border-bottom:0}
+  .dcard dd{padding:4px 20px 14px}
+  .dcard .hd,.dcard .ft{padding-left:20px;padding-right:20px}
+  .tline li{grid-template-columns:minmax(0,1fr);padding:18px 20px}
+}
+
+</style>
+</head>
+<body>
+
+<nav class="side-tabs" aria-label="Quick links" lang="en">
+  <a class="t1" href="free-week.html">Try a free week</a>
+  <a class="t3" href="sms:+14805438759?&amp;body=Hi!%20I%20have%20a%20question%20about%20dance%20classes.">Text us</a>
+  <a class="t2" href="tel:+14805438759">Call (480) 543-8759</a>
+</nav>
+
+<header lang="en">
+  <input type="checkbox" id="menu" aria-label="Open menu">
+  <div class="nav">
+    <a class="brand" href="index.html">
+      <img src="photos/bds-logo.svg" alt="BDS logo" width="40" height="50">
+      <span>Beehive Dance Studio<small>Mesa, Arizona</small></span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="classes.html">Classes</a><a href="teams.html">Teams</a><a href="schedule.html">Schedule</a><a href="tuition.html">Tuition</a><div class="dd"><a href="studio.html" aria-haspopup="true">About</a><div class="dd-menu"><a href="faculty.html">Faculty</a><a href="studio.html">Our Studio</a><a href="dress-code.html">Dress Code</a><a href="faq.html">FAQ</a></div></div><div class="dd"><a class="on" href="free-week.html" aria-haspopup="true">Parents</a><div class="dd-menu"><a href="free-week.html">Free week finder</a><a href="register-online.html">Register online</a><a href="first-day.html">Your first day</a><a href="calendar.html">Season calendar</a><a href="recital.html" class="on" aria-current="page">Recital</a></div></div><a href="events.html">Events</a><a href="contact.html">Contact</a>
+    </nav>
+    <div class="actions">
+      <a class="lang" href="es/recital.html" lang="es">Español</a>
+      <a class="btn btn-gold" href="register-online.html">Register</a>
+      <label class="burger" for="menu" aria-label="Menu"><i></i></label>
+    </div>
+  </div>
+  <div class="drawer">
+    <a href="classes.html">Classes</a><a href="teams.html">Teams</a><a href="schedule.html">Schedule</a><a href="tuition.html">Tuition</a><span class="dsub">About</span><a class="in" href="faculty.html">Faculty</a><a class="in" href="studio.html">Our Studio</a><a class="in" href="dress-code.html">Dress Code</a><a class="in" href="faq.html">FAQ</a><span class="dsub">Parents</span><a class="in" href="free-week.html">Free week finder</a><a class="in" href="register-online.html">Register online</a><a class="in" href="first-day.html">Your first day</a><a class="in" href="calendar.html">Season calendar</a><a class="in on" href="recital.html" aria-current="page">Recital</a><a href="events.html">Events</a><a href="contact.html">Contact</a>
+    <div class="btns"><a class="btn btn-gold" href="register-online.html">Register</a><a class="btn btn-line" href="tel:+14805438759">Call (480) 543-8759</a></div>
+  </div>
+</header>
+
+<main>
+<section class="phero">
+  <div class="ghost" aria-hidden="true">Recital</div>
+  <div class="wrap phero-in">
+    <div class="phero-tx">
+      <ol class="crumbs" aria-label="Breadcrumb"><li><a href="index.html">Home</a></li><li><a href="free-week.html">Parents</a></li><li><span aria-current="page">Recital</span></li></ol>
+      <span class="kicker">Time to shine</span>
+      <h1>Recital<span>guide</span></h1>
+      <p class="intro">Our most recent recital was <b>Christmas Bells Are Ringing</b> on Friday, December 4, 2026. Here's what families need to know for the next one. Details the studio hasn't announced yet are marked for the owners to add.</p>
+      <div class="btns"><a class="btn btn-gold" href="#upcoming">The next recital</a><a class="btn btn-line" href="#checklist">Parent checklist</a></div>
+    </div>
+    <div class="phero-art"><figure class="frame"><img src="images/facebook/2026-12-04-christmas-bells-poster.jpg" width="720" height="960" alt="Christmas Bells are Ringing poster: a young dancer in a white ballet costume and Santa hat holding a large red Christmas bell"><figcaption>Christmas Bells Are Ringing · December 4, 2026</figcaption></figure></div>
+  </div>
+</section>
+<nav class="jump" aria-label="Jump to a section"><div class="wrap"><span class="lbl">Recital</span><a href="#last">Last recital</a><a href="#upcoming">Next recital</a><a href="#checklist">Checklist</a><a href="#flowers">Flowers</a><a href="#day">Recital day</a><a href="#photos">Photos &amp; video</a><a href="#faq">Questions</a></div></nav>
+
+<section class="sec hexbg" id="last">
+  <div class="wrap">
+    <div class="shead">
+      <span class="kicker">Our most recent recital</span>
+      <h2>Christmas Bells <em>are ringing</em></h2>
+    </div>
+    <article class="ev">
+      <div class="date"><span class="m">Dec</span><span class="d">04</span><span class="y">2026</span></div>
+      <div class="body">
+        <span class="tg past">Past · 2026 Christmas Recital</span>
+        <h3>Christmas Bells Are Ringing</h3>
+        <p class="where">Friday, December 4, 2026 · Higley Center for the Performing Arts · 6PM</p>
+        <blockquote>So excited for our Christmas Show TONIGHT! Join us @ 6PM at the Higley Center for the Performing Arts. Good luck to all of our BDS dancers! We can’t wait to see you shine!<cite>Beehive Dance Studio on Facebook</cite></blockquote>
+        <p class="note"><a href="events.html#christmas-bells">See it on our events page</a></p>
+      </div>
+      <figure class="pic"><img loading="lazy" decoding="async" src="images/facebook/2026-12-02-christmas-bells-countdown.jpg" width="1024" height="682" alt="Two dancers in red leotards, white fringed vests, white tutus and red cowboy hats, smiling in front of a studio mirror"></figure>
+    </article>
+  </div>
+</section>
+
+<section class="sec light" id="upcoming">
+  <div class="wrap">
+    <div class="shead">
+      <span class="kicker">Upcoming recital</span>
+      <h2>The next <em>recital</em></h2>
+      <p>The studio hasn't announced the next recital yet. As soon as it does, the details go here and on the <a class="tl" href="calendar.html">season calendar</a>.</p>
+    </div>
+    <div class="dcard">
+      <div class="hd"><h3>Next recital</h3><span>Details to come</span></div>
+      <dl>
+        <dt>Date &amp; time</dt><dd><span class="draft">Owners to add</span></dd>
+        <dt>Venue</dt><dd><span class="draft">Owners to add</span></dd>
+        <dt>Tickets</dt><dd>Price and how to buy: <span class="draft">Owners to add</span></dd>
+        <dt>Costume fees</dt><dd>Amount and due date: <span class="draft">Owners to add</span></dd>
+        <dt>Dress rehearsal</dt><dd>Date, time and place: <span class="draft">Owners to add</span></dd>
+      </dl>
+      <div class="ft"><a class="btn btn-ph" href="#upcoming">Ticket link goes here</a><a class="btn btn-gold" href="tel:+14805438759">Questions? (480) 543-8759</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec white" id="checklist">
+  <div class="wrap">
+    <div class="shead">
+      <span class="kicker">What parents need to do</span>
+      <h2>Recital <em>checklist</em></h2>
+      <p>Tap each item as you go. Nothing is saved. Items marked for the owners will be filled in once the recital is announced.</p>
+    </div>
+    <ul class="checklist">
+      <li><label><input type="checkbox"><span>Costume ordered and paid for<small>Costume fees and due dates: <span class="draft">Owners to add</span></small></span></label></li>
+      <li><label><input type="checkbox"><span>Costume tried on at home, every piece labeled with your dancer's name<small>Our suggestion</small></span></label></li>
+      <li><label><input type="checkbox"><span>Hair &amp; makeup for each dance<small>The look for each class: <span class="draft">Owners to add</span></small></span></label></li>
+      <li><label><input type="checkbox"><span>Dress rehearsal on the calendar<small>Date and time: <span class="draft">Owners to add</span></small></span></label></li>
+      <li><label><input type="checkbox"><span>Tickets for family and friends<small>Price and how to buy: <span class="draft">Owners to add</span></small></span></label></li>
+      <li><label><input type="checkbox"><span>Know when dancers need to arrive<small>Arrival time and where to check in: <span class="draft">Owners to add</span></small></span></label></li>
+      <li><label><input type="checkbox"><span>Pick-up plan after the show<small>Where and when to pick up dancers: <span class="draft">Owners to add</span></small></span></label></li>
+      <li><label><input type="checkbox"><span>Flowers for your dancer<small>Flowers will be available to buy at the recital</small></span></label></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec black" id="flowers">
+  <div class="wrap">
+    <div class="free">
+      <div class="tx">
+        <span class="kicker">For your dancer</span>
+        <h2>Flowers<span>at the recital</span></h2>
+        <p><b>Flowers will be available to buy at the recital</b>, so you can give your dancer a bouquet after the show.</p>
+        <p>Price and how to pay: <span class="draft">Owners to add</span></p>
+        <p class="q">Dream it. Work it. Achieve it.</p>
+      </div>
+      <div class="art"><svg viewBox="0 0 200 240" aria-hidden="true" focusable="false"><g fill="none" stroke="#07080A" stroke-width="3" stroke-linecap="round"><path d="M100 210V120M100 200c-20-30-38-44-52-70M100 200c20-30 38-44 52-70M100 170c-10-20-12-30-8-46M100 170c10-20 12-30 8-46"/><path d="M62 178h76l-38 58z" fill="#CEA33C"/></g><g stroke="#07080A" stroke-width="2.5"><circle cx="100" cy="92" r="26" fill="#CB57AD"/><circle cx="48" cy="120" r="20" fill="#fff"/><circle cx="152" cy="120" r="20" fill="#fff"/><circle cx="74" cy="66" r="17" fill="#E9B949"/><circle cx="128" cy="66" r="17" fill="#E9B949"/></g><g fill="#07080A"><circle cx="100" cy="92" r="7"/><circle cx="48" cy="120" r="5"/><circle cx="152" cy="120" r="5"/><circle cx="74" cy="66" r="4"/><circle cx="128" cy="66" r="4"/></g></svg></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec coal" id="day">
+  <div class="wrap">
+    <div class="shead">
+      <span class="kicker">Template · times to come</span>
+      <h2>Recital <em>day</em></h2>
+      <p>A sample run of the day. The owners will fill in the times and change the steps to match the real recital.</p>
+    </div>
+    <ol class="tline">
+      <li><span class="tm"><span class="draft">Time: owners to add</span></span><div><b>Dancers arrive &amp; check in</b><p>Where dancers check in, and whether they arrive in costume: <span class="draft">Owners to add</span></p></div></li>
+      <li><span class="tm"><span class="draft">Time: owners to add</span></span><div><b>Hair &amp; makeup ready</b><p>The hair and makeup look for each class: <span class="draft">Owners to add</span></p></div></li>
+      <li><span class="tm"><span class="draft">Time: owners to add</span></span><div><b>Doors open</b><p>When families can take their seats: <span class="draft">Owners to add</span></p></div></li>
+      <li><span class="tm"><span class="draft">Time: owners to add</span></span><div><b>Show begins</b><p>For reference, Christmas Bells Are Ringing began at 6PM.</p></div></li>
+      <li><span class="tm"><span class="draft">Time: owners to add</span></span><div><b>Finale &amp; bows</b><p>The end of the show.</p></div></li>
+      <li><span class="tm"><span class="draft">Time: owners to add</span></span><div><b>Pick-up &amp; flowers</b><p>Where to meet your dancer: <span class="draft">Owners to add</span>. Flowers will be available to buy at the recital.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec white" id="photos">
+  <div class="wrap two">
+    <div>
+      <span class="kicker">Photos &amp; video</span>
+      <h2 class="sh2">Photo &amp; video <em>policy</em></h2>
+      <p>The studio's rules for taking photos and video during the show will go here before the next recital.</p>
+      <p><span class="draft">Owners to add: photo and video policy</span></p>
+    </div>
+    <div>
+      <span class="kicker">More chances to see BDS dance</span>
+      <h2 class="sh2">On stage <em>all year</em></h2>
+      <p>Every season, the Performing Team also performs at the AZ State Fair, parades around the Valley, community stage shows and high school basketball half-times.</p>
+      <p><a class="tl" href="events.html">Gallery &amp; events</a> · <a class="tl" href="teams.html">Our teams</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec light" id="faq">
+  <div class="wrap">
+    <div class="shead">
+      <span class="kicker">Quick answers</span>
+      <h2>Recital <em>questions</em></h2>
+    </div>
+    <div class="qa">
+      <details open><summary>When is the next recital?</summary><div class="ans"><p>It hasn't been announced yet. <span class="draft">Owners to add</span> When it is, we'll add it to the <a class="tl" href="calendar.html">season calendar</a>.</p></div></details>
+      <details><summary>Where was the last recital?</summary><div class="ans"><p>Christmas Bells Are Ringing, our 2026 Christmas Recital, was on Friday, December 4, 2026 at 6PM at the Higley Center for the Performing Arts.</p></div></details>
+      <details><summary>Can I buy flowers for my dancer?</summary><div class="ans"><p>Yes. Flowers will be available to buy at the recital. <span class="draft">Price and how to pay: owners to add</span></p></div></details>
+      <details><summary>How much are tickets?</summary><div class="ans"><p><span class="draft">Owners to add</span></p></div></details>
+      <details><summary>Is there a costume fee?</summary><div class="ans"><p><span class="draft">Owners to add: amount and due date</span></p></div></details>
+      <details><summary>Is there a dress rehearsal?</summary><div class="ans"><p><span class="draft">Owners to add: date, time and place</span></p></div></details>
+      <details><summary>Can I take photos or video?</summary><div class="ans"><p>See the <a class="tl" href="#photos">photo &amp; video policy</a>. <span class="draft">Owners to add</span></p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <div>
+      <span class="kicker">We can help</span>
+      <h2 style="margin-top:12px">Recital <span>questions?</span></h2>
+      <p>Call us at (480) 543-8759 or email info@beehivedancestudio.com. New to Beehive? Start with <a href="first-day.html" style="color:var(--gold)">your first day</a>.</p>
+    </div>
+    <div class="btns">
+      <a class="btn btn-gold" href="tel:+14805438759">Call (480) 543-8759</a>
+      <a class="btn btn-line" href="mailto:info@beehivedancestudio.com">Email us</a>
+      <a class="btn btn-line" href="calendar.html">Season calendar</a>
+    </div>
+  </div>
+</section>
+</main>
+
+
+<footer id="contact" lang="en">
+  <div class="wrap fgrid">
+    <div class="fform">
+      <h2>Let's get moving</h2>
+      <p class="lead">Sign up for updates, or ask us anything about classes and the free trial week.</p>
+      <form class="form" action="#">
+        <div><label for="fn">First name *</label><input id="fn" required></div>
+        <div><label for="ln">Last name *</label><input id="ln" required></div>
+        <div><label for="em">Email *</label><input id="em" type="email" required></div>
+        <div><label for="ph">Phone</label><input id="ph" type="tel"></div>
+        <div class="full"><label for="msg">Your message</label><textarea id="msg" rows="2"></textarea></div>
+        <div class="row"><small>Opens your email app with your message ready to send.</small><button class="btn btn-dark" type="submit">Submit</button></div>
+      </form>
+    </div>
+    <div class="contact">
+      <div class="flogo"><img loading="lazy" decoding="async" src="photos/bds-logo.svg" alt="BDS logo"><b>Beehive<br>Dance Studio</b></div>
+      <p>1310 E Southern Ave #102<br>Mesa, AZ 85204</p>
+      <p><a href="tel:+14805438759">(480) 543-8759</a></p>
+      <p><a href="mailto:info@beehivedancestudio.com">info@beehivedancestudio.com</a></p>
+      <p class="fhours">Classes Monday–Saturday · <a href="schedule.html">see the schedule</a></p>
+      <hr>
+      <a class="btn" href="free-week.html">Try a free week now</a>
+    </div>
+    <div>
+      <ul class="flinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="classes.html">Classes</a></li>
+        <li><a href="teams.html">Teams</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="tuition.html">Tuition &amp; Policies</a></li>
+        <li><a href="es/tuition.html" lang="es">Matrícula y Políticas</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="faculty.html">Faculty</a></li>
+        <li><a href="studio.html">Our Studio</a></li>
+        <li><a href="dress-code.html">Dress Code</a></li>
+        <li><a href="events.html">Gallery &amp; Events</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="free-week.html">Free week finder</a></li><li><a href="register-online.html">Register online</a></li><li><a href="first-day.html">Your first day</a></li><li><a href="calendar.html">Season calendar</a></li><li><a href="recital.html">Recital</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="social">
+        <a href="https://www.facebook.com/beehivedancestudio" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.6 2 10.6 3.4 10.6 5.8V8H8.5v3h2.1v11H14V11h2.6l.4-3z"/></svg></a>
+        <a href="https://www.instagram.com/beehivedancestudioofficial/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="copy">© 2026 Beehive Dance Studio · Est. 2016 · Mesa, Arizona · <a href="es/recital.html" lang="es">Español</a></div>
+</footer>
+
+<aside class="sample-tag" lang="en" aria-label="Sample label">Sample 6 · Full features · Recital <a href="samples.html">All samples →</a></aside>
+<script src="site.js" defer></script>
+</body>
+</html>
